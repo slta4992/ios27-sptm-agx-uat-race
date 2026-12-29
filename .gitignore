@@ -5,7 +5,6 @@
 *.ipsw
 *.a2s
 kernelcache*
-sptm*
 armfw*
 agx_fw*
 agx_blob*
