@@ -1,0 +1,72 @@
+{
+  "addresses": {
+    "bulk_read_ack_control_base": "0xfffffff00ace8118",
+    "bulk_read_ack_data_base": "0xfffffff00ad757f0",
+    "bulk_read_control_base": "0xfffffff00ace81e0",
+    "bulk_read_data_base": "0xfffffff00ad758ec",
+    "host_vm_info64_control_base": "0xfffffff00ace80f0",
+    "host_vm_info64_data_base": "0xfffffff00ad75650",
+    "host_vm_info64_size": "0x1a0",
+    "image_size": "0x3ee4000",
+    "static_kernel_base": "0xfffffff00700c000",
+    "text_exec_base": "0xfffffff00a1a8000",
+    "text_exec_probe_size": "0x100000",
+    "trace_ring_base": "0xfffffff00aeaebe0",
+    "trace_ring_counter": "0xfffffff00aec6be0"
+  },
+  "ane_interface": "com.apple.driver.AppleH11ANEInterface",
+  "build": "24B156",
+  "evidence": {
+    "graphics_data_base": "0xfffffff00aeaa1b8",
+    "graphics_data_size": "0x1ca48",
+    "h11_kext_sha256": "a3c46488493c1b178c3c0ad86da4ed34c464e2d1c485f664a8a7fca2129fb4fa",
+    "h11_parser": "0xfffffff008a74f04",
+    "h11_plane_caller": "0xfffffff008975064",
+    "h11_plane_helper": "0xfffffff0089764e8",
+    "h11_read_high_store": "0xfffffff00895d448",
+    "h11_read_low_store": "0xfffffff00895d440",
+    "h11_write_consumer": "0xfffffff00895f9dc",
+    "host_stats_signature": "0xfffffff00a1f0d04",
+    "host_stats_variant": "umull",
+    "hwx_cpu_subtype": 6,
+    "kernel_bss_end": "0xfffffff00adb4f48",
+    "kernel_data_segment_end": "0xfffffff00adb8000",
+    "read_context_planes": [
+      251,
+      252
+    ],
+    "read_sink_planes": [
+      235,
+      236
+    ],
+    "scratch_base": "0xfffffff00adb5000",
+    "scratch_derivation": "final page-aligned 0x3000 bytes of the kernel __DATA linker padding; __bss ends 0xfffffff00adb4f48 and the writable segment ends 0xfffffff00adb8000; padding 0x30b8, scratch starts 0xb8 above __bss end",
+    "trace_counter_offset": "0x1ca28",
+    "trace_ring_offset": "0x4a28",
+    "write_sink_planes": [
+      91,
+      92
+    ]
+  },
+  "kernel_sha256": "de463e15934e22b9a5e516e2556496ff7a6f63da91120c894c8f0ec77b5f7c64",
+  "machine": "iPhone15,3",
+  "notes": [
+    "Kernel addresses come from tools/target_profile.py on the 24B156 iPhone15,3 fileset kernelcache (sha256 above). The h11_* evidence addresses, plane geometry and hwx_cpu_subtype come from the same build's com.apple.driver.AppleH11ANEInterface kext (h11_kext_sha256 above).",
+    "hwx_cpu_subtype 6: initializeANESoCConfig maps the DeviceTree ane-type 144 (0x90) to field +0x90 = 6 (arch string h15), the value published as ANEDevicePropertyANECPUSubType; the same switch gives 3 for ane-type 8 (the iPhone12,* rows) and 11 for ane-type 0x310 (the iPhone19,* rows).",
+    "Subtype 6 has no native HWX carrier. templateNamed: admits only subtype 7 or the profile subtype, so the generic subtype-7 carriers are retargeted to 6; the device run resolved the generic read layout (HWX_LAYOUT generic_read, source_run=7) and verified read/write_max/write_exact/zero64 at hwx_subtype=6.",
+    "Bulk-read slots are decoded from the host_statistics64 table at 0xfffffff00ace80c8 (flavor 3/count 4 -> slot 7 -> 0xfffffff00ad758ec; flavor 5/count 12 -> slot 2 -> 0xfffffff00ad757f0). The device run exercised the standard kernel I/O proof, not the acknowledged bulk session."
+  ],
+  "runtime_validated": true,
+  "runtime_validation": {
+    "date": "2026-12-26",
+    "deinit": "KRW DEINIT PASS relay_restored=1",
+    "device": "iPhone15,3 / 24B156",
+    "init": "KRW_API INIT ready capabilities=0xbff",
+    "kaslr": "slide 0x438b4000, kernel base 0xfffffff04a8c0000 (LZFSE disclosure 1621 ms, 27 votes to 8)",
+    "kread_oracle": "0xfffffff04da5c400 -> 0xd503201f14000a49",
+    "proof": "KRW PROOF PASS total_ms=56337; KWRITE 0xfffffff04e66b813 size=0xd unaligned=1 cross_qword=1 neighbors=preserved restore=exact"
+  },
+  "schema": 1,
+  "status": "runtime-validated",
+  "templates_validated": true
+}

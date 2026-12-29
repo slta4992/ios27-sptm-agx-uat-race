@@ -1,0 +1,68 @@
+{
+  "addresses": {
+    "bulk_read_ack_control_base": "0xfffffe000b798150",
+    "bulk_read_ack_data_base": "0xfffffe000b8991d0",
+    "bulk_read_control_base": "0xfffffe000b798218",
+    "bulk_read_data_base": "0xfffffe000b8992cc",
+    "host_vm_info64_control_base": "0xfffffe000b798128",
+    "host_vm_info64_data_base": "0xfffffe000b899030",
+    "host_vm_info64_size": "0x1a0",
+    "image_size": "0x4a38000",
+    "scratch_base": "0xfffffe000ba13b38",
+    "scratch_size": "0x3000",
+    "static_kernel_base": "0xfffffe000700c000",
+    "text_exec_base": "0xfffffe000abcc000",
+    "text_exec_probe_size": "0x100000",
+    "trace_ring_base": "0xfffffe000b9feb38",
+    "trace_ring_counter": "0xfffffe000ba16b38"
+  },
+  "ane_interface": "com.apple.driver.AppleH16ANEInterface",
+  "build": "24B91034",
+  "evidence": {
+    "graphics_data_base": "0xfffffe000b9fa110",
+    "graphics_data_size": "0x1ca48",
+    "h16_kext_text_exec_sha256": "8ab4aaa27af2295abe70b5661699055aa0250382d50a913ea68910e4a59520b6",
+    "host_stats_signature": "0xfffffe000ac4a7a0",
+    "host_stats_variant": "maddpt",
+    "hwx_cpu_subtype": 11,
+    "read_post_object_link_offset": "0x0",
+    "read_sink_planes": [
+      235,
+      236
+    ],
+    "remote_call_offsets": "docs/IPHONE19_4_24B91034.md",
+    "scratch_base": "0xfffffe000ba13b38",
+    "scratch_derivation": "last 0x3000 bytes of the IOMobileGraphicsFamily trace ring below the counter, the ipad16,1-24B156 construction",
+    "trace_counter_offset": "0x1ca28",
+    "trace_ring_offset": "0x4a28",
+    "write_sink_planes": [
+      91,
+      92
+    ]
+  },
+  "kernel_sha256": "76c97588efa58617be1efcd4281ee207255fbd4ad8e3cf4354b21d07a9e2fef4",
+  "machine": "iPhone19,4",
+  "notes": [
+    "Kernel addresses come from OffsetFinder2 (the same generator as tools/offsetfinder2 in PR #6 and tools/target_profile.py) on the 24B91034 iPhone19,4 fileset kernelcache (sha256 above). The same derivation reproduces the shipped iphone19,4-24A94425 row.",
+    "The 27.2.x AppleH16ANEInterface kext (sha256 above) has the 24B156 caller geometry: the consumer keeps x27 at planes 235/236, the immediate caller keeps x25 at 91/92, and the read handler loads the legacy +0x2748/+0x2750 pair. Its planar helper, immediate caller and read handler are instruction-identical to the iPhone18,2 / 24B156 kext apart from data offsets.",
+    "Zero carrier is the single-pair zero_template with the 0xfef plan, as ipad16,1-24B156 and iphone18,2-24B156.",
+    "The pre-__LINKINFO padding that holds scratch on 24A94425 shrank to 0x2530 bytes on this build, and the kernel __KLDDATA tail padding is jettisoned at boot (a store there faults), so scratch uses the trace-ring tail. Read setup zeroes the trace counter on every setup and retarget on that placement."
+  ],
+  "runtime_validated": true,
+  "runtime_validation": {
+    "ane_program_budget": "each standard kernel read leaves about 10 programs in the ANE driver (totalPrograms 3 -> 42 per proof run, flat across rejected exact-write loads); program creation fails with 0xe00002be (error 54) at 127 programs, after two proof runs and a name-walk Demo session on one boot; reboot recovers. unloadModel on a rejected load does not release the program; a Demo run launched with --rc-target-pid retains none",
+    "date": "2026-12-26",
+    "device": "iPhone19,4 / 24B91034",
+    "init": "KRW_API INIT ready capabilities=0xfef elapsed_ms=4211 (run 1), 3706 (run 2)",
+    "kaslr": "slide 0x373a4000, kernel base 0xfffffe003e3b0000 (LZFSE disclosure 1015 ms, 164 votes to 25) and slide 0x312ec000 on a later boot (877 ms, 31 votes to 9); kernelcache UUID 49A73311-6FC8-3834-8DD5-96BD5BCBBEA5 matched kern.uuid",
+    "kread_oracle": "0xfffffe003beb8400 -> 0x14000a24d503409f",
+    "proof": "KRW_API PROBE PASS on two consecutive runs (84207 ms and 87483 ms); KREAD PASS; KWRITE PASS size=0xd unaligned=1 cross_qword=1 neighbors=preserved restore=exact; 4 kreadbuf and 2 kwritebuf passes per run; 19 relay restores per run, all restore_verified=1",
+    "remote_call_cleanup": "RC DUO CLEANUP target_handler_retained=1 reason=threads-ro-rotated reboot_required=1; state, fields and task guard restored; boot-scoped exception handler retained, full reboot before another RemoteCall attempt",
+    "remote_call_getpid": "RC DUO RESULT function=getpid value=37 expected=37",
+    "remote_call_overlay": "RC DUO CALL overlay=PASS window=0x0200007474de5800 image_view=0x0600007477bef200 restore=outer-run-loop (57 remote calls, all valid=1); repeated on a fresh boot with --rc-target-pid 37: overlay=PASS window=0x0b00007ca2825c00 image_view=0x0a00007cb3a40500, about 50 s, 1809 rejected loads and no retained program",
+    "transport": "bounded-post-store-reject on every carrier load (com.apple.appleneuralengine error 53 after the store), 2560 loads per run with exception=0"
+  },
+  "schema": 1,
+  "status": "runtime-validated",
+  "templates_validated": true
+}
