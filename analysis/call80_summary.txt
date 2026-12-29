@@ -1,0 +1,306 @@
+# call80_summary.txt — generated from agxg16p.txt (com.apple.AGXG16P disasm)
+# Command: awk (see README / this script)
+
+FN: sub_fffffff0083184b0:
+CALL line 3643 : 0xfffffff008318664:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083184b0:
+CALL line 3667 : 0xfffffff0083186b8:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083184b0:
+CALL line 3690 : 0xfffffff00831870c:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00831f2d8:
+CALL line 11396 : 0xfffffff00831f390:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083246f8:
+CALL line 20412 : 0xfffffff008327804:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832d2ec:
+CALL line 26692 : 0xfffffff00832d38c:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832d474:
+CALL line 26793 : 0xfffffff00832d500:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832d474:
+CALL line 26808 : 0xfffffff00832d538:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832d474:
+CALL line 26826 : 0xfffffff00832d57c:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832d474:
+CALL line 26841 : 0xfffffff00832d5b4:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832f64c:
+CALL line 29217 : 0xfffffff00832f738:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00832f64c:
+CALL line 29277 : 0xfffffff00832f814:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083317f8:
+CALL line 31533 : 0xfffffff00833182c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008332e7c:
+CALL line 33153 : 0xfffffff008332ef4:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008332f84:
+CALL line 33352 : 0xfffffff0083331c0:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008333844:
+CALL line 33935 : 0xfffffff0083339e8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008333be0:
+CALL line 34155 : 0xfffffff008333cd4:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008335fb8:
+CALL line 36831 : 0xfffffff00833632c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00833a254:
+CALL line 41345 : 0xfffffff00833a308:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00833a4a8:
+CALL line 41516 : 0xfffffff00833a56c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00833bc08:
+CALL line 43133 : 0xfffffff00833bd94:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00833c770:
+CALL line 43889 : 0xfffffff00833c830:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083408e8:
+CALL line 48486 : 0xfffffff0083409c0:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083421d4:
+CALL line 50204 : 0xfffffff0083422a0:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008343648:
+CALL line 51657 : 0xfffffff0083437a8:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00834605c:
+CALL line 54489 : 0xfffffff00834610c:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00834a8e8:
+CALL line 59522 : 0xfffffff00834aa60:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00834ab74:
+CALL line 59752 : 0xfffffff00834ada4:  31 09 3f d7   blraa	x9, x17
+---
+FN: sub_fffffff00834af5c:
+CALL line 60000 : 0xfffffff00834b118:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00834b554:
+CALL line 60612 : 0xfffffff00834b9f0:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00834b554:
+CALL line 60645 : 0xfffffff00834ba68:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00834bc90:
+CALL line 60818 : 0xfffffff00834bca8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00834f408:
+CALL line 64783 : 0xfffffff00834f47c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083501c8:
+CALL line 65747 : 0xfffffff008350248:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008350328:
+CALL line 65936 : 0xfffffff0083504bc:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083546b8:
+CALL line 70855 : 0xfffffff008354924:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083546b8:
+CALL line 71610 : 0xfffffff008355458:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008356024:
+CALL line 72512 : 0xfffffff008356098:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00835b1fc:
+CALL line 78945 : 0xfffffff00835b790:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00835d8e0:
+CALL line 81214 : 0xfffffff00835d9a4:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008379f78:
+CALL line 113250 : 0xfffffff00837a134:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008380790:
+CALL line 120255 : 0xfffffff008380850:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008382fe4:
+CALL line 123141 : 0xfffffff008383058:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008383250:
+CALL line 123425 : 0xfffffff008383420:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00838f740:
+CALL line 137470 : 0xfffffff00838f76c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008396f08:
+CALL line 146577 : 0xfffffff008397120:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008397440:
+CALL line 146990 : 0xfffffff008397724:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff008397bf8:
+CALL line 147410 : 0xfffffff008397d10:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083985c0:
+CALL line 148089 : 0xfffffff00839862c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008398ea4:
+CALL line 148733 : 0xfffffff008398f18:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff008398ff8:
+CALL line 148913 : 0xfffffff008399170:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00839941c:
+CALL line 149285 : 0xfffffff008399690:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00839a048:
+CALL line 150003 : 0xfffffff00839a0c8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00839a1a8:
+CALL line 150236 : 0xfffffff00839a3f8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00839ea08:
+CALL line 155367 : 0xfffffff00839ecc8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff00839eeb0:
+CALL line 155535 : 0xfffffff00839eee8:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff00839f090:
+CALL line 155681 : 0xfffffff00839f0ec:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083a0670:
+CALL line 157309 : 0xfffffff0083a07ac:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083a2d7c:
+CALL line 159941 : 0xfffffff0083a2de8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083a35d8:
+CALL line 160934 : 0xfffffff0083a3b34:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083a3d18:
+CALL line 161085 : 0xfffffff0083a3d50:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083a4c6c:
+CALL line 162268 : 0xfffffff0083a4d38:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083a50c8:
+CALL line 162582 : 0xfffffff0083a5190:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083aef74:
+CALL line 173909 : 0xfffffff0083af0a8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b0420:
+CALL line 175395 : 0xfffffff0083b058c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b0a44:
+CALL line 175743 : 0xfffffff0083b0a5c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b1388:
+CALL line 176462 : 0xfffffff0083b1480:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b18b8:
+CALL line 176790 : 0xfffffff0083b18e4:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b18e8:
+CALL line 176825 : 0xfffffff0083b195c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b3498:
+CALL line 178819 : 0xfffffff0083b3530:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b3bfc:
+CALL line 179395 : 0xfffffff0083b3d34:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083b4e24:
+CALL line 180713 : 0xfffffff0083b5018:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083b7bac:
+CALL line 183820 : 0xfffffff0083b7bf8:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083b8860:
+CALL line 184801 : 0xfffffff0083b89a8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083ba080:
+CALL line 186579 : 0xfffffff0083ba2d4:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083bc804:
+CALL line 189294 : 0xfffffff0083bc8b0:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083bd220:
+CALL line 191147 : 0xfffffff0083be4ac:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083c1bc8:
+CALL line 194817 : 0xfffffff0083c1da8:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083c1bc8:
+CALL line 195552 : 0xfffffff0083c2818:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083c6d18:
+CALL line 200383 : 0xfffffff0083c6e04:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083c731c:
+CALL line 200843 : 0xfffffff0083c7454:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083c844c:
+CALL line 202036 : 0xfffffff0083c8520:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083c8718:
+CALL line 202219 : 0xfffffff0083c8780:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083c9cdc:
+CALL line 203760 : 0xfffffff0083c9d84:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083c9fc8:
+CALL line 204373 : 0xfffffff0083ca660:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083cac90:
+CALL line 204850 : 0xfffffff0083cad28:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083cb3e8:
+CALL line 205382 : 0xfffffff0083cb400:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083cb690:
+CALL line 205609 : 0xfffffff0083cb704:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083ccc74:
+CALL line 207257 : 0xfffffff0083ccdd8:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083cd6b0:
+CALL line 207877 : 0xfffffff0083cd6c8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083ce2b8:
+CALL line 208849 : 0xfffffff0083ce3fc:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083ce9f4:
+CALL line 209326 : 0xfffffff0083ceaac:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083cf86c:
+CALL line 210319 : 0xfffffff0083cf8d0:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d1bf4:
+CALL line 212871 : 0xfffffff0083d1dbc:  10 09 3f d7   blraa	x8, x16
+---
+FN: sub_fffffff0083d2270:
+CALL line 213220 : 0xfffffff0083d2288:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d2948:
+CALL line 213742 : 0xfffffff0083d29b8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d3088:
+CALL line 214269 : 0xfffffff0083d30a0:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d3504:
+CALL line 214650 : 0xfffffff0083d35b8:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d3e14:
+CALL line 215342 : 0xfffffff0083d3f9c:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d4624:
+CALL line 215862 : 0xfffffff0083d4698:  11 0a 1f d7   braa	x16, x17
+---
+FN: sub_fffffff0083d4f00:
+CALL line 216542 : 0xfffffff0083d4ff0:  10 09 3f d7   blraa	x8, x16
+---

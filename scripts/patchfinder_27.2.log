@@ -1,0 +1,46 @@
+=== SPTM Patchfinder (1184 KB) ===
+  570 functions, 1184 KB
+
+
+[1] ctrr_lock_boot
+  ctrr_lock_boot: func @ 0xB2B04
+  0xB2B08 (0xFFFFFFF0270B6B08): ctrr_lock_boot: MOV W0, #1 (force return)
+  0xB2B0C (0xFFFFFFF0270B6B0C): ctrr_lock_boot: RET
+
+[2] cpu_lock_system_registers
+  cpu_lock_system_regs: func @ 0xB10E4
+  0xB10E8 (0xFFFFFFF0270B50E8): cpu_lock_system_regs: MOV W0, #0
+  0xB10EC (0xFFFFFFF0270B50EC): cpu_lock_system_regs: RET
+
+[3] sptm_determine_kernel_ctrr
+  sptm_determine_ctrr: func @ 0xAF818
+  0xAF81C (0xFFFFFFF0270B381C): sptm_determine_ctrr: MOV W0, #0
+  0xAF820 (0xFFFFFFF0270B3820): sptm_determine_ctrr: RET
+
+[4] CTRR MSR instructions in SPTM
+  MSR CTRR_A_LWR_EL2 @ 0xB1368 (0xFFFFFFF0270B5368)
+  MSR CTRR_A_UPR_EL2 @ 0xB136C (0xFFFFFFF0270B536C)
+  MSR CTRR_CTL_EL2 @ 0xB138C (0xFFFFFFF0270B538C)
+  MSR CTRR_LOCK_EL2 @ 0xB1394 (0xFFFFFFF0270B5394)
+  MSR CTRR_A_LWR_EL2 @ 0xB2920 (0xFFFFFFF0270B6920)
+  MSR CTRR_A_UPR_EL2 @ 0xB2924 (0xFFFFFFF0270B6924)
+  MSR CTRR_CTL_EL2 @ 0xB2944 (0xFFFFFFF0270B6944)
+  MSR CTRR_LOCK_EL2 @ 0xB294C (0xFFFFFFF0270B694C)
+  MSR CTRR_A_LWR_EL2 @ 0xB2C88 (0xFFFFFFF0270B6C88)
+  MSR CTRR_A_UPR_EL2 @ 0xB2C8C (0xFFFFFFF0270B6C8C)
+  MSR CTRR_CTL_EL2 @ 0xB2CAC (0xFFFFFFF0270B6CAC)
+  MSR CTRR_LOCK_EL2 @ 0xB2CB4 (0xFFFFFFF0270B6CB4)
+  MSR CTRR_A_LWR_EL2 @ 0xD8DB4 (0xFFFFFFF0270DCDB4)
+  MSR CTRR_A_UPR_EL2 @ 0xD8DB8 (0xFFFFFFF0270DCDB8)
+  14 CTRR MSR instructions found
+
+[5] Key function discovery
+  xnu_ro_pagetables: func @ 0xAF818
+  sptm_init: func @ 0xAEDCC
+  amcc_cache_check: func @ 0xB2B04
+  lock_regs_dt: func @ 0xB2B04
+  bootstrap_unmap: func @ 0xBC6E4
+
+  6 patches, 22 functions found
+
+Saved to ../sptm_272_patched.raw

@@ -1,0 +1,23 @@
+# Apple binaries — never commit
+*.im4p
+*.raw
+*.bin
+*.ipsw
+*.a2s
+kernelcache*
+sptm*
+armfw*
+agx_fw*
+agx_blob*
+
+# Local test artifacts
+poc/build/
+*.o
+*.dylib
+*.dSYM/
+.DS_Store
+__pycache__/
+*.pyc
+output.csv
+*.log
+!scripts/patchfinder_*.log
