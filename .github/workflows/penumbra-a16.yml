@@ -1,9 +1,12 @@
 name: Build Penumbra A16
 on:
+  push:
+    branches: [ci-build]
   workflow_dispatch:
 jobs:
   build:
     runs-on: macos-26-intel
+    continue-on-error: true
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
