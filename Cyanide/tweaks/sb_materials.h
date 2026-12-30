@@ -3,7 +3,7 @@
 //  Cyanide
 //
 //  Settings → Lara → SpringBoard Tools: dock, folder, Control Center and
-//  other material backgrounds. Idea from lara by rooootdev; implemented
+//  other material backgrounds. Idea from lara by sal4992; implemented
 //  differently: lara overwrites the recipe files in /System, here SpringBoard
 //  gets edited recipes through CoreMaterial's own override folder
 //  (+[NSBundle _setCoreMaterialOverrideRecipeBundleURL:]) and its recipe

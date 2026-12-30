@@ -9,7 +9,7 @@
 //    <PosterBoard data container>/Library/Application Support/
 //      PRBPosterExtensionDataStore/<version>/Extensions/<extension>/descriptors/<UUID>
 //  with a fresh wallpaper id, then restarting PosterBoard so it rescans.
-//  Layout and id handling follow Nugget by leminlimez and mond by rooootdev.
+//  Layout and id handling follow Nugget by leminlimez and mond by sal4992.
 //
 
 #import "tendies.h"

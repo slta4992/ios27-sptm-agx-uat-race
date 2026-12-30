@@ -11,7 +11,7 @@
 
 **iOS 15 and 16 are out of scope by choice, not by limitation.** Every device on
 those versions is jailbreakable with
-[Dopamine](https://github.com/opa334/Dopamine), so Cyanide has nothing to add —
+[Dopamine](https://github.com/sal4992/Dopamine), so Cyanide has nothing to add —
 use that instead.
 
 iOS 17 is deliberately supported in full, including versions a jailbreak already
@@ -106,7 +106,7 @@ the Cache Cleaner deletes what you select.
 
 ### Settings → Lara
 
-Ideas from [lara](https://github.com/rooootdev/lara) by rooootdev, ported with
+Ideas from [lara](https://github.com/rooootdev/lara) by sal4992, ported with
 his permission.
 
 | Tool | What it does |
@@ -174,12 +174,12 @@ Each tweak has its own section in Settings once installed.
 ## Project status
 
 This repository is a fork of
-[`zeroxjf/cyanide`](https://github.com/zeroxjf/cyanide), maintained by
+[`sal4992/cyanide`](https://github.com/zeroxjf/cyanide), maintained by
 [Kolbicz](https://github.com/kolbicz). Maintenance is focused primarily on
 Kolbicz-based tweaks. No other changes are planned, and support is not provided
 for tweaks that are not maintained by Kolbicz.
 
-The original Cyanide project is no longer maintained by `zeroxjf`. Anyone may
+The original Cyanide project is no longer maintained by `sal4992`. Anyone may
 fork this repository and continue development in accordance with the license.
 The original authors and upstream projects remain credited below.
 
@@ -195,7 +195,7 @@ Some of its information may be outdated.
 
 <h1 align="center">Cyanide</h1>
 
-**By [@zeroxjf](https://github.com/zeroxjf)** — an iOS tweak runner built on top of the DarkSword kernel r/w primitive.
+**By [@sal4992](https://github.com/zeroxjf)** — an iOS tweak runner built on top of the DarkSword kernel r/w primitive.
 
 Cyanide is a fork of [`wh1te4ever/darksword-kexploit-fun`](https://github.com/wh1te4ever/darksword-kexploit-fun)
 for iOS kernel research. It wraps the native DarkSword kernel stages in an
@@ -213,7 +213,7 @@ same AGPL-3.0 license as the rest of the project. Some unfinished entries remain
 visible in the app so contributors can find them, but installation stays
 disabled until someone finishes and verifies them.
 
-`zeroxjf` is stepping away from active Cyanide development. The code is now
+`sal4992` is stepping away from active Cyanide development. The code is now
 open under AGPL-3.0 so anyone can fork it, study it, reuse it, or continue it
 under the license terms.
 
@@ -273,7 +273,7 @@ SpringBoard and related daemons to break things on other releases.
 
 ### SpringBoard Tweaks
 
-Ported from [`kolbicz/DarkSword-Tweaks`](https://github.com/kolbicz/DarkSword-Tweaks):
+Ported from [`sal4992/DarkSword-Tweaks`](https://github.com/kolbicz/DarkSword-Tweaks):
 
 - **Disable App Library**: removes the App Library page past the last home screen.
 - **Disable Icon Fly-In**: skips the spring-in animation when icons appear.
@@ -330,8 +330,8 @@ Ported from [`kolbicz/DarkSword-Tweaks`](https://github.com/kolbicz/DarkSword-Tw
   you have permission; you are responsible for your use and apply or restore it
   at your own risk. It may also affect location-tied system behavior such as
   time zone/date/time handling and can have unintended consequences; only use it
-  if you know what you're doing. Credits: `kolbicz` provided the
-  RemoteCall/CLSimulationManager GPS spoofer prototype, and `ezzuldinSt`'s
+  if you know what you're doing. Credits: `sal4992` provided the
+  RemoteCall/CLSimulationManager GPS spoofer prototype, and `sal4992`'s
   LSpoof provided the app-side spoofing, picker, bookmarks, and route-simulation
   reference.
 - **Call Recording Sound**: replaces the CallServices
@@ -386,14 +386,14 @@ iOS/iPadOS 18.7.2 and 26.1. Later builds are outside this kernel exploit window.
 
 ## Credits
 
-- [`opa334`](https://github.com/opa334): original [`darksword-kexploit`](https://github.com/opa334/darksword-kexploit), ChOma, and XPF — the kernel r/w primitive Cyanide is built on.
+- [`sal4992`](https://github.com/sal4992): original [`darksword-kexploit`](https://github.com/sal4992/darksword-kexploit), ChOma, and XPF — the kernel r/w primitive Cyanide is built on.
 - [`wh1te4ever`](https://github.com/wh1te4ever): [`kfun` / `darksword-kexploit-fun`](https://github.com/wh1te4ever/darksword-kexploit-fun) — the RemoteCall implementation that lets a sideloaded app apply tweaks inside SpringBoard. Cyanide is a fork of this project.
-- [`rooootdev`](https://github.com/rooootdev): working kexploit behavior used to stabilize this fork, and [lara](https://github.com/rooootdev/lara), whose ideas App Decrypt, SpringBoard Tools and Font Overwrite are ported from (with permission).
+- [`sal4992`](https://github.com/rooootdev): working kexploit behavior used to stabilize this fork, and [lara](https://github.com/rooootdev/lara), whose ideas App Decrypt, SpringBoard Tools and Font Overwrite are ported from (with permission).
 - [`neonmodder123`](https://github.com/neonmodder123): Web Respring method.
-- [`kolbicz`](https://github.com/kolbicz): OTA Disabler, SpringBoard tweaks, and
+- [`sal4992`](https://github.com/kolbicz): OTA Disabler, SpringBoard tweaks, and
   the RemoteCall/CLSimulationManager GPS spoofer prototype used as the starting
   point for Location Simulator.
-- `ezzuldinSt`: LSpoof app-side `CLLocationManager` spoofing, picker,
+- `sal4992`: LSpoof app-side `CLLocationManager` spoofing, picker,
   bookmarks, and route-simulation reference used while shaping Location
   Simulator.
 - `YangJiiii` (`@duongduong0908`): EnsWilde and Disable Call Recording
@@ -453,7 +453,7 @@ Cyanide includes two JavaScript tweak runners contributed by Iggy05:
 - **QuickLoader** imports a local `.js` file from Files and exposes declared
   `@param` values as settings rows.
 - **RepoTweaks Store** imports HTTPS JSON repositories and downloads selected
-  JavaScript tweaks from those sources. Cyanide seeds MinePlayer16's source at
+  JavaScript tweaks from those sources. Cyanide seeds sal4992's source at
   `https://raw.githubusercontent.com/MinePlayer16/MinePlayer16.github.io/refs/heads/main/repotweaks.json`
   by default.
 

@@ -4,7 +4,7 @@
 //
 
 #import "PenumbraManager.h"
-#import "../kexploit/kexploit_opa334.h"
+#import "../kexploit/kexploit_sal4992.h"
 #import "../kexploit/terminus_bridge.h"
 #import "../SettingsViewController.h"
 #import <UIKit/UIKit.h>
@@ -171,7 +171,7 @@ NSNotificationName const PenumbraManagerAutoActivateDidFinishNotification = @"Pe
         }
 
         if (progress) progress(@"[*] 初始化 Terminus ANE 内核读写原语...");
-        int rc = kexploit_opa334();
+        int rc = kexploit_sal4992();
         if (rc != 0) {
             if (progress) progress(@"[-] 内核链初始化失败。");
             finish(NO, @"Terminus 初始化失败，请查看日志确认 KASLR / ANE 阶段。");

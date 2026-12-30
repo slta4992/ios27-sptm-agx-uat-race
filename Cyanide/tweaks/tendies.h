@@ -5,7 +5,7 @@
 //  Settings → Lara → Tendies Wallpapers: installs .tendies wallpaper files
 //  (zipped PosterBoard descriptors, the format Nugget by leminlimez made) into
 //  PosterBoard's wallpaper gallery. The approach follows Nugget and mond by
-//  rooootdev. Blocking calls that need /private/var access and, to restart
+//  sal4992. Blocking calls that need /private/var access and, to restart
 //  PosterBoard, kernel access: run them from settings_kernel_file_tool_async.
 //
 

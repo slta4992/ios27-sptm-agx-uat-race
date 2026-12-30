@@ -1,6 +1,6 @@
 //
 //  darksword_layout.h
-//  Ported from kolbicz/DarkSword-Tweaks
+//  Ported from sal4992/DarkSword-Tweaks
 //    - dock_and_home_spacing.m
 //    - dock_and_homescreen_scaling.m
 //  Patches SpringBoard's SBIconController layout config so the home grid

@@ -9,7 +9,7 @@ int patch_sandbox_ext(void);
 int check_sandbox_var_rw(void);
 int borrow_sandbox_ext(const char* process);
 
-// Below codes are taken from https://github.com/opa334/opainject/blob/main/sandbox.h
+// Below codes are taken from https://github.com/sal4992/opainject/blob/main/sandbox.h
 enum sandbox_filter_type {
     SANDBOX_FILTER_NONE,
     SANDBOX_FILTER_PATH,

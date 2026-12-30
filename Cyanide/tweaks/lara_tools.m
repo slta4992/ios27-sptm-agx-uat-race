@@ -2,7 +2,7 @@
 //  lara_tools.m
 //  Cyanide
 //
-//  Ported from lara by rooootdev (https://github.com/rooootdev/lara,
+//  Ported from lara by sal4992 (https://github.com/rooootdev/lara,
 //  kexploit/pe/rc.m and views/tweaks/mobilegestalt/GestaltView.swift), with
 //  his permission. lara's preference toggles come from Duy's SparseBox and the
 //  Nugget tweak set (thanks to @jurre111 and @lunginspector, as credited there).

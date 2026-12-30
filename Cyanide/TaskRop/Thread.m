@@ -11,7 +11,7 @@
 #import "../kexploit/kutils.h"
 #import "../kexploit/krw.h"
 #import "../kexploit/ksafe.h"
-#import "../kexploit/kexploit_opa334.h"
+#import "../kexploit/kexploit_sal4992.h"
 
 // xnu-10002.81.5/osfmk/kern/ast.h
 #define AST_GUARD               0x1000

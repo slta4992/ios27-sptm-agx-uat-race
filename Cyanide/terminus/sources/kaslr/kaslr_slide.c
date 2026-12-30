@@ -1,4 +1,4 @@
-/* Freed-page KASLR resolver by @ecc521 (https://x.com/ecc521).
+/* Freed-page KASLR resolver by @sal4992 (https://x.com/ecc521).
  *
  * kaslr_slide: recover the kernel's KASLR slide from the pages the trigger
  * in leak.c returns, as the user running it. iOS only; the app builds this

@@ -13,6 +13,7 @@
 NS_ASSUME_NONNULL_BEGIN
 
 FOUNDATION_EXPORT NSString * const CyanideLanguageEnglish;
+FOUNDATION_EXPORT NSString * const CyanideLanguageArabic;
 FOUNDATION_EXPORT NSString * const CyanideLanguageSimplifiedChinese;
 FOUNDATION_EXPORT NSString * const CyanideLanguagePreferenceKey;
 
@@ -23,6 +24,9 @@ FOUNDATION_EXPORT NSString * _Nullable CyanideLocalized(NSString * _Nullable eng
 /// Installs the UIKit translation hooks and loads the active pack. Call once
 /// before UIApplicationMain.
 FOUNDATION_EXPORT void CyanideLanguageInstall(void);
+
+/// YES when the active pack is right-to-left (Arabic).
+FOUNDATION_EXPORT BOOL CyanideLanguageIsRTL(void);
 
 /// Active supported language code. Follows the system when no override is stored.
 FOUNDATION_EXPORT NSString *CyanideLanguageCurrentCode(void);

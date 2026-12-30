@@ -8,7 +8,7 @@ A MobileGestalt editor for device features, and folder sizes in the File Browser
 
 ## New
 
-- **MobileGestalt** (Settings → Lara → MobileGestalt, [#17](https://github.com/kolbicz/Cyanide/issues/17)): switches device features on or off by editing iOS's cached device answers. Ported from lara by rooootdev with his permission; keys from Nugget by leminlimez and SparseBox by khanhduytran0.
+- **MobileGestalt** (Settings → Lara → MobileGestalt, [#17](https://github.com/kolbicz/Cyanide/issues/17)): switches device features on or off by editing iOS's cached device answers. Ported from lara by sal4992 with his permission; keys from Nugget by leminlimez and SparseBox by sal4992.
   - **Features:** Dynamic Island, Always-On Display, charge limit, boot chime, Camera Control and Action Button settings, Apple Intelligence, region restrictions, iPadOS apps and Stage Manager, internal flags and more. Features this device already has are marked as built in.
   - **Remove China Restrictions (Experimental):** for mainland China models (FaceTime Audio, eSIM and others). Idea and values from GestaltX by huamidev.
   - **Screen shape, model name and model** can be changed too.

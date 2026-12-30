@@ -382,7 +382,7 @@ static BOOL scene_is_power_url(NSURL *url) {
 }
 
 // Strictly parses cyanide://location-services/<toggle|on|off>
-// [?keepInSwitcher=<1|0>][&log=<1|0>] (also under the com.sociart.penumbra
+// [?keepInSwitcher=<1|0>][&log=<1|0>] (also under the com.sal4992.penumbra
 // and penumbra schemes). Anything else — another scheme, extra path parts, an unknown
 // action or option, or an unclear value — is rejected, never treated as a
 // toggle. Returns NO with *error set.
@@ -399,7 +399,7 @@ static BOOL scene_parse_location_url(NSURL *url, int *desiredOut, BOOL *keepCard
 {
     NSURLComponents *c = [NSURLComponents componentsWithURL:url resolvingAgainstBaseURL:NO];
     NSString *scheme = c.scheme.lowercaseString;
-    if (!c || !([scheme isEqualToString:@"cyanide"] || [scheme isEqualToString:@"com.sociart.penumbra"] ||
+    if (!c || !([scheme isEqualToString:@"cyanide"] || [scheme isEqualToString:@"com.sal4992.penumbra"] ||
                   [scheme isEqualToString:@"penumbra"])) {
         *error = @"Unsupported link.";
         return NO;

@@ -29,7 +29,7 @@
 #import "PAC.h"
 #import "Thread.h"
 #import "MigFilterBypassThread.h"
-#import "../kexploit/kexploit_opa334.h"
+#import "../kexploit/kexploit_sal4992.h"
 #import "../kexploit/ksafe.h"
 #import "../kexploit/krw.h"
 #import "../kexploit/offsets.h"
@@ -604,9 +604,9 @@ static bool rc_thread_tried_this_init(const uint64_t *tried, int triedCount,
 // likely to have been reused).
 // ---------------------------------------------------------------------------
 #define RC_TRIED_BLACKLIST_MAX 16
-static NSString * const kRCTriedBlacklistKey        = @"com.zeroxjf.cyanide.rc.neverTrapThreads.v1";
-static NSString * const kRCTriedBlacklistBootUUIDKey = @"com.zeroxjf.cyanide.rc.neverTrapThreads.bootuuid";
-static NSString * const kRCTriedBlacklistBootSecKey  = @"com.zeroxjf.cyanide.rc.neverTrapThreads.bootsec";
+static NSString * const kRCTriedBlacklistKey        = @"com.sal4992.cyanide.rc.neverTrapThreads.v1";
+static NSString * const kRCTriedBlacklistBootUUIDKey = @"com.sal4992.cyanide.rc.neverTrapThreads.bootuuid";
+static NSString * const kRCTriedBlacklistBootSecKey  = @"com.sal4992.cyanide.rc.neverTrapThreads.bootsec";
 static uint64_t g_rc_tried_blacklist[RC_TRIED_BLACKLIST_MAX];
 static int g_rc_tried_blacklist_count = 0;
 static int g_rc_tried_blacklist_state = 0;   // 0 = not loaded, 1 = loaded, -1 = stale boot (ignore; first add re-stamps)
@@ -1407,7 +1407,7 @@ static bool remote_call_should_log_result(const char *name, bool stable)
 }
 
 #define CY_VPHONE_BRIDGE_MAGIC 0x43595342u
-#define CY_VPHONE_BRIDGE_SOCK "/private/var/mobile/Library/Caches/com.zeroxjf.cyanide.vphone-springboard.sock"
+#define CY_VPHONE_BRIDGE_SOCK "/private/var/mobile/Library/Caches/com.sal4992.cyanide.vphone-springboard.sock"
 
 typedef struct __attribute__((packed)) {
     uint32_t magic;

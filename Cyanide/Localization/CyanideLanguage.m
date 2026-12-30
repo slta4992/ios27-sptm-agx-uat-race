@@ -15,8 +15,11 @@ static NSString *gLanguageCode;
 static NSDictionary<NSString *, NSString *> *gStrings;
 static NSArray<NSDictionary *> *gPatterns;
 
+NSString * const CyanideLanguageArabic = @"ar";
+
 NSArray<NSString *> *CyanideLanguageSupportedCodes(void) {
-    return @[ CyanideLanguageEnglish, CyanideLanguageSimplifiedChinese ];
+    return @[ CyanideLanguageEnglish, CyanideLanguageArabic,
+              CyanideLanguageSimplifiedChinese ];
 }
 
 static BOOL CyanideLanguageIsSupported(NSString *code) {
@@ -24,6 +27,7 @@ static BOOL CyanideLanguageIsSupported(NSString *code) {
 }
 
 NSString *CyanideLanguageNativeName(NSString *code) {
+    if ([code isEqualToString:CyanideLanguageArabic]) return @"العربية";
     if ([code isEqualToString:CyanideLanguageSimplifiedChinese]) return @"简体中文";
     if ([code isEqualToString:CyanideLanguageEnglish]) return @"English";
     return code ?: @"";
@@ -35,10 +39,15 @@ static NSString *CyanideLanguageSystemName(void) {
 
 NSString *CyanideLanguageSystemCode(void) {
     for (NSString *preferred in [NSLocale preferredLanguages]) {
+        if ([preferred hasPrefix:@"ar"]) return CyanideLanguageArabic;
         if ([preferred hasPrefix:@"zh"]) return CyanideLanguageSimplifiedChinese;
         if ([preferred isEqualToString:@"en"] || [preferred hasPrefix:@"en-"]) return CyanideLanguageEnglish;
     }
     return CyanideLanguageEnglish;
+}
+
+BOOL CyanideLanguageIsRTL(void) {
+    return [CyanideLanguageCurrentCode() isEqualToString:CyanideLanguageArabic];
 }
 
 NSString *CyanideLanguageCurrentCode(void) {
@@ -153,6 +162,36 @@ static void CYSwizzleClass(Class cls, SEL original, SEL replacement) {
     Method b = class_getClassMethod(cls, replacement);
     if (a && b) method_exchangeImplementations(a, b);
 }
+
+@implementation UILabel (CyanideLanguageRTL)
+- (void)cy_rtl_setTextAlignment:(NSTextAlignment)alignment {
+    if (CyanideLanguageIsRTL()) {
+        if (alignment == NSTextAlignmentLeft) alignment = NSTextAlignmentRight;
+        else if (alignment == NSTextAlignmentRight) alignment = NSTextAlignmentLeft;
+    }
+    [self cy_rtl_setTextAlignment:alignment];
+}
+@end
+
+@implementation UITextField (CyanideLanguageRTL)
+- (void)cy_rtl_setTextAlignment:(NSTextAlignment)alignment {
+    if (CyanideLanguageIsRTL()) {
+        if (alignment == NSTextAlignmentLeft) alignment = NSTextAlignmentRight;
+        else if (alignment == NSTextAlignmentRight) alignment = NSTextAlignmentLeft;
+    }
+    [self cy_rtl_setTextAlignment:alignment];
+}
+@end
+
+@implementation UITextView (CyanideLanguageRTL)
+- (void)cy_rtl_setTextAlignment:(NSTextAlignment)alignment {
+    if (CyanideLanguageIsRTL()) {
+        if (alignment == NSTextAlignmentLeft) alignment = NSTextAlignmentRight;
+        else if (alignment == NSTextAlignmentRight) alignment = NSTextAlignmentLeft;
+    }
+    [self cy_rtl_setTextAlignment:alignment];
+}
+@end
 
 @implementation UILabel (CyanideLanguage)
 - (void)cy_language_setText:(NSString *)text {
@@ -322,8 +361,14 @@ void CyanideLanguageInstall(void) {
         CYSwizzleClass(UIMenu.class,
                        @selector(menuWithTitle:image:identifier:options:children:),
                        @selector(cy_language_menuWithTitle:image:identifier:options:children:));
+        CYSwizzleInstance(UILabel.class, @selector(setTextAlignment:),
+                          @selector(cy_rtl_setTextAlignment:));
+        CYSwizzleInstance(UITextField.class, @selector(setTextAlignment:),
+                          @selector(cy_rtl_setTextAlignment:));
+        CYSwizzleInstance(UITextView.class, @selector(setTextAlignment:),
+                          @selector(cy_rtl_setTextAlignment:));
         CyanideLanguageReload();
-        BOOL rtl = [CyanideLanguageCurrentCode() isEqualToString:@"ar"];
+        BOOL rtl = CyanideLanguageIsRTL();
         [UIView appearance].semanticContentAttribute =
             rtl ? UISemanticContentAttributeForceRightToLeft
                 : UISemanticContentAttributeForceLeftToRight;

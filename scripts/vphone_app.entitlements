@@ -3,12 +3,12 @@
 <plist version="1.0">
 <dict>
     <key>application-identifier</key>
-    <string>CYANIDE.com.zeroxjf.ios-cyanide1</string>
+    <string>CYANIDE.com.sal4992.ios-cyanide1</string>
     <key>com.apple.developer.team-identifier</key>
     <string>CYANIDE</string>
     <key>keychain-access-groups</key>
     <array>
-        <string>CYANIDE.com.zeroxjf.ios-cyanide1</string>
+        <string>CYANIDE.com.sal4992.ios-cyanide1</string>
     </array>
     <key>get-task-allow</key>
     <true/>

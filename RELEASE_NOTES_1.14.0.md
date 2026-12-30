@@ -8,7 +8,7 @@ Font Overwrite, including the Lock Screen clock, and SpringBoard Tools that appl
 
 ## New
 
-- **Font Overwrite** (Settings → Lara): replace the system font, its italic and monospaced variants, or the **Lock Screen clock** with a font of your own. Thanks to [@rooootdev](https://github.com/rooootdev), whose lara this idea comes from.
+- **Font Overwrite** (Settings → Lara): replace the system font, its italic and monospaced variants, or the **Lock Screen clock** with a font of your own. Thanks to [@sal4992](https://github.com/rooootdev), whose lara this idea comes from.
   - The font is replaced in memory only. Nothing on the sealed system volume changes, and a restart always brings the original back. **Restore** does it without a restart (the original is backed up first).
   - Import a `.ttf`, `.otf` or `.ttc` from Files, tap it and pick what to replace. It has to be the same size as the system's font or smaller.
   - A plain font is adapted on the device so iOS accepts it as the system font (its weights and names, like lara's font patcher). Fonts with PostScript (CFF) outlines can't be adapted.

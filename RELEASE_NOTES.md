@@ -31,12 +31,12 @@ activity, omit it.
 
 ### v1.42.0 - 2026-12-14
 
-- [x] New Automation Banners tool (System, by kolbicz): Hide Automation Banners turns Shortcuts' notifications off, which removes the "Running your automation" banner that Bluetooth, Wi-Fi, Location, Email and Message automations always show; the automations still run. A one-time action like OTA Updates: iOS saves the setting, so it stays after a respring and a reboot. Show Automation Banners turns them back on, and Read Current Status reports which is set. Also hides Shortcuts' other notifications ("Notify When Run", errors).
+- [x] New Automation Banners tool (System, by sal4992): Hide Automation Banners turns Shortcuts' notifications off, which removes the "Running your automation" banner that Bluetooth, Wi-Fi, Location, Email and Message automations always show; the automations still run. A one-time action like OTA Updates: iOS saves the setting, so it stays after a respring and a reboot. Show Automation Banners turns them back on, and Read Current Status reports which is set. Also hides Shortcuts' other notifications ("Notify When Run", errors).
 - [x] Settings → About → Share Live Log: send the continuous live log (every line across runs and launches) by AirDrop, Files or any other share option.
 
 ### v1.41.0 - 2026-12-07
 
-- [x] New Auto-Close Switcher Cards tweak (SpringBoard, by kolbicz): when one of the apps you choose quits, its App Switcher card is removed as if you had swiped it away. Works for any app whose process ends, including apps that open another app and quit, which otherwise leave an empty card every time; apps that are only in the background keep their card. Pick the apps from a searchable list with icons; a run sets it up, and it lasts until the next respring.
+- [x] New Auto-Close Switcher Cards tweak (SpringBoard, by sal4992): when one of the apps you choose quits, its App Switcher card is removed as if you had swiped it away. Works for any app whose process ends, including apps that open another app and quit, which otherwise leave an empty card every time; apps that are only in the background keep their card. Pick the apps from a searchable list with icons; a run sets it up, and it lasts until the next respring.
 - [x] CarPlay without Siri is now a tool instead of a package: open it and tap Lift CarPlay Lock-out while the car is connected. The Control Center button, the Shortcuts action and cyanide://carplay work without turning anything on first, and it no longer shows up as Already Active.
 - [x] SBCustomizer: choose the app for Auto-add to Dock from a searchable list of installed apps instead of typing its bundle ID.
 - [x] Fixed SpringBoard tweaks (SBCustomizer, Home Layout Extras, SpringBoard Tools, Locked App Previews, the DarkSword tweaks and others) showing as pending again after reopening Cyanide without a respring.
@@ -89,7 +89,7 @@ activity, omit it.
 - [x] Auto-retry failed runs. New in Settings → Launch Options: when the exploit misses, Cyanide can start the next attempt by itself until it works or reaches the attempt limit you set (1–20, default 8). Off by default. Each attempt carries the same small chance of a reboot, so the limit caps how many you take per tap.
 - [x] Run Again button. When a run fails to get kernel access, the progress screen offers Run Again right there.
 - [x] Repo sources switch. Settings → Launch Options → Repo sources turns the whole repo feature off: the Sources tab, repo packages, background refreshes and repo tweaks. Local QuickLoader .js files keep working.
-- [x] New default tweak source. The previous default source is offline. Cyanide now uses MinePlayer16's repository (MinePlayer16 / Iggy05). Tweaks you installed from the old source move over with their settings.
+- [x] New default tweak source. The previous default source is offline. Cyanide now uses sal4992's repository (sal4992 / Iggy05). Tweaks you installed from the old source move over with their settings.
 - [x] New pe_v3 exploit path. It stops before the steps most likely to reboot the device and starts a clean new attempt instead. In testing it got kernel access on about half of its attempts. On first launch, Cyanide asks once whether you want to switch to it. You can change this any time in Settings → Launch Options → A18 exploit path.
 - [x] Less waiting on attempts that can't succeed. pe_v3 now spots attempts that won't land and moves on to the next one right away instead of waiting about a minute.
 - [x] If the injection into SpringBoard gets stuck, Cyanide now notices, makes the device safe and offers a Restart Cyanide button instead of hanging. A new diagnostic option, "Controlled panic on injection wedge", restarts the device right away with a clearly labelled panic log, for bug reports.
@@ -183,7 +183,7 @@ activity, omit it.
 
 - [x] Added a Home tab with What's New, JavaScript Tweaks and RemoteCall Tweaks overviews, and community links.
 - [x] Redesigned Packages as a category browser — tap a category to see its tweaks.
-- [x] Added JavaScript tweak support by @MinePlayer16: QuickLoader for local .js files and an online Sources tab for HTTPS repos, with the zeroxjf repo (including Hide Dock) pre-installed.
+- [x] Added JavaScript tweak support by @sal4992: QuickLoader for local .js files and an online Sources tab for HTTPS repos, with the sal4992 repo (including Hide Dock) pre-installed.
 - [x] Added developer documentation in the Sources tab for writing JS tweaks and setting up a repo, with copy and share options.
 - [x] Added automatic source refresh with update detection badges on the Sources tab.
 - [x] Fixed JS runner stalls, SBCustomizer queue/apply issues, SnowBoard Lite respring delays, and kernel setup hangs on IOSurface mapping failures. Not all reported bugs are addressed yet, but this update should bring more stability overall.
@@ -214,7 +214,7 @@ activity, omit it.
 
 ### v1.2.19 - 2026-06-11
 
-- [x] Added FastLockX Lite, available to Patrons for early access, as an experimental tool that automatically unlocks the screen once Face ID is accepted; tested on iOS 18 and iOS 26, with iOS 17 support not confirmed yet. Credits: original FastLockX author Artem Kasper and Cyanide port by zeroxjf.
+- [x] Added FastLockX Lite, available to Patrons for early access, as an experimental tool that automatically unlocks the screen once Face ID is accepted; tested on iOS 18 and iOS 26, with iOS 17 support not confirmed yet. Credits: original FastLockX author Artem Kasper and Cyanide port by sal4992.
 - [x] Fixed a Patreon linking crash when returning from the in-app OAuth flow.
 
 ### v1.2.18 - 2026-06-11
@@ -316,7 +316,7 @@ activity, omit it.
 
 ### v1.2.1 - 2026-06-03
 
-- [x] Added Drag Coefficient tweak — custom SpringBoard animation speed multiplier ported from kolbicz/DarkSword-Tweaks, with a 5–200% slider (50% = 2× faster, 100% = stock).
+- [x] Added Drag Coefficient tweak — custom SpringBoard animation speed multiplier ported from sal4992/DarkSword-Tweaks, with a 5–200% slider (50% = 2× faster, 100% = stock).
 
 ### v1.2.0 - 2026-06-03
 

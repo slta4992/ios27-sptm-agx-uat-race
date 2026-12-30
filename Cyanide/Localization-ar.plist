@@ -1,0 +1,2878 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>patterns</key>
+	<array>
+		<dict>
+			<key>pattern</key>
+			<string>^No jailbreak required · v(.+)$</string>
+			<key>template</key>
+			<string>لا حاجة لكسر الحماية · v$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) pending changes?$</string>
+			<key>template</key>
+			<string>تغييرات معلّقة: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) changes?$</string>
+			<key>template</key>
+			<string>تغييرات: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) apps?$</string>
+			<key>template</key>
+			<string>تطبيقات: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) packages?$</string>
+			<key>template</key>
+			<string>حزم: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) updates?$</string>
+			<key>template</key>
+			<string>تحديثات: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) items?$</string>
+			<key>template</key>
+			<string>عناصر: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) files?$</string>
+			<key>template</key>
+			<string>ملفات: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) folders?$</string>
+			<key>template</key>
+			<string>مجلدات: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) selected$</string>
+			<key>template</key>
+			<string>محدَّد: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) installed$</string>
+			<key>template</key>
+			<string>مثبَّت: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) active$</string>
+			<key>template</key>
+			<string>نشط: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^([0-9]+) pending$</string>
+			<key>template</key>
+			<string>معلّق: $1</string>
+		</dict>
+	</array>
+	<key>strings</key>
+	<dict>
+		<key>(no information)</key>
+		<string>(لا توجد معلومات)</string>
+		<key>12h time</key>
+		<string>وقت ١٢ ساعة</string>
+		<key>15s auto-unlock window finished.</key>
+		<string>انتهت نافذة الفتح التلقائي (١٥ ثانية).</string>
+		<key>24h time</key>
+		<string>وقت ٢٤ ساعة</string>
+		<key>3-App Limit</key>
+		<string>حد ٣ تطبيقات</string>
+		<key>@_kolbicz</key>
+		<string>@sal4992</string>
+		<key>A Location Services change is already in progress.</key>
+		<string>هناك تغيير على خدمات الموقع قيد التنفيذ.</string>
+		<key>A call into launchd did not complete. Try again.</key>
+		<string>لم يكتمل نداء launchd. أعد المحاولة.</string>
+		<key>A composite glyph is damaged.</key>
+		<string>أحد الحروف المركّبة تالف.</string>
+		<key>A folder can't be pasted into itself.</key>
+		<string>لا يمكن لصق مجلد داخل نفسه.</string>
+		<key>A glyph is damaged.</key>
+		<string>أحد الحروف تالف.</string>
+		<key>A glyph outline is damaged.</key>
+		<string>مخطط أحد الحروف تالف.</string>
+		<key>A minimal tweak</key>
+		<string>تعديل بسيط</string>
+		<key>A newer Location Services request replaced this one.</key>
+		<string>طلب أحدث لخدمات الموقع حلّ محلّ هذا الطلب.</string>
+		<key>A newer refresh of this source replaced this one.</key>
+		<string>تحديث أحدث لهذا المصدر حلّ محلّ هذا.</string>
+		<key>A page of the font couldn't be mapped writable.</key>
+		<string>تعذّر جعل صفحة من الخط قابلة للكتابة.</string>
+		<key>A18 bounded search</key>
+		<string>بحث محدود A18</string>
+		<key>A18 exploit path</key>
+		<string>مسار استغلال A18</string>
+		<key>A18 interleaved search</key>
+		<string>بحث متشابك A18</string>
+		<key>A18 memory shaping</key>
+		<string>تشكيل الذاكرة A18</string>
+		<key>ANE load admission found %lu failed unloads%@%@</key>
+		<string>فحص تحميل ANE وجد %lu عمليات إلغاء تحميل فاشلة%@%@</string>
+		<key>ANE load admission is unavailable</key>
+		<string>قبول تحميل ANE غير متاح</string>
+		<key>ANE load admission lock is unavailable</key>
+		<string>قفل قبول تحميل ANE غير متاح</string>
+		<key>ANE load admission timed out with %lu pending unloads</key>
+		<string>انتهت مهلة قبول تحميل ANE مع %lu عمليات إلغاء تحميل معلّقة</string>
+		<key>ANE transport error</key>
+		<string>خطأ في ناقل ANE</string>
+		<key>ANE transport started without unload tracking</key>
+		<string>بدأ ناقل ANE بدون تتبّع إلغاء التحميل</string>
+		<key>ANE unload drain failed</key>
+		<string>فشل تجفيف إلغاء تحميل ANE</string>
+		<key>ANE unload drain found %lu failed unloads%@%@</key>
+		<string>تجفيف إلغاء تحميل ANE وجد %lu عمليات فاشلة%@%@</string>
+		<key>ANE unload drain timeout must be positive</key>
+		<string>مهلة تجفيف إلغاء تحميل ANE يجب أن تكون موجبة</string>
+		<key>About</key>
+		<string>حول</string>
+		<key>Access</key>
+		<string>الوصول</string>
+		<key>Accuracy</key>
+		<string>الدقة</string>
+		<key>Activate</key>
+		<string>تفعيل</string>
+		<key>Activate Anyway</key>
+		<string>تفعيل على أي حال</string>
+		<key>Activate Supervision</key>
+		<string>تفعيل الإشراف</string>
+		<key>Activate Tweak</key>
+		<string>تفعيل التعديل</string>
+		<key>Activation Pending</key>
+		<string>التفعيل معلّق</string>
+		<key>Activation pending</key>
+		<string>التفعيل معلّق</string>
+		<key>Activity</key>
+		<string>النشاط</string>
+		<key>Add</key>
+		<string>إضافة</string>
+		<key>Add Item</key>
+		<string>إضافة عنصر</string>
+		<key>Add Key</key>
+		<string>إضافة مفتاح</string>
+		<key>Add Source</key>
+		<string>إضافة مصدر</string>
+		<key>Add a Source</key>
+		<string>إضافة مصدر</string>
+		<key>Add to Cache Cleaner</key>
+		<string>إضافة إلى منظّف الكاش</string>
+		<key>Add to Cache Cleaner?</key>
+		<string>إضافة إلى منظّف الكاش؟</string>
+		<key>Add to Favorites</key>
+		<string>إضافة إلى المفضلة</string>
+		<key>Added by Cyanide</key>
+		<string>مضاف بواسطة Cyanide</string>
+		<key>Added by You (%lu)</key>
+		<string>مضاف بواسطتك (%lu)</string>
+		<key>Adjust options in the Settings tab</key>
+		<string>اضبط الخيارات من تبويب الإعدادات</string>
+		<key>All Keys</key>
+		<string>كل المفاتيح</string>
+		<key>All Packages</key>
+		<string>كل الحزم</string>
+		<key>All configured sources failed to refresh.</key>
+		<string>فشل تحديث كل المصادر المهيّأة.</string>
+		<key>All tweaks applied in-session.</key>
+		<string>تم تطبيق كل التعديلات داخل الجلسة.</string>
+		<key>Already Active</key>
+		<string>نشط بالفعل</string>
+		<key>Already Running</key>
+		<string>يعمل بالفعل</string>
+		<key>Already off</key>
+		<string>متوقف بالفعل</string>
+		<key>Already on</key>
+		<string>مفعّل بالفعل</string>
+		<key>Altitude</key>
+		<string>الارتفاع</string>
+		<key>Always On</key>
+		<string>دائم التشغيل</string>
+		<key>Always Select</key>
+		<string>تحديد دائم</string>
+		<key>An install is still running.</key>
+		<string>هناك تثبيت قيد التشغيل.</string>
+		<key>An item with that name already exists.</key>
+		<string>يوجد عنصر بنفس الاسم.</string>
+		<key>Another Cyanide action is running. Try again in a moment.</key>
+		<string>هناك عملية أخرى في Cyanide قيد التشغيل. حاول بعد لحظات.</string>
+		<key>Another Cyanide action is still running. Try again in a moment.</key>
+		<string>لا تزال عملية أخرى في Cyanide قيد التشغيل. حاول بعد لحظات.</string>
+		<key>Another Cyanide request is in progress.</key>
+		<string>هناك طلب آخر في Cyanide قيد التنفيذ.</string>
+		<key>Another Location Services request came first.</key>
+		<string>سبق طلبُ خدمات الموقع هذا الطلب.</string>
+		<key>Another action is already running. Try again when it has finished.</key>
+		<string>هناك عملية أخرى قيد التشغيل بالفعل. حاول بعد انتهائها.</string>
+		<key>Another action is running. Try again in a moment.</key>
+		<string>هناك عملية أخرى قيد التشغيل. حاول بعد لحظات.</string>
+		<key>App Decrypt</key>
+		<string>فك تشفير التطبيقات</string>
+		<key>App Icon</key>
+		<string>أيقونة التطبيق</string>
+		<key>App Picker</key>
+		<string>منتقي التطبيقات</string>
+		<key>App Size</key>
+		<string>حجم التطبيق</string>
+		<key>App Store Apps</key>
+		<string>تطبيقات App Store</string>
+		<key>App Switcher Grid</key>
+		<string>شبكة مبدّل التطبيقات</string>
+		<key>Apple Watch faces no longer sync from this iPhone.</key>
+		<string>أوجه Apple Watch لم تعد تتزامن من هذا الآيفون.</string>
+		<key>Apply</key>
+		<string>تطبيق</string>
+		<key>Apply Changes</key>
+		<string>تطبيق التغييرات</string>
+		<key>Apply Changes?</key>
+		<string>تطبيق التغييرات؟</string>
+		<key>Apply Installer changes right away</key>
+		<string>تطبيق تغييرات المثبّت فورًا</string>
+		<key>Apply Lock Screen Duration</key>
+		<string>تطبيق مدة شاشة القفل</string>
+		<key>Apply Now</key>
+		<string>تطبيق الآن</string>
+		<key>Apply Pairing Override</key>
+		<string>تطبيق تجاوز الاقتران</string>
+		<key>Apply Pairing Override?</key>
+		<string>تطبيق تجاوز الاقتران؟</string>
+		<key>Apply Passcode Style?</key>
+		<string>تطبيق نمط رمز القفل؟</string>
+		<key>Apply Pending</key>
+		<string>التطبيق معلّق</string>
+		<key>Apply Style Now</key>
+		<string>تطبيق النمط الآن</string>
+		<key>Apply with Tweaks</key>
+		<string>تطبيق مع التعديلات</string>
+		<key>Apps in use are left alone.</key>
+		<string>التطبيقات المستخدمة حاليًا تُترك كما هي.</string>
+		<key>Apps refill their caches as you use them.</key>
+		<string>التطبيقات تعيد ملء الكاش مع الاستخدام.</string>
+		<key>Archive entries resolve to duplicate output paths.</key>
+		<string>مداخل الأرشيف تشير إلى مسارات إخراج مكرّرة.</string>
+		<key>Archive extraction failed.</key>
+		<string>فشل استخراج الأرشيف.</string>
+		<key>Archive extraction was cancelled.</key>
+		<string>أُلغي استخراج الأرشيف.</string>
+		<key>Arm Kernel Access</key>
+		<string>تسليح وصول الكيرنل</string>
+		<key>Arrange icons by page</key>
+		<string>ترتيب الأيقونات حسب الصفحة</string>
+		<key>Arrange pages</key>
+		<string>ترتيب الصفحات</string>
+		<key>Asking SpringBoard to restart</key>
+		<string>جارٍ الطلب من SpringBoard إعادة التشغيل</string>
+		<key>Asking the system to reboot</key>
+		<string>جارٍ الطلب من النظام إعادة التشغيل</string>
+		<key>Auto Refresh</key>
+		<string>تحديث تلقائي</string>
+		<key>Auto-Close Apps</key>
+		<string>إغلاق التطبيقات تلقائيًا</string>
+		<key>Auto-Close Switcher Cards</key>
+		<string>إغلاق بطاقات المبدّل تلقائيًا</string>
+		<key>Auto-add Dock app</key>
+		<string>إضافة تطبيق الدوك تلقائيًا</string>
+		<key>Auto-add selected app to Dock</key>
+		<string>إضافة التطبيق المحدد إلى الدوك تلقائيًا</string>
+		<key>Auto-retry attempt cap</key>
+		<string>حد محاولات الإعادة التلقائية</string>
+		<key>Auto-retry failed chain runs</key>
+		<string>إعادة محاولة السلسلة تلقائيًا عند فشلها</string>
+		<key>Auto-unlock window stopped: cleanup started.</key>
+		<string>توقفت نافذة الفتح التلقائي: بدأ التنظيف.</string>
+		<key>Automation Banners</key>
+		<string>لافتات الأتمتة</string>
+		<key>Automation banners are HIDDEN. Shortcuts notifications are off.</key>
+		<string>لافتات الأتمتة مخفية. إشعارات الاختصارات متوقفة.</string>
+		<key>Automation banners are SHOWN. Shortcuts notifications are allowed.</key>
+		<string>لافتات الأتمتة ظاهرة. إشعارات الاختصارات مسموحة.</string>
+		<key>Available storage.</key>
+		<string>المساحة المتاحة.</string>
+		<key>Axon Lite</key>
+		<string>Axon Lite</string>
+		<key>Back</key>
+		<string>رجوع</string>
+		<key>Backup failed: %@</key>
+		<string>فشل النسخ الاحتياطي: %@</string>
+		<key>Battery %</key>
+		<string>نسبة البطارية</string>
+		<key>Battery Temp</key>
+		<string>حرارة البطارية</string>
+		<key>Battery sensor temperature.</key>
+		<string>حرارة مستشعر البطارية.</string>
+		<key>Battery temp</key>
+		<string>حرارة البطارية</string>
+		<key>Battery temperature + free RAM overlay</key>
+		<string>حرارة البطارية + الذاكرة الحرة كطبقة علوية</string>
+		<key>Battery, uptime, kernel access, storage</key>
+		<string>البطارية، مدة التشغيل، وصول الكيرنل، التخزين</string>
+		<key>Before You Clean</key>
+		<string>قبل التنظيف</string>
+		<key>Block if flashlight is on — In progress</key>
+		<string>منع إذا كان الفلاش شغالًا — قيد التنفيذ</string>
+		<key>Block if media is active — In progress</key>
+		<string>منع إذا كانت الوسائط تعمل — قيد التنفيذ</string>
+		<key>Block in Low Power Mode — In progress</key>
+		<string>منع في وضع الطاقة المنخفضة — قيد التنفيذ</string>
+		<key>Blockers</key>
+		<string>الموانع</string>
+		<key>BootKC kread proof failed: %@</key>
+		<string>فشل إثبات قراءة BootKC: %@</string>
+		<key>BootKC proof address overflow</key>
+		<string>تجاوز عنوان إثبات BootKC</string>
+		<key>Bottom Center</key>
+		<string>أسفل الوسط</string>
+		<key>Bottom Left</key>
+		<string>أسفل اليسار</string>
+		<key>Bottom Right</key>
+		<string>أسفل اليمين</string>
+		<key>Bottom Y offset</key>
+		<string>إزاحة Y السفلية</string>
+		<key>Bottom side inset</key>
+		<string>هامش الجهة السفلية</string>
+		<key>Bounce</key>
+		<string>ارتداد</string>
+		<key>Browse Sources</key>
+		<string>تصفّح المصادر</string>
+		<key>Browse and install JS tweaks from repos</key>
+		<string>تصفّح وثبّت تعديلات JS من المصادر</string>
+		<key>Browse files and edit plists</key>
+		<string>تصفّح الملفات وحرّر ملفات plist</string>
+		<key>Build JavaScript Tweaks</key>
+		<string>بناء تعديلات JavaScript</string>
+		<key>Build Your Own JS Tweak</key>
+		<string>ابنِ تعديل JS الخاص بك</string>
+		<key>Build a JS Tweak</key>
+		<string>بناء تعديل JS</string>
+		<key>Built into this device.</key>
+		<string>مدمج في هذا الجهاز.</string>
+		<key>Bundle ID → PNG Data</key>
+		<string>معرّف الحزمة → بيانات PNG</string>
+		<key>Bundled Info.plist was not found.</key>
+		<string>لم يتم العثور على Info.plist المضمّن.</string>
+		<key>Bundled iOS 6 plist was not found.</key>
+		<string>لم يتم العثور على ملف plist المضمّن لـ iOS 6.</string>
+		<key>C Y A N I D E</key>
+		<string>C Y A N I D E</string>
+		<key>Cache Cleaner</key>
+		<string>منظّف الكاش</string>
+		<key>Calculating… this can take a moment</key>
+		<string>جارٍ الحساب… قد يستغرق لحظات</string>
+		<key>Call Recording Disclosure</key>
+		<string>إفصاح تسجيل المكالمات</string>
+		<key>Call Recording Sound</key>
+		<string>صوت تسجيل المكالمات</string>
+		<key>Can't Change Icon</key>
+		<string>تعذّر تغيير الأيقونة</string>
+		<key>Can't Paste</key>
+		<string>تعذّر اللصق</string>
+		<key>Cancel</key>
+		<string>إلغاء</string>
+		<key>Cancel Apply</key>
+		<string>إلغاء التطبيق</string>
+		<key>Cancel Disable</key>
+		<string>إلغاء التعطيل</string>
+		<key>Cancel Enable</key>
+		<string>إلغاء التفعيل</string>
+		<key>Cancel Hide</key>
+		<string>إلغاء الإخفاء</string>
+		<key>Cancel Remove</key>
+		<string>إلغاء الإزالة</string>
+		<key>Cancel Restore</key>
+		<string>إلغاء الاستعادة</string>
+		<key>Cancel Silence</key>
+		<string>إلغاء الإسكات</string>
+		<key>Cannot Queue Install</key>
+		<string>لا يمكن جدولة التثبيت</string>
+		<key>CarPlay didn't change. Check the Log.</key>
+		<string>لم يتغيّر CarPlay. راجع السجل.</string>
+		<key>CarPlay is taking longer than expected. Check the Log.</key>
+		<string>يستغرق CarPlay وقتًا أطول من المتوقع. راجع السجل.</string>
+		<key>CarPlay is unlocked.</key>
+		<string>تم فتح CarPlay.</string>
+		<key>CarPlay isn't connected.</key>
+		<string>CarPlay غير متصل.</string>
+		<key>CarPlay without Siri</key>
+		<string>CarPlay بدون Siri</string>
+		<key>CarPlay works without Siri until the car disconnects.</key>
+		<string>CarPlay يعمل بدون Siri حتى تنقطع السيارة.</string>
+		<key>Celsius</key>
+		<string>مئوية</string>
+		<key>Center X offset</key>
+		<string>إزاحة X المركزية</string>
+		<key>Central directory signature is invalid!</key>
+		<string>توقيع الفهرس المركزي غير صالح!</string>
+		<key>Central directory signature is invalid! Expected %x, got %x</key>
+		<string>توقيع الفهرس المركزي غير صالح! المتوقع %x، الحاصل %x</string>
+		<key>Change Type</key>
+		<string>تغيير النوع</string>
+		<key>Change Video</key>
+		<string>تغيير الفيديو</string>
+		<key>Changes are locked.</key>
+		<string>التغييرات مقفلة.</string>
+		<key>Changes are locked. Unlock them in the File Browser first.</key>
+		<string>التغييرات مقفلة. افتح القفل من متصفح الملفات أولًا.</string>
+		<key>Changes are not saved yet. Tap Apply Changes.</key>
+		<string>التغييرات لم تُحفظ بعد. اضغط «تطبيق التغييرات».</string>
+		<key>Changes were locked before this could run.</key>
+		<string>كانت التغييرات مقفلة قبل أن يبدأ هذا.</string>
+		<key>Changes were locked while the import was running.</key>
+		<string>قُفلت التغييرات أثناء الاستيراد.</string>
+		<key>Check Failed</key>
+		<string>فشل الفحص</string>
+		<key>Check for Updates</key>
+		<string>التحقق من التحديثات</string>
+		<key>Check the switch, then try again if needed.</key>
+		<string>تحقّق من المفتاح ثم أعد المحاولة إن لزم.</string>
+		<key>Checking Crash Logs</key>
+		<string>فحص سجلات الانهيار</string>
+		<key>Checking Running Apps</key>
+		<string>فحص التطبيقات العاملة</string>
+		<key>Checking for Updates…</key>
+		<string>جارٍ التحقق من التحديثات…</string>
+		<key>Chinese lunar date.</key>
+		<string>التاريخ القمري الصيني.</string>
+		<key>Choose Position…</key>
+		<string>اختر الموضع…</string>
+		<key>Choose Video</key>
+		<string>اختيار فيديو</string>
+		<key>Choose Video…</key>
+		<string>اختر فيديو…</string>
+		<key>Choose a digit image before saving.</key>
+		<string>اختر صورة رقم قبل الحفظ.</string>
+		<key>Choose a target and run actions directly</key>
+		<string>اختر هدفًا ونفّذ الإجراءات مباشرة</string>
+		<key>Choose an MP4, MOV, or M4V video.</key>
+		<string>اختر فيديو MP4 أو MOV أو M4V.</string>
+		<key>Choose the app language.</key>
+		<string>اختر لغة التطبيق.</string>
+		<key>Choose the apps whose cards should go.</key>
+		<string>اختر التطبيقات التي تُزال بطاقاتها.</string>
+		<key>Choose the weather display language.</key>
+		<string>اختر لغة عرض الطقس.</string>
+		<key>Classic</key>
+		<string>كلاسيكي</string>
+		<key>Clean</key>
+		<string>تنظيف</string>
+		<key>Clean Caches?</key>
+		<string>تنظيف الكاش؟</string>
+		<key>Clean Up</key>
+		<string>تنظيف</string>
+		<key>Clean Up?</key>
+		<string>تنظيف؟</string>
+		<key>Cleaning…</key>
+		<string>جارٍ التنظيف…</string>
+		<key>Clear</key>
+		<string>مسح</string>
+		<key>Clear Loaded Tweak</key>
+		<string>مسح التعديل المحمّل</string>
+		<key>Clear Queue</key>
+		<string>مسح قائمة الانتظار</string>
+		<key>Clear Queue?</key>
+		<string>مسح قائمة الانتظار؟</string>
+		<key>Clear Selected Style</key>
+		<string>مسح النمط المحدد</string>
+		<key>Clear Selected Theme</key>
+		<string>مسح الثيم المحدد</string>
+		<key>Clear Selected Video</key>
+		<string>مسح الفيديو المحدد</string>
+		<key>Close</key>
+		<string>إغلاق</string>
+		<key>Close toolbox</key>
+		<string>إغلاق صندوق الأدوات</string>
+		<key>Coefficient</key>
+		<string>المعامل</string>
+		<key>Color Allocation Example</key>
+		<string>مثال توزيع الألوان</string>
+		<key>Community</key>
+		<string>المجتمع</string>
+		<key>Compressed archive data could not be inflated.</key>
+		<string>تعذّر فك ضغط بيانات الأرشيف.</string>
+		<key>Compressed file range: %@</key>
+		<string>نطاق الملف المضغوط: %@</string>
+		<key>Compressed file range: loc: %lu, len: %lu</key>
+		<string>نطاق الملف المضغوط: الموضع: %lu، الطول: %lu</string>
+		<key>Compressed size: %llu</key>
+		<string>الحجم المضغوط: %llu</string>
+		<key>Configure First</key>
+		<string>اضبط الإعدادات أولًا</string>
+		<key>Confirm</key>
+		<string>تأكيد</string>
+		<key>Confirm %ld Changes</key>
+		<string>تأكيد %ld تغييرات</string>
+		<key>Connected, not charging</key>
+		<string>موصول، لا يشحن</string>
+		<key>Contents</key>
+		<string>المحتويات</string>
+		<key>Continue</key>
+		<string>متابعة</string>
+		<key>Controlled panic on injection wedge</key>
+		<string>إيقاف محكوم عند تعليق الحقن</string>
+		<key>Copied</key>
+		<string>تم النسخ</string>
+		<key>Copied to clipboard</key>
+		<string>نُسخ إلى الحافظة</string>
+		<key>Copy</key>
+		<string>نسخ</string>
+		<key>Copy Identifier</key>
+		<string>نسخ المعرّف</string>
+		<key>Copy Key</key>
+		<string>نسخ المفتاح</string>
+		<key>Copy Path</key>
+		<string>نسخ المسار</string>
+		<key>Copy Value</key>
+		<string>نسخ القيمة</string>
+		<key>CoreLocation static point simulation</key>
+		<string>محاكاة نقطة ثابتة عبر CoreLocation</string>
+		<key>CoreMaterial couldn't load the recipes.</key>
+		<string>تعذّر على CoreMaterial تحميل الوصفات.</string>
+		<key>CoreMaterial's recipe cache wasn't found. Check the log.</key>
+		<string>لم يُعثر على كاش وصفات CoreMaterial. راجع السجل.</string>
+		<key>Could Not Pack Originals</key>
+		<string>تعذّر حزم الملفات الأصلية</string>
+		<key>Could not close an extracted archive file.</key>
+		<string>تعذّر إغلاق ملف أرشيف مستخرج.</string>
+		<key>Could not create an archive directory entry.</key>
+		<string>تعذّر إنشاء مدخل مجلد في الأرشيف.</string>
+		<key>Could not create an extracted archive file.</key>
+		<string>تعذّر إنشاء ملف أرشيف مستخرج.</string>
+		<key>Could not initialize xz decoder.</key>
+		<string>تعذّر تهيئة فاكّ ترميز xz.</string>
+		<key>Could not initialize zlib.</key>
+		<string>تعذّر تهيئة zlib.</string>
+		<key>Could not load liblzma decoder symbols.</key>
+		<string>تعذّر تحميل رموز فاكّ ترميز liblzma.</string>
+		<key>Could not load zlib inflate symbols.</key>
+		<string>تعذّر تحميل رموز فك ضغط zlib.</string>
+		<key>Could not open the SpringBoard channel. Nothing was changed.</key>
+		<string>تعذّر فتح قناة SpringBoard. لم يتغيّر شيء.</string>
+		<key>Could not refresh source.</key>
+		<string>تعذّر تحديث المصدر.</string>
+		<key>Could not refresh that source.</key>
+		<string>تعذّر تحديث ذلك المصدر.</string>
+		<key>Could not rewrite %@.</key>
+		<string>تعذّرت إعادة كتابة %@.</string>
+		<key>Could not write %@.</key>
+		<string>تعذّرت كتابة %@.</string>
+		<key>Could not write an extracted archive file.</key>
+		<string>تعذّرت كتابة ملف أرشيف مستخرج.</string>
+		<key>Could not write the plist.</key>
+		<string>تعذّرت كتابة ملف plist.</string>
+		<key>Couldn't Change Permissions</key>
+		<string>تعذّر تغيير الصلاحيات</string>
+		<key>Couldn't Create File</key>
+		<string>تعذّر إنشاء الملف</string>
+		<key>Couldn't Create Folder</key>
+		<string>تعذّر إنشاء المجلد</string>
+		<key>Couldn't Delete</key>
+		<string>تعذّر الحذف</string>
+		<key>Couldn't Duplicate</key>
+		<string>تعذّر التكرار</string>
+		<key>Couldn't Force Quit</key>
+		<string>تعذّر الإنهاء القسري</string>
+		<key>Couldn't Move</key>
+		<string>تعذّر النقل</string>
+		<key>Couldn't Paste</key>
+		<string>تعذّر اللصق</string>
+		<key>Couldn't Quit</key>
+		<string>تعذّر الخروج</string>
+		<key>Couldn't Rename</key>
+		<string>تعذّرت إعادة التسمية</string>
+		<key>Couldn't Revert</key>
+		<string>تعذّر الرجوع للحالة السابقة</string>
+		<key>Couldn't Share</key>
+		<string>تعذّرت المشاركة</string>
+		<key>Couldn't copy link %@.</key>
+		<string>تعذّر نسخ الرابط %@.</string>
+		<key>Couldn't create %@: %s</key>
+		<string>تعذّر إنشاء %@: %s</string>
+		<key>Couldn't inspect %@: %s</key>
+		<string>تعذّر فحص %@: %s</string>
+		<key>Couldn't open %@: %s</key>
+		<string>تعذّر فتح %@: %s</string>
+		<key>Couldn't read %@: %s</key>
+		<string>تعذّرت قراءة %@: %s</string>
+		<key>Couldn't read this folder.</key>
+		<string>تعذّرت قراءة هذا المجلد.</string>
+		<key>Couldn't write %@: %s</key>
+		<string>تعذّرت كتابة %@: %s</string>
+		<key>Counting…</key>
+		<string>جارٍ العد…</string>
+		<key>Counting… %@ items, %@ so far</key>
+		<string>جارٍ العد… %@ عنصر، %@ حتى الآن</string>
+		<key>Counts toward the limit</key>
+		<string>يُحسب ضمن الحد</string>
+		<key>Crash Logs</key>
+		<string>سجلات الانهيار</string>
+		<key>Create</key>
+		<string>إنشاء</string>
+		<key>Current (with unsaved changes)</key>
+		<string>الحالي (مع تغييرات غير محفوظة)</string>
+		<key>Current IP</key>
+		<string>عنوان IP الحالي</string>
+		<key>Current Settings</key>
+		<string>الإعدادات الحالية</string>
+		<key>Current Style: Grid</key>
+		<string>النمط الحالي: شبكة</string>
+		<key>Current Style: Stock</key>
+		<string>النمط الحالي: النظام</string>
+		<key>Current Wi-Fi IPv4 address.</key>
+		<string>عنوان IPv4 الحالي لشبكة Wi-Fi.</string>
+		<key>Current battery percentage.</key>
+		<string>نسبة البطارية الحالية.</string>
+		<key>Current date.</key>
+		<string>التاريخ الحالي.</string>
+		<key>Currently free memory.</key>
+		<string>الذاكرة الحرة حاليًا.</string>
+		<key>Custom Lock Screen passcode artwork</key>
+		<string>رسم مخصص لرمز شاشة القفل</string>
+		<key>Custom SpringBoard animation speed multiplier</key>
+		<string>مضاعف سرعة حركات SpringBoard المخصص</string>
+		<key>Custom Text</key>
+		<string>نص مخصص</string>
+		<key>Custom dock, grid, app placement, and page counts</key>
+		<string>دوك وشبكة وموضع تطبيقات وعدد صفحات مخصصة</string>
+		<key>Custom image — tap to change or restore</key>
+		<string>صورة مخصصة — اضغط للتغيير أو الاستعادة</string>
+		<key>Customize %@</key>
+		<string>تخصيص %@</string>
+		<key>Customize Before Activating?</key>
+		<string>أتُخصّص قبل التفعيل؟</string>
+		<key>Cut</key>
+		<string>قص</string>
+		<key>Cyanide has no saved kernel access (for example after a restart). Open Cyanide and run it once, then try again.</key>
+		<string>لا يوجد وصول محفوظ إلى الكيرنل (مثلاً بعد إعادة التشغيل). افتح Cyanide وشغّله مرة واحدة ثم أعد المحاولة.</string>
+		<key>Cyanide is going to the background.</key>
+		<string>Cyanide ينتقل إلى الخلفية.</string>
+		<key>Cyanide is not in the foreground.</key>
+		<string>Cyanide ليس في الواجهة.</string>
+		<key>Cyanide left the foreground.</key>
+		<string>Cyanide غادر الواجهة.</string>
+		<key>Cyanide tweaks are app-side drivers. No SpringBoard dylibs, no </key>
+		<string>تعديلات Cyanide تعمل من جهة التطبيق. بدون مكتبات SpringBoard، بدون </string>
+		<key>Cyanide was busy — try again in a moment.</key>
+		<string>كان Cyanide مشغولًا — أعد المحاولة بعد لحظات.</string>
+		<key>Cyanide was just activated. Try again in a moment.</key>
+		<string>تم تنشيط Cyanide للتو. أعد المحاولة بعد لحظات.</string>
+		<key>Cyanide's style folder is unavailable.</key>
+		<string>مجلد الأنماط في Cyanide غير متاح.</string>
+		<key>Cycle count</key>
+		<string>عدد دورات الشحن</string>
+		<key>DISABLED</key>
+		<string>معطّل</string>
+		<key>Daemon Manager</key>
+		<string>مدير الخدمات</string>
+		<key>Daily Details</key>
+		<string>تفاصيل يومية</string>
+		<key>Damaged font (a table runs past its end).</key>
+		<string>خط تالف (جدول يتجاوز نهايته).</string>
+		<key>Damaged font header.</key>
+		<string>ترويسة خط تالفة.</string>
+		<key>Damaged font.</key>
+		<string>خط تالف.</string>
+		<key>DarkSword tweaks</key>
+		<string>تعديلات DarkSword</string>
+		<key>Data</key>
+		<string>البيانات</string>
+		<key>Data Size</key>
+		<string>حجم البيانات</string>
+		<key>Date</key>
+		<string>التاريخ</string>
+		<key>Date + weekday</key>
+		<string>التاريخ + اليوم</string>
+		<key>Date Modified</key>
+		<string>تاريخ التعديل</string>
+		<key>Deactivate</key>
+		<string>إلغاء التفعيل</string>
+		<key>Deactivate Supervision</key>
+		<string>إلغاء الإشراف</string>
+		<key>Deactivation Pending</key>
+		<string>إلغاء التفعيل معلّق</string>
+		<key>Deactivation pending</key>
+		<string>إلغاء التفعيل معلّق</string>
+		<key>Debug Overlay</key>
+		<string>طبقة التصحيح</string>
+		<key>Decompressed data size does not match uncompressed size!</key>
+		<string>حجم البيانات المفكوكة لا يطابق الحجم الأصلي!</string>
+		<key>Decrypted IPAs</key>
+		<string>تطبيقات مفكوكة التشفير</string>
+		<key>Decrypting </key>
+		<string>جارٍ فك التشفير </string>
+		<key>Decryption Failed</key>
+		<string>فشل فك التشفير</string>
+		<key>Decryption failed. Check the log.</key>
+		<string>فشل فك التشفير. راجع السجل.</string>
+		<key>Default Configuration</key>
+		<string>الإعداد الافتراضي</string>
+		<key>Defaults to the Watusi WhatsApp duplicate.</key>
+		<string>يفترض نسخة WhatsApp المكرّرة Watusi.</string>
+		<key>Delete</key>
+		<string>حذف</string>
+		<key>Delete All Originals</key>
+		<string>حذف كل الملفات الأصلية</string>
+		<key>Delete All Originals?</key>
+		<string>حذف كل الملفات الأصلية؟</string>
+		<key>Delete Backups</key>
+		<string>حذف النسخ الاحتياطية</string>
+		<key>Delete?</key>
+		<string>حذف؟</string>
+		<key>Deselect All</key>
+		<string>إلغاء تحديد الكل</string>
+		<key>Device Artwork</key>
+		<string>رسوم الجهاز</string>
+		<key>Device heat level.</key>
+		<string>مستوى حرارة الجهاز.</string>
+		<key>Didn't terminate</key>
+		<string>لم يُنهَ</string>
+		<key>Digit %@ Saved</key>
+		<string>حُفظ الرقم %@</string>
+		<key>Digit Not Saved</key>
+		<string>لم يُحفظ الرقم</string>
+		<key>Digits in style</key>
+		<string>الأرقام في النمط</string>
+		<key>Disable</key>
+		<string>تعطيل</string>
+		<key>Disable App Library</key>
+		<string>تعطيل مكتبة التطبيقات</string>
+		<key>Disable Icon Fly-In</key>
+		<string>تعطيل طيران الأيقونات</string>
+		<key>Disable OTA Updates</key>
+		<string>تعطيل تحديثات OTA</string>
+		<key>Disable Pending</key>
+		<string>التعطيل معلّق</string>
+		<key>Disable changes</key>
+		<string>تعطيل التغييرات</string>
+		<key>Disabled</key>
+		<string>معطّل</string>
+		<key>Disabling Daemons Can Brick Your Device</key>
+		<string>تعطيل الخدمات قد يُعطّل جهازك بالكامل</string>
+		<key>Discard</key>
+		<string>تجاهل</string>
+		<key>Discard Changes</key>
+		<string>تجاهل التغييرات</string>
+		<key>Discard Changes?</key>
+		<string>تجاهل التغييرات؟</string>
+		<key>Discard all pending activation / deactivation changes.</key>
+		<string>تجاهل كل تغييرات التفعيل وإلغاء التفعيل المعلّقة.</string>
+		<key>Disk %@</key>
+		<string>القرص %@</string>
+		<key>Disk number start: %u</key>
+		<string>بداية رقم القرص: %u</string>
+		<key>Dock</key>
+		<string>الدوك</string>
+		<key>Dock App</key>
+		<string>تطبيق الدوك</string>
+		<key>Dock app bundle ID</key>
+		<string>معرّف حزمة تطبيق الدوك</string>
+		<key>Dock extra L/R</key>
+		<string>زيادة الدوك يسار/يمين</string>
+		<key>Dock extra left</key>
+		<string>زيادة الدوك يسارًا</string>
+		<key>Dock extra right</key>
+		<string>زيادة الدوك يمينًا</string>
+		<key>Dock icon scale</key>
+		<string>مقياس أيقونات الدوك</string>
+		<key>Dock icons</key>
+		<string>أيقونات الدوك</string>
+		<key>Dock scale %</key>
+		<string>مقياس الدوك %</string>
+		<key>Dock: Stock</key>
+		<string>الدوك: النظام</string>
+		<key>Dock: iPad</key>
+		<string>الدوك: iPad</string>
+		<key>Done</key>
+		<string>تم</string>
+		<key>Done Reordering</key>
+		<string>انتهى إعادة الترتيب</string>
+		<key>Done with Warnings</key>
+		<string>انتهى مع تحذيرات</string>
+		<key>Done. All requested changes finished.</key>
+		<string>تم. كل التغييرات المطلوبة اكتملت.</string>
+		<key>Done. No pending runtime changes to apply.</key>
+		<string>تم. لا توجد تغييرات وقت التشغيل معلّقة للتطبيق.</string>
+		<key>Double Tap to Lock</key>
+		<string>نقرتان للقفل</string>
+		<key>Double-Tap to Lock</key>
+		<string>نقرتان للقفل</string>
+		<key>Download failed.</key>
+		<string>فشل التنزيل.</string>
+		<key>Drag Coefficient</key>
+		<string>معامل السحب</string>
+		<key>Duplicate</key>
+		<string>تكرار</string>
+		<key>Duration</key>
+		<string>المدة</string>
+		<key>Dynamic Stage Lite</key>
+		<string>Dynamic Stage Lite</string>
+		<key>EEE HH:mm</key>
+		<string>EEE HH:mm</string>
+		<key>Edit</key>
+		<string>تحرير</string>
+		<key>Empty folder.</key>
+		<string>مجلد فارغ.</string>
+		<key>Empty font collection.</key>
+		<string>مجموعة خطوط فارغة.</string>
+		<key>Enable</key>
+		<string>تفعيل</string>
+		<key>Enable Always On</key>
+		<string>تفعيل دائم التشغيل</string>
+		<key>Enable Changes?</key>
+		<string>تفعيل التغييرات؟</string>
+		<key>Enable Debug Overlay</key>
+		<string>تفعيل طبقة التصحيح</string>
+		<key>Enable OTA Updates</key>
+		<string>تفعيل تحديثات OTA</string>
+		<key>Enable Pending</key>
+		<string>التفعيل معلّق</string>
+		<key>Enable Upside Down</key>
+		<string>تفعيل الوضع المقلوب</string>
+		<key>Enable changes</key>
+		<string>تفعيل التغييرات</string>
+		<key>Enable or disable over-the-air system updates</key>
+		<string>تفعيل أو تعطيل تحديثات النظام عن بُعد</string>
+		<key>Enabled</key>
+		<string>مفعّل</string>
+		<key>Enabled. Double-tap the status bar.</key>
+		<string>مفعّل. انقر شريط الحالة مرتين.</string>
+		<key>Enabled. Turn the device upside down.</key>
+		<string>مفعّل. اقلب الجهاز.</string>
+		<key>Encrypted ZIP entries are not supported.</key>
+		<string>المداخل المشفّرة في ZIP غير مدعومة.</string>
+		<key>End of central directory signature is invalid!</key>
+		<string>توقيع نهاية الفهرس المركزي غير صالح!</string>
+		<key>Enter a number, for example 1.5.</key>
+		<string>أدخل رقمًا، مثلاً 1.5.</string>
+		<key>Enter a plain number, then try again.</key>
+		<string>أدخل رقمًا عاديًا ثم أعد المحاولة.</string>
+		<key>Enter a whole number.</key>
+		<string>أدخل عددًا صحيحًا.</string>
+		<key>Error %d (the process may have already exited).</key>
+		<string>خطأ %d (قد تكون العملية انتهت بالفعل).</string>
+		<key>Error: %@</key>
+		<string>خطأ: %@</string>
+		<key>Every %d second%@</key>
+		<string>كل %d ثانية%@</string>
+		<key>Every apply checks g_springboard_rc_ready inside </key>
+		<string>كل تطبيق يتحقق من g_springboard_rc_ready داخل </string>
+		<key>Exact Coordinates</key>
+		<string>إحداثيات دقيقة</string>
+		<key>Exact coordinates</key>
+		<string>إحداثيات دقيقة</string>
+		<key>Executes custom .js code</key>
+		<string>ينفّذ كود .js مخصص</string>
+		<key>Expected: %x</key>
+		<string>المتوقع: %x</string>
+		<key>Explosion Pulse</key>
+		<string>نبضة الانفجار</string>
+		<key>Export</key>
+		<string>تصدير</string>
+		<key>Export Failed</key>
+		<string>فشل التصدير</string>
+		<key>Export Originals…</key>
+		<string>تصدير الأصلية…</string>
+		<key>Exports Cyanide's bundled Info.plist for reference.</key>
+		<string>يصدّر Info.plist المضمّن في Cyanide للمراجعة.</string>
+		<key>Extra field size is too large!</key>
+		<string>حجم الحقل الإضافي كبير جدًا!</string>
+		<key>Extra field size is too small! (%u)</key>
+		<string>حجم الحقل الإضافي صغير جدًا! (%u)</string>
+		<key>Face ID retry + unlock controls</key>
+		<string>إعادة محاولة Face ID وأدوات الفتح</string>
+		<key>Failed to decompress data!</key>
+		<string>فشل فك ضغط البيانات!</string>
+		<key>Failed to decompress data! zlib error: %d</key>
+		<string>فشل فك ضغط البيانات! خطأ zlib: %d</string>
+		<key>Failed to download latest script.</key>
+		<string>فشل تنزيل أحدث سكربت.</string>
+		<key>Failed to fetch compressed file data!</key>
+		<string>فشل جلب بيانات الملف المضغوط!</string>
+		<key>Failed to fetch file header!</key>
+		<string>فشل جلب ترويسة الملف!</string>
+		<key>Failed to fetch file metadata!</key>
+		<string>فشل جلب بيانات وصف الملف!</string>
+		<key>Failed to read log: %@</key>
+		<string>فشلت قراءة السجل: %@</string>
+		<key>Failed — check the log above.</key>
+		<string>فشل — راجع السجل أعلاه.</string>
+		<key>FastLockX Lite</key>
+		<string>FastLockX Lite</string>
+		<key>FastLockX Lite Always On disabled.</key>
+		<string>تم تعطيل دائم التشغيل في FastLockX Lite.</string>
+		<key>FastLockX Lite Always On enabled.</key>
+		<string>تم تفعيل دائم التشغيل في FastLockX Lite.</string>
+		<key>FastLockX Lite Always On failed to enable.</key>
+		<string>فشل تفعيل دائم التشغيل في FastLockX Lite.</string>
+		<key>FastLockX Lite probe did not find enough primitives.</key>
+		<string>فحص FastLockX Lite لم يجد أساسيات كافية.</string>
+		<key>FastLockX Lite probe found usable primitives.</key>
+		<string>فحص FastLockX Lite وجد أساسيات صالحة.</string>
+		<key>FastLockX Lite request completed.</key>
+		<string>اكتمل طلب FastLockX Lite.</string>
+		<key>FastLockX Lite request did not complete.</key>
+		<string>لم يكتمل طلب FastLockX Lite.</string>
+		<key>FastLockX Lite request failed. Check the log for details.</key>
+		<string>فشل طلب FastLockX Lite. راجع السجل للتفاصيل.</string>
+		<key>Faster tweak apply</key>
+		<string>تطبيق أسرع للتعديلات</string>
+		<key>Favorites</key>
+		<string>المفضلة</string>
+		<key>File %@ does not exist!</key>
+		<string>الملف %@ غير موجود!</string>
+		<key>File Browser</key>
+		<string>متصفح الملفات</string>
+		<key>File Changed</key>
+		<string>تغيّر الملف</string>
+		<key>File is encrypted!</key>
+		<string>الملف مشفّر!</string>
+		<key>File name</key>
+		<string>اسم الملف</string>
+		<key>File uses a data descriptor!</key>
+		<string>الملف يستخدم واصف بيانات!</string>
+		<key>Filesystem access is not available.</key>
+		<string>الوصول إلى نظام الملفات غير متاح.</string>
+		<key>Filesystem sandbox lifted — File Browser ready.</key>
+		<string>رُفع حجر الساندبوكس — متصفح الملفات جاهز.</string>
+		<key>Filter apps</key>
+		<string>تصفية التطبيقات</string>
+		<key>Filter by name or PID</key>
+		<string>تصفية بالاسم أو PID</string>
+		<key>Filter keys and values</key>
+		<string>تصفية المفاتيح والقيم</string>
+		<key>Filter this folder</key>
+		<string>تصفية هذا المجلد</string>
+		<key>Finding Apps</key>
+		<string>جارٍ إيجاد التطبيقات</string>
+		<key>Finished with warnings. Did not apply: %@.</key>
+		<string>انتهى مع تحذيرات. لم يُطبَّق: %@.</string>
+		<key>Finishing kill — keep Cyanide open for a second.</key>
+		<string>جارٍ إتمام الإنهاء — أبقِ Cyanide مفتوحًا لثانية.</string>
+		<key>First page icons</key>
+		<string>أيقونات الصفحة الأولى</string>
+		<key>Folder Size</key>
+		<string>حجم المجلد</string>
+		<key>Folder Theme</key>
+		<string>ثيم المجلد</string>
+		<key>Folder name</key>
+		<string>اسم المجلد</string>
+		<key>Folders to Clean</key>
+		<string>مجلدات للتنظيف</string>
+		<key>Follow System</key>
+		<string>اتّباع النظام</string>
+		<key>Font Overwrite</key>
+		<string>استبدال الخط</string>
+		<key>Force Quit</key>
+		<string>إنهاء قسري</string>
+		<key>Free Disk</key>
+		<string>القرص الحر</string>
+		<key>Free RAM</key>
+		<string>الذاكرة الحرة</string>
+		<key>Free disk</key>
+		<string>القرص الحر</string>
+		<key>Free space from app caches</key>
+		<string>مساحة حرة من كاش التطبيقات</string>
+		<key>Friction</key>
+		<string>الاحتكاك</string>
+		<key>From source repo</key>
+		<string>من مستودع المصدر</string>
+		<key>GPS and everything that needs your location stops working.</key>
+		<string>GPS وكل ما يحتاج موقعك سيتوقف عن العمل.</string>
+		<key>Game Center</key>
+		<string>Game Center</string>
+		<key>Game Center sign-in, achievements and leaderboards stop working.</key>
+		<string>تسجيل الدخول إلى Game Center والإنجازات ولوحات الصدارة ستتوقف.</string>
+		<key>Get Started</key>
+		<string>ابدأ</string>
+		<key>Getting File Access</key>
+		<string>الحصول على وصول للملفات</string>
+		<key>Getting access to the app list…</key>
+		<string>جارٍ الوصول إلى قائمة التطبيقات…</string>
+		<key>Getting kernel ready</key>
+		<string>جارٍ تجهيز الكيرنل</string>
+		<key>GitHub</key>
+		<string>GitHub</string>
+		<key>Go</key>
+		<string>انتقال</string>
+		<key>Go to Container Top</key>
+		<string>الانتقال إلى أعلى الحاوية</string>
+		<key>Go to Folder</key>
+		<string>الانتقال إلى مجلد</string>
+		<key>Go to Folder…</key>
+		<string>الانتقال إلى مجلد…</string>
+		<key>Got It</key>
+		<string>فهمت</string>
+		<key>Gravity Lite</key>
+		<string>Gravity Lite</string>
+		<key>Gravity Lite active.</key>
+		<string>Gravity Lite نشط.</string>
+		<key>Gravity Lite blocked: Apply Tweaks is still running.</key>
+		<string>Gravity Lite محجوب: «تطبيق التعديلات» لا يزال يعمل.</string>
+		<key>Gravity Lite deactivated.</key>
+		<string>تم إيقاف Gravity Lite.</string>
+		<key>Gravity Lite did not start cleanly.</key>
+		<string>لم يبدأ Gravity Lite بشكل سليم.</string>
+		<key>Gravity Lite did not start. Check the log.</key>
+		<string>لم يبدأ Gravity Lite. راجع السجل.</string>
+		<key>Gravity Lite explosion failed. Check the log.</key>
+		<string>فشل انفجار Gravity Lite. راجع السجل.</string>
+		<key>Gravity Lite explosion found no active state.</key>
+		<string>انفجار Gravity Lite لم يجد حالة نشطة.</string>
+		<key>Gravity Lite explosion pulse sent.</key>
+		<string>أُرسلت نبضة انفجار Gravity Lite.</string>
+		<key>Gravity Lite restore failed. Check the log.</key>
+		<string>فشلت استعادة Gravity Lite. راجع السجل.</string>
+		<key>Gravity Lite restore found no active state.</key>
+		<string>استعادة Gravity Lite لم تجد حالة نشطة.</string>
+		<key>Gravity Lite restored the icon layout.</key>
+		<string>استعاد Gravity Lite تخطيط الأيقونات.</string>
+		<key>Gravity strength</key>
+		<string>قوة الجاذبية</string>
+		<key>Grid-style app switcher</key>
+		<string>مبدّل تطبيقات بنمط الشبكة</string>
+		<key>Group Notification Center requests by app</key>
+		<string>تجميع طلبات مركز الإشعارات حسب التطبيق</string>
+		<key>H12 compiler service did not return a clone path</key>
+		<string>خدمة مترجم H12 لم تُرجع مسار نسخ</string>
+		<key>H12 compiler-clone transport unavailable</key>
+		<string>نقل نسخ مترجم H12 غير متاح</string>
+		<key>H18 completed-load exact probe mismatch: %@</key>
+		<string>عدم تطابق فحص التحميل الكامل H18: %@</string>
+		<key>H18 exact accumulator read-only probe complete</key>
+		<string>فشل تجميد كاش HOST_VM_INFO64: %@</string>
+		<key>HOST_VM_INFO64 cache freeze failed: %@</key>
+		<string>فشل تسميم تشخيص HOST_VM_INFO64: %@</string>
+		<key>HOST_VM_INFO64 diagnostic poison failed: %@</key>
+		<string>فشل ثابت عنوان مرحّل HOST_VM_INFO64</string>
+		<key>HOST_VM_INFO64 relay address invariant failed</key>
+		<string>فشل إعادة تسليح مرحّل HOST_VM_INFO64</string>
+		<key>HOST_VM_INFO64 relay rearm failed</key>
+		<string>HWX لا يحتوي على PlanarMaps متحقَّقة</string>
+		<key>HWX contains no verified PlanarMaps</key>
+		<string>فشل تخصيص تخطيط HWX</string>
+		<key>HWX layout allocation failed</key>
+		<string>أوامر تحميل HWX تتجاوز الملف</string>
+		<key>HWX load commands exceed file</key>
+		<string>عدم تطابق حجم أمر التحميل في HWX</string>
+		<key>HWX load-command size mismatch</key>
+		<string>HWX يتطلّب قسمًا واحدًا للتشغيل وجدول رموز</string>
+		<key>HWX requires one runtime section and symtab</key>
+		<string>قسم تشغيل HWX يتجاوز الملف</string>
+		<key>HWX runtime section exceeds file</key>
+		<string>تشخيصات العتاد والأداء تتوقف، بما فيها sysdiagnose.</string>
+		<key>Hardware and performance diagnostics stop, including sysdiagnose.</key>
+		<string>ملفات مخفية</string>
+		<key>Hidden Files</key>
+		<string>إخفاء لافتات الأتمتة</string>
+		<key>Hidden Settings</key>
+		<string>إعدادات مخفية</string>
+		<key>Hide</key>
+		<string>إخفاء</string>
+		<key>Hide Automation Banners</key>
+		<string>إخفاء شريط الشاشة الرئيسية</string>
+		<key>Hide Home Bar</key>
+		<string>إخفاء شريط الشاشة الرئيسية يجب أن يعمل وحده</string>
+		<key>Hide Home Bar must run alone</key>
+		<string>إخفاء نقاط التطبيقات الجديدة</string>
+		<key>Hide New App Dots</key>
+		<string>الإخفاء معلّق</string>
+		<key>Hide Pending</key>
+		<string>إخفاء مؤشر الشاشة الرئيسية السفلي</string>
+		<key>Hide icon labels</key>
+		<string>إخفاء أسماء الأيقونات</string>
+		<key>Hide the bottom home indicator</key>
+		<string>شريط الشاشة الرئيسية</string>
+		<key>Home</key>
+		<string>الشاشة الرئيسية</string>
+		<key>Home Bar</key>
+		<string>استعادة إضافات تخطيط الشاشة الرئيسية</string>
+		<key>Home Layout Extras</key>
+		<string>إضافات تخطيط الشاشة الرئيسية</string>
+		<key>Home Layout Extras restore</key>
+		<string>الشاشة الرئيسية</string>
+		<key>Home Screen</key>
+		<string>الشاشة الرئيسية فقط</string>
+		<key>Home columns</key>
+		<string>أعمدة الشاشة الرئيسية</string>
+		<key>Home extra L/R</key>
+		<string>زيادة يسار/يمين</string>
+		<key>Home extra T/B</key>
+		<string>زيادة أعلى/أسفل</string>
+		<key>Home extra bottom</key>
+		<string>زيادة أسفل</string>
+		<key>Home extra left</key>
+		<string>زيادة يسار</string>
+		<key>Home extra right</key>
+		<string>زيادة يمين</string>
+		<key>Home extra top</key>
+		<string>زيادة أعلى</string>
+		<key>Home icon scale</key>
+		<string>مقياس أيقونات الشاشة الرئيسية</string>
+		<key>Home only</key>
+		<string>تخطيط الشاشة الرئيسية</string>
+		<key>Home rows</key>
+		<string>صفوف الشاشة الرئيسية</string>
+		<key>Home scale %</key>
+		<string>مقياس الشاشة الرئيسية %</string>
+		<key>Home screen layout</key>
+		<string>استضافة عبر GitHub Pages</string>
+		<key>Hosting with GitHub Pages</key>
+		<string>كم مرة تُحدَّث قائمة العمليات؟</string>
+		<key>How often should the process list refresh itself?</key>
+		<string>كيف تعمل التعديلات</string>
+		<key>How to write Cyanide tweaks</key>
+		<string>كيف تكتب تعديلات Cyanide</string>
+		<key>How tweaks work</key>
+		<string>أفهم، أسكِت</string>
+		<key>I Understand</key>
+		<string>أفهم ذلك</string>
+		<key>I Understand, Silence</key>
+		<string>قيد التطوير</string>
+		<key>IN DEV</key>
+		<string>قيد التطوير</string>
+		<key>IN DEVELOPMENT</key>
+		<string>IP %@</string>
+		<key>INSTALLED</key>
+		<string>مثبَّت</string>
+		<key>IP %@</key>
+		<string>IPA جاهز</string>
+		<key>IPA Ready</key>
+		<string>تجاوز فهرس مدخل IPC</string>
+		<key>IPC entry index overflow</key>
+		<string>VPN من نوع IPsec</string>
+		<key>IPsec VPN</key>
+		<string>محرّك ثيمات الأيقونات</string>
+		<key>Icon Theme Engine</key>
+		<string>متكرّر الأثر عند إعادة التطبيق، يتراجع عند الإيقاف، ويُسقط ال</string>
+		<key>Idempotent on reapply, undoes itself on stop, drops cached </key>
+		<string>الاستيراد غير مكتمل</string>
+		<key>Import Custom Theme…</key>
+		<string>استيراد ثيم مخصص…</string>
+		<key>Import Failed</key>
+		<string>فشل الاستيراد</string>
+		<key>Import Incomplete</key>
+		<string>استيراد الملفات الأصلية</string>
+		<key>Import Originals</key>
+		<string>استيراد نمط رمز القفل</string>
+		<key>Import Originals…</key>
+		<string>استيراد الأصلية…</string>
+		<key>Import Passcode Style</key>
+		<string>استيراد أرشيف ثيم</string>
+		<key>Import Style (.passthm/ZIP)…</key>
+		<string>استيراد نمط (passthm/ZIP)…</string>
+		<key>Import Theme Archive</key>
+		<string>استيراد مجلد ثيم</string>
+		<key>Import Theme Archive (ZIP/DEB)…</key>
+		<string>استيراد أرشيف ثيم (ZIP/DEB)…</string>
+		<key>Import Theme Folder</key>
+		<string>أُلغي الاستيراد. لم يُستورد شيء.</string>
+		<key>Import Theme Folder…</key>
+		<string>استيراد مجلد ثيم…</string>
+		<key>Import cancelled. Nothing was imported.</key>
+		<string>الاستيراد يتجاوز حد %lu عنصر.</string>
+		<key>Import exceeds the %lu-item limit.</key>
+		<string>تم استيراد %lu ملفًا أصليًا.</string>
+		<key>Import failed.</key>
+		<string>فشل الاستيراد.</string>
+		<key>Import from Files…</key>
+		<string>استيراد من الملفات…</string>
+		<key>Imported %lu original(s).</key>
+		<string>النمط المستورد</string>
+		<key>Imported Style</key>
+		<string>الثيم المستورد</string>
+		<key>Imported Theme</key>
+		<string>جارٍ استيراد الملفات الأصلية</string>
+		<key>Importing Originals</key>
+		<string>قيد التنفيذ</string>
+		<key>In Development</key>
+		<string>قيد التطوير</string>
+		<key>In progress</key>
+		<string>عناصر غير قابلة للوصول</string>
+		<key>Inaccessible Items</key>
+		<string>الحقن معلّق — أعد تشغيل الآيفون قريبًا</string>
+		<key>Include Dock</key>
+		<string>تضمين الدوك</string>
+		<key>Injection wedged — restart the iPhone soon</key>
+		<string>التثبيت معلّق</string>
+		<key>Install</key>
+		<string>تثبيت</string>
+		<key>Install Pending</key>
+		<string>مثبَّت، غير مدعوم هنا · %@</string>
+		<key>Install Running</key>
+		<string>التثبيت قيد التشغيل</string>
+		<key>Install pending</key>
+		<string>التثبيت معلّق</string>
+		<key>Installed</key>
+		<string>مثبَّت</string>
+		<key>Installed, unsupported here · %@</key>
+		<string>معرّف حزمة غير صالح</string>
+		<key>Invalid Bundle ID</key>
+		<string>إحداثيات غير صالحة</string>
+		<key>Invalid Coordinates</key>
+		<string>JSON غير صالح.</string>
+		<key>Invalid JSON.</key>
+		<string>وضع غير صالح</string>
+		<key>Invalid Mode</key>
+		<string>رقم غير صالح</string>
+		<key>Invalid Number</key>
+		<string>بيانات gzip غير صالحة في الحزمة deb.</string>
+		<key>Invalid Value</key>
+		<string>قيمة غير صالحة</string>
+		<key>Invalid gzip payload in deb.</key>
+		<string>مسار أو اسم خاصية غير صالح.</string>
+		<key>Invalid path or attribute name.</key>
+		<string>رابط سكربت غير صالح.</string>
+		<key>Invalid request.</key>
+		<string>طلب غير صالح.</string>
+		<key>Invalid script URL.</key>
+		<string>لم يعمل على هذا الجهاز. راجع السجل.</string>
+		<key>It didn't work on this device. Check the log.</key>
+		<string>لم يعمل. راجع السجل.</string>
+		<key>It didn't work. Check the log.</key>
+		<string>إنه الأصل بالفعل.</string>
+		<key>It's the original already.</key>
+		<string>العنصر %@</string>
+		<key>Item %@</key>
+		<string>JIT مفعّل لـ %@ حتى إغلاقه.</string>
+		<key>JIT Enabler</key>
+		<string>مُمكِّن JIT</string>
+		<key>JIT is on for %@ until it quits.</key>
+		<string>تعديلات JavaScript</string>
+		<key>JavaScript Tweaks</key>
+		<string>محرّك JavaScript مقدَّم من @sal4992</string>
+		<key>JavaScript engine contributed by @sal4992</key>
+		<string>تعديل JavaScript من مصدر</string>
+		<key>JavaScript tweak from a source</key>
+		<string>تعديل JavaScript من مصدر.</string>
+		<key>JavaScript tweak from a source.</key>
+		<string>عدم إصابة كاش KASLR</string>
+		<key>KASLR CACHE MISS</key>
+		<string>تخزين كاش KASLR تم تخطّيه: لا ارتباط إقلاع ثابت</string>
+		<key>KASLR CACHE STORE skipped: no stable boot binding</key>
+		<string>كشف KASLR </string>
+		<key>KASLR DISCLOSURE </key>
+		<string>فشل تنزيل kernelcache الخاص بـ KASLR</string>
+		<key>KASLR KERNELCACHE download failed</key>
+		<string>تنزيل kernelcache لـ KASLR غير متاح: hw.target مخفي</string>
+		<key>KASLR KERNELCACHE download unavailable: hw.target is hidden</key>
+		<string>لم ينجح كشف KASLR: %s</string>
+		<key>KASLR disclosure did not pass: %s</key>
+		<string>حقول كشف KASLR لا تطابق ملف الهدف</string>
+		<key>KASLR disclosure fields fail the target profile</key>
+		<string>قاعدة kernelcache في KASLR لا تطابق ملف الهدف</string>
+		<key>KASLR kernelcache base does not match target profile</key>
+		<string>تهيئة KRW رجعت بحالة غير جاهزة</string>
+		<key>KRW initialization returned not-ready</key>
+		<string>KRW غير مهيّأ</string>
+		<key>KRW is not initialized</key>
+		<string>فشل إثبات KRW</string>
+		<key>KRW proof failed</key>
+		<string>فشل تفكيك KRW</string>
+		<key>KRW teardown failed</key>
+		<string>إبقاء شاشة القفل مضاءة أطول</string>
+		<key>Keep Current</key>
+		<string>إبقاء الحالي</string>
+		<key>Keep app alive in background</key>
+		<string>إبقاء التطبيق حيًّا في الخلفية</string>
+		<key>Keep the lock screen awake longer</key>
+		<string>يُبقي الرفع-للفتح مسلّحًا بعد إغلاق Cyanide.</string>
+		<key>Keeps pickup-to-unlock armed after Cyanide closes.</key>
+		<string>وصول الكيرنل</string>
+		<key>Kernel Access</key>
+		<string>يلزم وصول للكيرنل</string>
+		<key>Kernel Access Needed</key>
+		<string>تعذّر الحصول على وصول للكيرنل. راجع السجل.</string>
+		<key>Kernel Access Ready</key>
+		<string>وصول الكيرنل جاهز</string>
+		<key>Kernel access could not be acquired. Check the log.</key>
+		<string>وصول الكيرنل نشط في Cyanide.</string>
+		<key>Kernel access could not be acquired. Run the chain, then try again.</key>
+		<string>تعذّر الحصول على وصول للكيرنل. شغّل السلسلة ثم أعد المحاولة.</string>
+		<key>Kernel access for the tools</key>
+		<string>وصول الكيرنل الخاص بالأدوات</string>
+		<key>Kernel access is live in Cyanide.</key>
+		<string>وصول الكيرنل غير نشط.</string>
+		<key>Kernel access is not active. Run the chain first.</key>
+		<string>وصول الكيرنل غير نشط. شغّل السلسلة أولًا.</string>
+		<key>Kernel access isn't active.</key>
+		<string>يلزم وصول للكيرنل</string>
+		<key>Kernel access isn't active. Run the chain first, then try again.</key>
+		<string>وصول الكيرنل غير نشط. شغّل السلسلة أولًا ثم أعد المحاولة.</string>
+		<key>Kernel access needed</key>
+		<string>أساسيات الكيرنل غير نشطة.</string>
+		<key>Kernel primitives are not active.</key>
+		<string>مشاكل معروفة</string>
+		<key>Key</key>
+		<string>مفتاح</string>
+		<key>Key Exists</key>
+		<string>المفتاح موجود</string>
+		<key>Known Issues</key>
+		<string>أكبر الملفات</string>
+		<key>Language</key>
+		<string>اللغة</string>
+		<key>Language changed</key>
+		<string>تم تغيير اللغة</string>
+		<key>Lara</key>
+		<string>Lara</string>
+		<key>Largest Files</key>
+		<string>أكبر العناصر</string>
+		<key>Largest Items</key>
+		<string>آخر إعادة تشغيل</string>
+		<key>Last restart</key>
+		<string>خط العرض أو lat, lon</string>
+		<key>Later</key>
+		<string>لاحقًا</string>
+		<key>Latitude or lat, lon</key>
+		<string>استُثني (لم يُفك تشفيره): %@</string>
+		<key>Launch Options</key>
+		<string>خيارات التشغيل</string>
+		<key>Layout</key>
+		<string>التخطيط</string>
+		<key>Left out (couldn't be decrypted): %@</key>
+		<string>خدمات معطّلة قديمة</string>
+		<key>Legacy Chip Floor</key>
+		<string>أرضية الشرائح القديمة</string>
+		<key>Legacy Disabled Services</key>
+		<string>فك قفل CarPlay</string>
+		<key>Legacy chip floor</key>
+		<string>أرضية الشريحة القديمة</string>
+		<key>Level</key>
+		<string>المستوى</string>
+		<key>Lift CarPlay Lock-out</key>
+		<string>رفع قفل Siri</string>
+		<key>Lifting the Siri lock-out</key>
+		<string>القائمة غير مكتملة: تظهر أول %lu مداخل.</string>
+		<key>Listing incomplete: the first %lu entries are shown.</key>
+		<string>سرعة التنزيل والرفع الحيّة.</string>
+		<key>Live download and upload speed.</key>
+		<string>رُفض الموقع</string>
+		<key>LiveWP</key>
+		<string>LiveWP</string>
+		<key>Load Saved Override</key>
+		<string>تحميل التجاوز المحفوظ</string>
+		<key>Loading…</key>
+		<string>جارٍ التحميل…</string>
+		<key>Loc denied</key>
+		<string>ثيمات أيقونات محلية بنمط SnowBoard</string>
+		<key>Local SnowBoard-style icon themes</key>
+		<string>ملف محلي</string>
+		<key>Local file</key>
+		<string>توقيع ترويسة الملف المحلي غير صالح!</string>
+		<key>Local file header signature is invalid!</key>
+		<string>إزاحة الترويسة المحلية: %llu</string>
+		<key>Local header offset: %llu</key>
+		<string>خدمات الموقع %@ بالفعل.</string>
+		<key>Location Services</key>
+		<string>خدمات الموقع</string>
+		<key>Location Services Link</key>
+		<string>رابط خدمات الموقع</string>
+		<key>Location Services Off</key>
+		<string>خدمات الموقع متوقفة</string>
+		<key>Location Services On</key>
+		<string>خدمات الموقع تعمل</string>
+		<key>Location Services already %@.</key>
+		<string>لم تتغيّر خدمات الموقع. راجع السجل.</string>
+		<key>Location Services did not change. Check the log.</key>
+		<string>تم تطبيق محاكي الموقع.</string>
+		<key>Location Services links</key>
+		<string>روابط خدمات الموقع</string>
+		<key>Location Services request cancelled: kernel access was not acquired.</key>
+		<string>أُلغي طلب خدمات الموقع: لم يتم الحصول على وصول إلى الكيرنل.</string>
+		<key>Location Simulator</key>
+		<string>محاكي الموقع</string>
+		<key>Location Simulator applied.</key>
+		<string>محاكي الموقع محجوب: «تطبيق التعديلات» لا يزال يعمل.</string>
+		<key>Location Simulator blocked: Apply Tweaks is still running.</key>
+		<string>فشل محاكي الموقع. راجع السجل.</string>
+		<key>Location Simulator failed. Check the log.</key>
+		<string>محاكي الموقع غير متاح في هذا البناء.</string>
+		<key>Location Simulator is unavailable in this build.</key>
+		<string>تأجّل تحديث الموقع لأن «تطبيق التعديلات» يعمل.</string>
+		<key>Location refresh deferred while Apply Tweaks is running.</key>
+		<string>تأجّل تحديث الموقع لأن تعديلًا حيًّا آخر يعمل.</string>
+		<key>Location refresh deferred while another live tweak is running.</key>
+		<string>فشل تحديث الموقع. راجع السجل.</string>
+		<key>Location refresh failed. Check the log.</key>
+		<string>فشل تحديث الموقع: لم تُحصَّل أساسيات الكيرنل.</string>
+		<key>Location refresh failed: kernel primitives were not acquired.</key>
+		<string>تم تحديث هدف الموقع.</string>
+		<key>Location target refreshed.</key>
+		<string>ساعة شاشة القفل</string>
+		<key>Lock Screen Clock</key>
+		<string>مُسحت مدة شاشة القفل. إعادة تشغيل الواجهة الآن للتطبيق؟</string>
+		<key>Lock Screen Duration</key>
+		<string>مدة شاشة القفل</string>
+		<key>Lock screen duration cleared. Respring now to apply?</key>
+		<string>القفل بنقرتين على الخلفية</string>
+		<key>Lock with a wallpaper double-tap</key>
+		<string>معاينات التطبيقات المقفلة</string>
+		<key>Locked App Previews</key>
+		<string>أحجام منطقية للملفات، ولا يُضمن استعادة المساحة.</string>
+		<key>Log</key>
+		<string>السجل</string>
+		<key>Logical file sizes, not guaranteed recovered storage.</key>
+		<string>لوس أنجلوس</string>
+		<key>Los Angeles</key>
+		<string>التاريخ القمري</string>
+		<key>Lunar Date</key>
+		<string>التاريخ القمري</string>
+		<key>Lunar date</key>
+		<string>MM-dd HH:mm</string>
+		<key>MM-dd HH:mm</key>
+		<string>MMM d</string>
+		<key>MMM d</key>
+		<string>MSHookFunction(...) غير متاح هنا</string>
+		<key>MSHookFunction(...)                  not available here</key>
+		<string>البريد غير متاح</string>
+		<key>Mail Not Available</key>
+		<string>مدن رئيسية</string>
+		<key>Major Cities</key>
+		<string>تحكّم يدوي</string>
+		<key>Major Cities…</key>
+		<string>مدن رئيسية…</string>
+		<key>Manual Control</key>
+		<string>السعة القصوى</string>
+		<key>Maximum capacity</key>
+		<string>السعة المقيسة</string>
+		<key>Measured capacity</key>
+		<string>انسخ مسار kSettings…Enabled الموجود — ابحث </string>
+		<key>Measuring Caches</key>
+		<string>قياس الكاش</string>
+		<key>Mirror an existing kSettings…Enabled path — search </key>
+		<string>تم حفظ MobileGestalt</string>
+		<key>MobileGestalt</key>
+		<string>MobileGestalt</string>
+		<key>MobileGestalt Saved</key>
+		<string>الوضع: طُلب الموقع الحقيقي</string>
+		<key>Mode</key>
+		<string>الوضع</string>
+		<key>Mode: Real location requested</key>
+		<string>الوضع: بدأت محاكاة الهدف</string>
+		<key>Mode: Target simulation started</key>
+		<string>تفاصيل شهرية</string>
+		<key>Model Name</key>
+		<string>اسم الطراز</string>
+		<key>Model name</key>
+		<string>اسم الطراز</string>
+		<key>Modern</key>
+		<string>حديث</string>
+		<key>Monthly Details</key>
+		<string>تعديلات متعددة</string>
+		<key>Multi-Watch Switching</key>
+		<string>تبديل الساعات المتعددة</string>
+		<key>Multi-watch switch</key>
+		<string>تبديل الساعات المتعددة</string>
+		<key>Multiple Tweaks</key>
+		<string>مكتبة الموسيقى السحابية</string>
+		<key>Music Cloud Library</key>
+		<string>نمطي</string>
+		<key>My Style</key>
+		<string>موضع NSBar</string>
+		<key>NSBar</key>
+		<string>NSBar</string>
+		<key>NSBar Position</key>
+		<string>يتطلّب iOS %g أو أحدث.</string>
+		<key>Name</key>
+		<string>الاسم</string>
+		<key>Needs iOS %g or later.</key>
+		<string>يلزم وصول للكيرنل — شغّل السلسلة أولًا.</string>
+		<key>Needs kernel access — run the chain first.</key>
+		<string>سرعة الشبكة</string>
+		<key>Network Speed</key>
+		<string>سرعة الشبكة</string>
+		<key>Network speed</key>
+		<string>طبقة سرعة الشبكة في شريط الحالة</string>
+		<key>Network speed only</key>
+		<string>سرعة الشبكة فقط</string>
+		<key>Network speed overlay in the status bar</key>
+		<string>مفتاح جديد</string>
+		<key>New File</key>
+		<string>ملف جديد</string>
+		<key>New Folder</key>
+		<string>مجلد جديد</string>
+		<key>New Key</key>
+		<string>نيويورك</string>
+		<key>New York</key>
+		<string>مدينة نيويورك</string>
+		<key>New York City</key>
+		<string>الحجم المضغوط الجديد: %llu</string>
+		<key>New compressed size: %llu</key>
+		<string>بداية رقم القرص الجديد: %u</string>
+		<key>New disk number start: %u</key>
+		<string>إزاحة الترويسة المحلية الجديدة: %llu</string>
+		<key>New local header offset: %llu</key>
+		<string>الحجم غير المضغوط الجديد: %llu</string>
+		<key>New uncompressed size: %llu</key>
+		<string>تسميات حالة بنمط NiceBar</string>
+		<key>NiceBar Lite</key>
+		<string>NiceBar Lite</string>
+		<key>NiceBar-style status labels</key>
+		<string>لا يُحسب أي تطبيق ضمن الحد</string>
+		<key>No App Counts Toward the Limit</key>
+		<string>لم تُعثر على تطبيقات App Store.</string>
+		<key>No App Store apps found.</key>
+		<string>لم يُعثر على مجلد IconBundles في هذا المجلد.</string>
+		<key>No IconBundles directory was found in this folder.</key>
+		<string>لا وصول للكيرنل</string>
+		<key>No Kernel Access</key>
+		<string>لا سجل بعد</string>
+		<key>No Log Yet</key>
+		<string>لم يُحدَّد نمط</string>
+		<key>No Style Selected</key>
+		<string>لم يُعثر على كاش لوحة مفاتيح TelephonyUI في هذا الجهاز.</string>
+		<key>No TelephonyUI keypad cache was found on this device.</key>
+		<string>لا جلسة نشطة</string>
+		<key>No active session</key>
+		<string>لم يُحدَّد تطبيق.</string>
+		<key>No app selected.</key>
+		<string>تعذّرت قراءة التطبيقات. اضغط للمحاولة مرة أخرى.</string>
+		<key>No apps could be read. Tap to try again.</key>
+		<string>لم تُعثر على تطبيقات.</string>
+		<key>No apps found.</key>
+		<string>لم تُحدَّد تطبيقات</string>
+		<key>No apps selected</key>
+		<string>لا نسخة احتياطية من الصورة الأصلية.</string>
+		<key>No backup of the original image.</key>
+		<string>بدون نقطة زرقاء بجانب التطبيقات الجديدة أو المحدَّثة</string>
+		<key>No blue dot next to new or updated apps</key>
+		<string>لم تُعثر على بطاقات في المحفظة.</string>
+		<key>No cards found in Wallet.</key>
+		<string>لا حاجة لتغيير</string>
+		<key>No change needed</key>
+		<string>لا أرقام لتطبيقها.</string>
+		<key>No digits to apply.</key>
+		<string>لم يُحدَّد وجهة استخراج.</string>
+		<key>No extraction destination was given.</key>
+		<string>لا حاجة لكسر الحماية · v%@</string>
+		<key>No jailbreak required · v%@</key>
+		<string>لم تُعثر على ملفات أرقام لوحة المفاتيح في الكاش.</string>
+		<key>No keypad digit files were found in the cache.</key>
+		<string>لا سجل بعد. شغّل السلسلة مرة واحدة على الأقل.</string>
+		<key>No log yet. Run a chain at least once.</key>
+		<string>لا نتائج في هذا المجلد أو ما دونه.</string>
+		<key>No longer pending</key>
+		<string>لم يعد معلّقًا</string>
+		<key>No matches in this folder or below.</key>
+		<string>لا مزيد من إشعارات النصائح.</string>
+		<key>No matches.</key>
+		<string>لا نتائج.</string>
+		<key>No matching container was found for this app.</key>
+		<string>لم يوجد حاوٍ مطابق لهذا التطبيق.</string>
+		<key>No more Tips notifications.</key>
+		<string>لم تُعثر على نسخ احتياطية أصلية للأرقام لاستعادتها.</string>
+		<key>No original digit backups were found to restore.</key>
+		<string>لم تُعثر على ملفات أصلية لحذفها.</string>
+		<key>No original files were found to delete.</key>
+		<string>لا مصادر مستودعات مهيّأة.</string>
+		<key>No repository sources are configured.</key>
+		<string>لا ملفات أصلية محفوظة على هذا الجهاز.</string>
+		<key>No saved originals are on this device.</key>
+		<string>لم تُعثر على تطبيقات مثبَّتة من الخارج.</string>
+		<key>No sideloaded apps found.</key>
+		<string>لا سجل استهلاك بعد</string>
+		<key>No traffic history yet</key>
+		<string>لا تعديل محمّل</string>
+		<key>No tweak loaded</key>
+		<string>لم يُحدَّد فيديو.</string>
+		<key>No video selected.</key>
+		<string>لم يُحدَّد شيء</string>
+		<key>None selected</key>
+		<string>لا شيء بهذا الحجم</string>
+		<key>None this large</key>
+		<string>لا شيء بعد</string>
+		<key>None yet</key>
+		<string>لم يُضَف</string>
+		<key>Not Added</key>
+		<string>لم يتغيّر</string>
+		<key>Not Changed</key>
+		<string>لم يُفحص</string>
+		<key>Not Checked</key>
+		<string>لم يُستورد</string>
+		<key>Not Imported</key>
+		<string>ليس خط TrueType.</string>
+		<key>Not Now</key>
+		<string>ليس الآن</string>
+		<key>Not Saved</key>
+		<string>غير محفوظ</string>
+		<key>Not Supported</key>
+		<string>غير مدعوم</string>
+		<key>Not a TrueType font.</key>
+		<string>ليس مجلدًا.</string>
+		<key>Not a folder.</key>
+		<string>ليس ملف خط.</string>
+		<key>Not a font file.</key>
+		<string>ليس ملف plist.</string>
+		<key>Not a property list.</key>
+		<string>ليس ملفًا نصيًا. جرّب Hex.</string>
+		<key>Not a regular file.</key>
+		<string>ليس ملفًا عاديًا.</string>
+		<key>Not a text file. Try Hex.</key>
+		<string>ليست صورة (أو كبيرة جدًا للعرض).</string>
+		<key>Not an image (or too large to show).</key>
+		<string>غير محسوب</string>
+		<key>Not counted</key>
+		<string>المساحة الحرة غير كافية: يحتاج IPA نحو %@.</string>
+		<key>Not enough free space: the IPA needs about %@.</key>
+		<string>غير مثبَّت</string>
+		<key>Not installed</key>
+		<string>ليس على إصدار iOS هذا</string>
+		<key>Not on this iOS version</key>
+		<string>غير مقيَّد على هذا الجهاز.</string>
+		<key>Not restricted on this device.</key>
+		<string>غير مدعوم على هذا الجهاز: فرض سلامة الذاكرة </string>
+		<key>Not supported on this device: Memory Integrity Enforcement </key>
+		<string>لم يُحذف شيء</string>
+		<key>Nothing Deleted</key>
+		<string>لا شيء للاستعادة</string>
+		<key>Nothing To Restore</key>
+		<string>لا شيء نشط</string>
+		<key>Nothing active</key>
+		<string>لا شيء للحذف</string>
+		<key>Nothing to Delete</key>
+		<string>لا شيء للتصدير</string>
+		<key>Nothing to Export</key>
+		<string>لا شيء لإعادة التحميل.</string>
+		<key>Nothing to reload.</key>
+		<string>لا شيء للكتابة.</string>
+		<key>Nothing to write.</key>
+		<string>لم يُثبَّت شيء.</string>
+		<key>Nothing was installed.</key>
+		<string>معاينات الإشعارات لتطبيقات مقفلة بـ Face ID</string>
+		<key>Notification previews for Face ID-locked apps</key>
+		<string>على البطارية</string>
+		<key>OK</key>
+		<string>حسنًا</string>
+		<key>OTA Updates</key>
+		<string>تحديثات OTA</string>
+		<key>Off</key>
+		<string>إيقاف</string>
+		<key>On</key>
+		<string>تشغيل</string>
+		<key>On Disk</key>
+		<string>على القرص</string>
+		<key>On battery</key>
+		<string>ثبّت فقط سكربتات من مصادر تثق بها.</string>
+		<key>Only install scripts from sources you trust.</key>
+		<string>يمكن استيراد ملفات أرشيف محلية فقط.</string>
+		<key>Only local archive files can be imported.</key>
+		<string>فقط على الأجهزة بزر الشاشة الرئيسية.</string>
+		<key>Only on devices with a Home button.</key>
+		<string>على iPad فقط.</string>
+		<key>Only on iPad.</key>
+		<string>على iPhone فقط.</string>
+		<key>Only on iPhone.</key>
+		<string>يمكن قراءة الملفات العادية فقط بصلاحية root.</string>
+		<key>Only regular files can be read as root.</key>
+		<string>يمكن مشاركة الملفات العادية فقط.</string>
+		<key>Only regular files can be shared.</key>
+		<string>مُجرَّب على iOS %@ وأقدم فقط.</string>
+		<key>Only tested on iOS %@ and below.</key>
+		<string>فتح %@</string>
+		<key>Open %@</key>
+		<string>فتح حزمة التطبيق</string>
+		<key>Open App Bundle</key>
+		<string>فتح حاوية بيانات التطبيق</string>
+		<key>Open App's Data Container</key>
+		<string>فتح أدوات التحكم</string>
+		<key>Open Controls</key>
+		<string>فتح حاوية البيانات</string>
+		<key>Open Data Container</key>
+		<string>فتح إعدادات الثيم</string>
+		<key>Open QuickLoader</key>
+		<string>فتح QuickLoader</string>
+		<key>Open Theme Settings</key>
+		<string>جارٍ فتح %@ مع JIT</string>
+		<key>Open as Text / Hex / Info</key>
+		<string>فتح كنص / Hex / معلومات</string>
+		<key>Opening %@ with JIT</key>
+		<string>حقول اختيارية</string>
+		<key>Optional Fields</key>
+		<string>تمت استعادة الأصل</string>
+		<key>Original Backup</key>
+		<string>نسخة احتياطية للأصل</string>
+		<key>Original Restored</key>
+		<string>تمت استعادة الأرقام الأصلية.</string>
+		<key>Original digits restored.</key>
+		<string>تمت استعادة الأرقام الأصلية. %@</string>
+		<key>Original digits restored. %@</key>
+		<string>الصورة الأصلية</string>
+		<key>Original image</key>
+		<string>رسوم الإصدار الأصلية.</string>
+		<key>Original release artwork.</key>
+		<string>تمت استعادة الأصل. أعد تشغيل الواجهة أو افتح المحفظة لتراه.</string>
+		<key>Original restored. Respring or reopen Wallet to see it.</key>
+		<string>حُذفت الملفات الأصلية</string>
+		<key>Originals</key>
+		<string>الملفات الأصلية</string>
+		<key>Originals Deleted</key>
+		<string>لم تُستعد الملفات الأصلية بشكل سليم. %@</string>
+		<key>Originals did not restore cleanly. %@</key>
+		<string>PBXFileSystemSynchronizedRootGroup، لذا تُلتقط الملفات الجديدة </string>
+		<key>Other page icons</key>
+		<string>أيقونات الصفحات الأخرى</string>
+		<key>Overwrite</key>
+		<string>استبدال</string>
+		<key>PBXFileSystemSynchronizedRootGroup, so new files are picked up </key>
+		<string>PID %d</string>
+		<key>PID %d</key>
+		<string>PID %d غير موجود في دلو التجزئة المحسوب</string>
+		<key>PID %d absent from computed hash bucket</key>
+		<string>PID %d غير موجود قرب رأس allproc</string>
+		<key>PID %d not found near allproc head</key>
+		<string>PID %d · مبدّل التطبيقات</string>
+		<key>PID %d · app switcher</key>
+		<string>PID %d · في طريقه للخروج</string>
+		<key>PID %d · exiting</key>
+		<string>PID %d · تطبيق الواجهة</string>
+		<key>PID %d · foreground app</key>
+		<string>PID %d · معلّق</string>
+		<key>PID %d · suspended</key>
+		<string>دلو تجزئة PID</string>
+		<key>PID hash bucket</key>
+		<string>دلو تجزئة PID %llu داخل ذيل جدول محمي</string>
+		<key>PID hash bucket %llu is inside guarded table tail</key>
+		<string>تجاوز سعة دلو تجزئة PID</string>
+		<key>PID hash bucket overflow</key>
+		<string>رابط تصادم تجزئة PID</string>
+		<key>PID hash collision link</key>
+		<string>واصف تجزئة PID</string>
+		<key>PID hash descriptor</key>
+		<string>تجاوز عنوان واصف تجزئة PID</string>
+		<key>PID hash descriptor address overflow</key>
+		<string>ملفات PNG</string>
+		<key>PNG Files</key>
+		<string>جارٍ الحزم </string>
+		<key>Packages</key>
+		<string>الحزم</string>
+		<key>Packing </key>
+		<string>اقرن ساعة أحدث أو أعِد ساعة أقدم للحياة</string>
+		<key>Page icon counts</key>
+		<string>عدد أيقونات الصفحة</string>
+		<key>Pair a newer watch or revive an older one</key>
+		<string>إعلان المعامل</string>
+		<key>Parameter Declaration</key>
+		<string>تم استيراد نمط رمز القفل</string>
+		<key>Passcode Style</key>
+		<string>نمط رمز القفل</string>
+		<key>Passcode Style Imported</key>
+		<string>طُبِّق نمط رمز القفل. %@</string>
+		<key>Passcode style applied. %@</key>
+		<string>لم يُطبَّق نمط رمز القفل بشكل سليم. %@</string>
+		<key>Passcode style did not apply cleanly. %@</key>
+		<string>انتهى نمط رمز القفل.</string>
+		<key>Passcode style finished.</key>
+		<string>ألصق رابط JSON خاص بـ RepoTweaks عبر HTTPS.</string>
+		<key>Paste an HTTPS RepoTweaks JSON URL.</key>
+		<string>المسار ليس مطلقًا أو طويل جدًا.</string>
+		<key>Path is not absolute or too long.</key>
+		<string>تجاوز التطبيق معلّق</string>
+		<key>Pending override apply</key>
+		<string>إزالة التجاوز معلّقة</string>
+		<key>Pending override remove</key>
+		<string>استعادة إعادة تشغيل الواجهة معلّقة</string>
+		<key>Pending respring restore</key>
+		<string>استعادة الصوت معلّقة</string>
+		<key>Pending sound restore</key>
+		<string>إسكات الصوت معلّق</string>
+		<key>Pending sound silence</key>
+		<string>نقطة اتصال شخصية</string>
+		<key>Performance HUD</key>
+		<string>عدّاد الأداء</string>
+		<key>Permissions</key>
+		<string>الصلاحيات</string>
+		<key>Permissions…</key>
+		<string>الصلاحيات…</string>
+		<key>Personal Hotspot</key>
+		<string>ثيم plist</string>
+		<key>Plist Theme</key>
+		<string>منقول من lara بواسطة sal4992.</string>
+		<key>Ported from lara by sal4992.</key>
+		<string>لم يُعثر على مجلد بيانات PosterBoard.</string>
+		<key>Position</key>
+		<string>الموضع</string>
+		<key>PosterBoard's data folder wasn't found.</key>
+		<string>مستوى Powercuff</string>
+		<key>Powercuff</key>
+		<string>Powercuff</string>
+		<key>Powercuff Level</key>
+		<string>اسحب القائمة للأسفل للتحديث.</string>
+		<key>Preparing respring…</key>
+		<string>جارٍ تحضير إعادة تشغيل الواجهة…</string>
+		<key>Preparing…</key>
+		<string>جارٍ التحضير…</string>
+		<key>Process Viewer</key>
+		<string>عارض العمليات</string>
+		<key>Pull down on the list to refresh.</key>
+		<string>اسحب للأسفل لإعادة الحساب.</string>
+		<key>Pull down to recalculate.</key>
+		<string>في قائمة الانتظار — شغّل «تطبيق التعديلات»</string>
+		<key>Queue</key>
+		<string>قائمة الانتظار</string>
+		<key>Queued — Run Apply Tweaks</key>
+		<string>QuickLoader: %@</string>
+		<key>Quick Actions</key>
+		<string>إجراءات سريعة</string>
+		<key>QuickLoader</key>
+		<string>QuickLoader</string>
+		<key>QuickLoader: %@</key>
+		<string>إعادة تطبيق التعديلات</string>
+		<key>Quit</key>
+		<string>خروج</string>
+		<key>Re-apply tweaks</key>
+		<string>إعادة تشغيل التعديل</string>
+		<key>Re-run Tweak</key>
+		<string>قراءة معلومات البطارية</string>
+		<key>Read Battery Info</key>
+		<string>قراءة من AppleSmartBattery في %@.</string>
+		<key>Read Current Status</key>
+		<string>قراءة الحالة الحالية</string>
+		<key>Read Current Value</key>
+		<string>قراءة القيمة الحالية</string>
+		<key>Read from AppleSmartBattery in %@.</key>
+		<string>اقرأ sbcustomizer.m وstatbar.m وaxonlite.m في </string>
+		<key>Read sbcustomizer.m, statbar.m, and axonlite.m in </key>
+		<string>جارٍ قراءة مجلدات CrashReporter.</string>
+		<key>Reading CrashReporter folders.</key>
+		<string>جارٍ قراءة اسم وأيقونة كل تطبيق.</string>
+		<key>Reading each app's name and icon.</key>
+		<string>فشلت قراءة الملف: %s.</string>
+		<key>Reading the file failed: %s.</key>
+		<string>جارٍ قراءة الأرشيف/الأرشيفات المحددة…</string>
+		<key>Reading the selected archive(s)…</key>
+		<string>جارٍ قراءة الملفات المحددة…</string>
+		<key>Reading the selected files…</key>
+		<string>لم تحدث إعادة التشغيل</string>
+		<key>Reboot</key>
+		<string>إعادة تشغيل الجهاز</string>
+		<key>Reboot Didn't Happen</key>
+		<string>حدّث هذا المصدر قبل التثبيت.</string>
+		<key>Reboot?</key>
+		<string>إعادة تشغيل الجهاز؟</string>
+		<key>Rebooting…</key>
+		<string>جارٍ إعادة التشغيل…</string>
+		<key>Recent</key>
+		<string>الأحدث</string>
+		<key>Reclaimable</key>
+		<string>قابل للاستعادة</string>
+		<key>Refresh</key>
+		<string>تحديث</string>
+		<key>Refresh rate</key>
+		<string>معدّل التحديث</string>
+		<key>Refresh this source before installing.</key>
+		<string>حدّث هذا المصدر من تبويب المصادر قبل التثبيت.</string>
+		<key>Refresh this source from the Sources tab before installing.</key>
+		<string>تم التحديث، لكن فشل تنزيل سكربت أو أكثر.</string>
+		<key>Refreshed, but one or more scripts failed to download.</key>
+		<string>واجهة RemoteCall</string>
+		<key>Refreshing sources…</key>
+		<string>جارٍ تحديث المصادر…</string>
+		<key>Remind Me Later</key>
+		<string>ذكّرني لاحقًا</string>
+		<key>RemoteCall API</key>
+		<string>الإزالة معلّقة</string>
+		<key>Removal Pending</key>
+		<string>إزالة %lu خلفية%@؟</string>
+		<key>Removal pending</key>
+		<string>الإزالة معلّقة</string>
+		<key>Remove</key>
+		<string>إزالة</string>
+		<key>Remove %lu Wallpaper%@?</key>
+		<string>إزالة كل المضاف</string>
+		<key>Remove (restore stock)</key>
+		<string>إزالة (استعادة الأصلي)</string>
+		<key>Remove All Added</key>
+		<string>إزالة علامات الحد (%lu)</string>
+		<key>Remove Limit Marks (%lu)</key>
+		<string>إزالة تجاوز الاقتران</string>
+		<key>Remove Override</key>
+		<string>إزالة التجاوز</string>
+		<key>Remove Pairing Override</key>
+		<string>إزالة تجاوز الاقتران؟</string>
+		<key>Remove Pairing Override?</key>
+		<string>الإزالة معلّقة</string>
+		<key>Remove Pending</key>
+		<string>إزالة بطاقة التطبيق من المبدّل عند خروجه</string>
+		<key>Remove an app's switcher card when it quits</key>
+		<string>إزالة من منظّف الكاش</string>
+		<key>Remove from Cache Cleaner</key>
+		<string>إزالة صفحة مكتبة التطبيقات</string>
+		<key>Remove from Favorites</key>
+		<string>إزالة من المفضلة</string>
+		<key>Remove the App Library page</key>
+		<string>أُزيل %lu من %lu: %@</string>
+		<key>Removed %lu of %lu: %@</key>
+		<string>أُزيل من منظّف الكاش</string>
+		<key>Removed from Cache Cleaner</key>
+		<string>أُزيلت العلامة من %lu تطبيق%@.</string>
+		<key>Removed the mark from %lu app%@.</key>
+		<string>إعادة ترتيب العناصر</string>
+		<key>Rename</key>
+		<string>إعادة تسمية</string>
+		<key>Rename Key</key>
+		<string>إعادة تسمية المفتاح</string>
+		<key>Reorder Items</key>
+		<string>مستبدل — اضغط لاستعادة الأصل</string>
+		<key>Replaced — tap to restore the original</key>
+		<string>جارٍ استبدال الخط</string>
+		<key>Replacing the font</key>
+		<string>مصدر المستودع</string>
+		<key>Repo Source</key>
+		<string>مصادر المستودعات متوقفة.</string>
+		<key>Repo sources</key>
+		<string>مصادر الحزم</string>
+		<key>Repo sources are turned off.</key>
+		<string>مدخل تعديل المستودع ليس كائنًا.</string>
+		<key>Repo tweak entry is not an object.</key>
+		<string>تعديل المستودع ينقصه id أو name أو scriptURL.</string>
+		<key>Repo tweak is missing id, name, or scriptURL.</key>
+		<string>scriptURL لتعديل المستودع يجب أن يكون HTTPS.</string>
+		<key>Repo tweak scriptURL must be HTTPS.</key>
+		<string>صيغة JSON للمستودع</string>
+		<key>RepoTweaks</key>
+		<string>RepoTweaks</string>
+		<key>Report a Bug</key>
+		<string>الإبلاغ عن خطأ</string>
+		<key>Repository JSON Format</key>
+		<string>JSON المستودع فارغ أو كبير جدًا.</string>
+		<key>Repository JSON is empty or too large.</key>
+		<string>JSON المستودع يجب أن يحتوي مصفوفة tweaks.</string>
+		<key>Repository JSON must include a tweaks array.</key>
+		<string>جذر JSON المستودع يجب أن يكون كائنًا.</string>
+		<key>Repository JSON root must be an object.</key>
+		<string>رابط المستودع غير صالح.</string>
+		<key>Repository URL is invalid.</key>
+		<string>رابط المستودع يجب أن يكون HTTPS.</string>
+		<key>Repository URL must be HTTPS.</key>
+		<string>المستودع لم يُرجع JSON.</string>
+		<key>Repository did not return JSON.</key>
+		<string>المستودع لا يحتوي تعديلات صالحة عبر HTTPS.</string>
+		<key>Repository has no valid HTTPS-backed tweaks.</key>
+		<string>المستودع أرجع HTTP %ld.</string>
+		<key>Repository returned HTTP %ld.</key>
+		<string>حقول مطلوبة</string>
+		<key>Required Fields</key>
+		<string>يتطلّب iOS %@ أو أحدث</string>
+		<key>Requires iOS %@ or newer</key>
+		<string>يتطلّب iOS %@ أو أحدث.</string>
+		<key>Requires iOS %@ or newer.</key>
+		<string>تصفير الكل</string>
+		<key>Reset</key>
+		<string>تصفير</string>
+		<key>Reset All</key>
+		<string>جارٍ تغيير حجم %d أيقونة على %d صفحة</string>
+		<key>Reset All Packages</key>
+		<string>تصفير كل الحزم</string>
+		<key>Reset All Packages?</key>
+		<string>تصفير كل الحزم؟</string>
+		<key>Reset to Defaults</key>
+		<string>إرجاع إلى الافتراضي</string>
+		<key>Resistance</key>
+		<string>المقاومة</string>
+		<key>Resizing %d icons on %d pages</key>
+		<string>تغيير حجم الأيقونات: الصفحة %d من %d (%d من %d)</string>
+		<key>Resizing icons: page %d of %d (%d of %d)</key>
+		<string>ترويسات الاستجابة: %@</string>
+		<key>Response headers: %@</key>
+		<string>الاستجابة أكبر من حد %lu ك.ب.</string>
+		<key>Response is larger than the %lu KB limit.</key>
+		<string>إعادة تشغيل الواجهة الآن؟</string>
+		<key>Respring</key>
+		<string>إعادة تشغيل الواجهة</string>
+		<key>Respring Now?</key>
+		<string>إعادة تشغيل الواجهة لإخفاء شريط الشاشة الرئيسية؟</string>
+		<key>Respring and reboot links</key>
+		<string>روابط إعادة تشغيل الواجهة والجهاز</string>
+		<key>Respring to Hide Home Bar?</key>
+		<string>إعادة تشغيل الواجهة لاستعادة شريط الشاشة الرئيسية؟</string>
+		<key>Respring to Restore Home Bar?</key>
+		<string>إعادة تشغيل Cyanide</string>
+		<key>Respring?</key>
+		<string>إعادة تشغيل الواجهة؟</string>
+		<key>Restart Cyanide</key>
+		<string>أعد تشغيل الجهاز لتطبيق تغييراتك</string>
+		<key>Restart Cyanide to apply the new language.</key>
+		<string>أعد تشغيل Cyanide لتطبيق اللغة الجديدة.</string>
+		<key>Restart the device to apply your changes</key>
+		<string>استعادة شريط الشاشة الرئيسية</string>
+		<key>Restore</key>
+		<string>استعادة</string>
+		<key>Restore Home Bar</key>
+		<string>استعادة الأرقام الأصلية؟</string>
+		<key>Restore Icon Layout</key>
+		<string>استعادة تخطيط الأيقونات</string>
+		<key>Restore Original</key>
+		<string>استعادة الأصل</string>
+		<key>Restore Original Digits</key>
+		<string>استعادة الأرقام الأصلية</string>
+		<key>Restore Original Digits?</key>
+		<string>استعادة الأصوات الأصلية</string>
+		<key>Restore Original Sounds</key>
+		<string>الاستعادة معلّقة</string>
+		<key>Restore Original?</key>
+		<string>استعادة الأصل؟</string>
+		<key>Restore Original…</key>
+		<string>استعادة الأصل…</string>
+		<key>Restore Pending</key>
+		<string>فشلت الاستعادة. راجع السجل.</string>
+		<key>Restore Real Location</key>
+		<string>استعادة الموقع الحقيقي</string>
+		<key>Restore Stock Switcher</key>
+		<string>استعادة مبدّل النظام</string>
+		<key>Restore failed. Check the log.</key>
+		<string>جارٍ استعادة الخط</string>
+		<key>Restoring the font</key>
+		<string>جارٍ إعادة كتابة معرّفات الحزمة</string>
+		<key>Retry</key>
+		<string>إعادة المحاولة</string>
+		<key>Retry interval</key>
+		<string>فاصل إعادة المحاولة</string>
+		<key>Revert</key>
+		<string>رجوع للحالة السابقة</string>
+		<key>Review Folders</key>
+		<string>مراجعة المجلدات</string>
+		<key>Rewriting bundle identifiers</key>
+		<string>تعذّر فتح وصول root عبر launchd.</string>
+		<key>Root access through launchd could not be opened.</key>
+		<string>تشغيل الاستغلال؟</string>
+		<key>Run Again</key>
+		<string>تشغيل مرة أخرى</string>
+		<key>Run Exploit</key>
+		<string>تشغيل الاستغلال</string>
+		<key>Run Exploit?</key>
+		<string>تشغيل «إخفاء شريط الشاشة الرئيسية» وحده</string>
+		<key>Run Hide Home Bar Alone</key>
+		<string>تشغيل التعديل</string>
+		<key>Run Tweak</key>
+		<string>فشل التشغيل. راجع السجل للتفاصيل.</string>
+		<key>Run a local .js tweak file</key>
+		<string>تشغيل ملف تعديل .js محلي</string>
+		<key>Run failed. Check the log for details.</key>
+		<string>جارٍ تشغيل الاستغلال الكامل</string>
+		<key>Running the full exploit</key>
+		<string>جارٍ التشغيل — ابقَ هنا حتى يكتمل.</string>
+		<key>Running — stay here until complete.</key>
+		<string>سان فرانسيسكو</string>
+		<key>SBCustomizer</key>
+		<string>SBCustomizer</string>
+		<key>San Francisco</key>
+		<string>حالة التطبيق المحفوظة</string>
+		<key>Save</key>
+		<string>حفظ</string>
+		<key>Save Changes?</key>
+		<string>حفظ التغييرات؟</string>
+		<key>Save Not Verified</key>
+		<string>لم يتم التحقق من الحفظ</string>
+		<key>Saved Application State</key>
+		<string>حُفظ. أعد تشغيل الواجهة للتطبيق.</string>
+		<key>Saved originals</key>
+		<string>الملفات الأصلية المحفوظة</string>
+		<key>Saved. Respring to apply.</key>
+		<string>حُفظ. أعد تشغيل الجهاز للتطبيق.</string>
+		<key>Saved. Restart the device to apply.</key>
+		<string>وقت الشاشة</string>
+		<key>Scanning processes…</key>
+		<string>جارٍ فحص العمليات…</string>
+		<key>Screen Shape</key>
+		<string>شكل الشاشة</string>
+		<key>Screen Time</key>
+		<string>بحث في التطبيقات</string>
+		<key>Search</key>
+		<string>بحث</string>
+		<key>Search all tweaks</key>
+		<string>بحث في كل التعديلات</string>
+		<key>Search apps</key>
+		<string>بحث في هذا المجلد وما دونه</string>
+		<key>Search this folder and below</key>
+		<string>عرض كل الإصدارات على GitHub</string>
+		<key>See All Changes</key>
+		<string>عرض كل التغييرات</string>
+		<key>See This Version's Changes</key>
+		<string>عرض تغييرات هذا الإصدار</string>
+		<key>See all releases on GitHub</key>
+		<string>تهيئة فهرس التوافق؟</string>
+		<key>See and quit running processes</key>
+		<string>عرض وإنهاء العمليات العاملة</string>
+		<key>Seed Compatibility Index?</key>
+		<string>اختر ملف .js أو ثبّت من المصادر</string>
+		<key>Select All Apps</key>
+		<string>تحديد كل التطبيقات</string>
+		<key>Select Automatically</key>
+		<string>تحديد تلقائي</string>
+		<key>Select Items to Clean</key>
+		<string>اختيار عناصر للتنظيف</string>
+		<key>Select Large Caches (50 MB+)</key>
+		<string>تحديد الكاش الكبير (٥٠ م.ب+)</string>
+		<key>Select Theme</key>
+		<string>اختيار ثيم</string>
+		<key>Select Video</key>
+		<string>اختيار فيديو</string>
+		<key>Select a .js file or install from Sources</key>
+		<string>اختر ملف .js لتشغيله</string>
+		<key>Select a .js file to run</key>
+		<string>اختر ثيمًا</string>
+		<key>Select a Theme</key>
+		<string>محدَّد، غير مثبَّت</string>
+		<key>Select by Hand</key>
+		<string>تحديد يدوي</string>
+		<key>Selected Dock app</key>
+		<string>تطبيق الدوك المحدد</string>
+		<key>Selected Style</key>
+		<string>النمط المحدد</string>
+		<key>Selected Theme</key>
+		<string>الثيم المحدد</string>
+		<key>Selected Video</key>
+		<string>الفيديو المحدد</string>
+		<key>Selected, not installed</key>
+		<string>المحدد: %@</string>
+		<key>Selected: %@</key>
+		<string>الخادم لم يُرجع رمز الحالة 200!</string>
+		<key>Server did not return a 200 status code!</key>
+		<string>الخادم لم يُرجع رمز الحالة 206!</string>
+		<key>Server did not return a 206 status code!</key>
+		<string>الخادم لا يدعم طلبات النطاقات!</string>
+		<key>Server does not support range requests!</key>
+		<string>تعيين الهدف</string>
+		<key>Session note</key>
+		<string>ملاحظة الجلسة</string>
+		<key>Set</key>
+		<string>تعيين</string>
+		<key>Set Exact Coordinates…</key>
+		<string>تعيين إحداثيات دقيقة…</string>
+		<key>Set Target</key>
+		<string>إعداد مستودع</string>
+		<key>Set Up a Repo</key>
+		<string>إعداد مستودع تعديلات</string>
+		<key>Set Up a Tweak Repository</key>
+		<string>إعداد العدّاد</string>
+		<key>Setting the HUD</key>
+		<string>يمكن تغيير الإعدادات قبل التفعيل أو بعده.</string>
+		<key>Settings</key>
+		<string>الإعدادات</string>
+		<key>Settings can be changed before or after activation.</key>
+		<string>الإعدادات تُمسك قناة SpringBoard أثناء «تطبيق التعديلات». ال</string>
+		<key>Settings holds the SpringBoard channel during Apply Tweaks. Your </key>
+		<string>الإعدادات ← خيارات التشغيل ← روابط خدمات الموقع.</string>
+		<key>Settings → Launch Options → Location Services links.</key>
+		<string>الإعدادات ← خيارات التشغيل ← روابط إعادة تشغيل الواجهة والجهاز.</string>
+		<key>Settings → Launch Options → Respring and reboot links.</key>
+		<string>SettingsViewController.m هو المنسّق. أضف خمسة أشياء: </string>
+		<key>SettingsViewController.m is the orchestrator. Add five things: a </key>
+		<string>اقتراحات الإعداد</string>
+		<key>Setup Protocol Floor</key>
+		<string>أرضية بروتوكول الإعداد</string>
+		<key>Setup Suggestions</key>
+		<string>مشاركة Info.plist للتطبيق</string>
+		<key>Setup floor</key>
+		<string>أرضية الإعداد</string>
+		<key>Share</key>
+		<string>مشاركة</string>
+		<key>Share App Info.plist</key>
+		<string>مشاركة ملف ثيم نموذجي</string>
+		<key>Share Live Log</key>
+		<string>مشاركة السجل المباشر</string>
+		<key>Share Log</key>
+		<string>مشاركة السجل</string>
+		<key>Share Sample Theme Plist</key>
+		<string>مشاركة ملف ثيم iOS 6</string>
+		<key>Share iOS 6 Theme Plist</key>
+		<string>أُلغيت المشاركة.</string>
+		<key>Share…</key>
+		<string>مشاركة…</string>
+		<key>Sharing was cancelled.</key>
+		<string>مشاركة اتصالك الخلوي ستتوقف عن العمل.</string>
+		<key>Sharing your cellular connection stops working.</key>
+		<string>إشعارات الاختصارات رجعت للعمل.</string>
+		<key>Short date</key>
+		<string>تاريخ مختصر</string>
+		<key>Shortcuts notifications are back on.</key>
+		<string>إظهار %@ في متصفح الملفات</string>
+		<key>Show</key>
+		<string>إظهار</string>
+		<key>Show %@ in File Browser</key>
+		<string>إظهار الخدمات المتقدمة؟</string>
+		<key>Show Advanced</key>
+		<string>إظهار المتقدم</string>
+		<key>Show Advanced Daemons?</key>
+		<string>إظهار لافتات الأتمتة</string>
+		<key>Show Automation Banners</key>
+		<string>إظهار الكاش في متصفح الملفات</string>
+		<key>Show Backups</key>
+		<string>إظهار النسخ الاحتياطية</string>
+		<key>Show CPU %</key>
+		<string>إظهار نسبة المعالج</string>
+		<key>Show CPU / RAM labels</key>
+		<string>إظهار تسميات المعالج / الذاكرة</string>
+		<key>Show CPU/RAM labels</key>
+		<string>إظهار تسميات المعالج/الذاكرة</string>
+		<key>Show Caches in File Browser</key>
+		<string>إظهار أقل</string>
+		<key>Show Less</key>
+		<string>إظهار tmp في متصفح الملفات</string>
+		<key>Show dock labels</key>
+		<string>إظهار تسميات الدوك</string>
+		<key>Show in File Browser</key>
+		<string>إظهار في متصفح الملفات</string>
+		<key>Show in Folder</key>
+		<string>إظهار في المجلد</string>
+		<key>Show net speed</key>
+		<string>إظهار سرعة الشبكة</string>
+		<key>Show network speed</key>
+		<string>إظهار سرعة الشبكة</string>
+		<key>Show tmp in File Browser</key>
+		<string>يعرض الأرضية المكتوبة حاليًا في SpringBoard. </string>
+		<key>Shows the floor currently written in SpringBoard. </key>
+		<string>يعرض الحالة الحرارية بالصينية.</string>
+		<key>Shows thermal state in Chinese.</key>
+		<string>يعرض الحالة الحرارية بالإنجليزية.</string>
+		<key>Shows thermal state in English.</key>
+		<string>تطبيقات مثبَّتة من الخارج</string>
+		<key>Sideloaded Apps</key>
+		<string>التوقيع: %x</string>
+		<key>Signature: %x</key>
+		<string>إسكات أصوات الإفصاح</string>
+		<key>Silence Disclosure Sounds</key>
+		<string>الإسكات معلّق</string>
+		<key>Silence Pending</key>
+		<string>Siri والتحكم الصوتي والإملاء ستتوقف عن العمل.</string>
+		<key>Simulate Current Target</key>
+		<string>محاكاة الهدف الحالي</string>
+		<key>Simulate Rockaway Test Point</key>
+		<string>محاكاة نقطة اختبار Rockaway</string>
+		<key>Siri, Voice Control and dictation stop working.</key>
+		<string>الحجم غير معروف!</string>
+		<key>Size is unknown!</key>
+		<string>الحجم صفر!</string>
+		<key>Size is zero!</key>
+		<string>تخطّي حركة ارتداد الأيقونة</string>
+		<key>Size of This Folder</key>
+		<string>حجم هذا المجلد</string>
+		<key>Skip This Version</key>
+		<string>تخطّي هذا الإصدار</string>
+		<key>Skip the icon spring animation</key>
+		<string>تم التخطّي — قيد الاستخدام</string>
+		<key>Skipped — In Use</key>
+		<string>الإشعال فورًا عند الاستيقاظ</string>
+		<key>Snap on instantly when waking</key>
+		<string>تم استيراد ثيم SnowBoard</string>
+		<key>SnowBoard Lite</key>
+		<string>SnowBoard Lite</string>
+		<key>SnowBoard Theme Imported</key>
+		<string>تحديثات البرامج</string>
+		<key>Software Updates</key>
+		<string>تم تخطّي بعض الملفات الأصلية</string>
+		<key>Some Originals Were Skipped</key>
+		<string>حدث خطأ ما.</string>
+		<key>Some sources could not be refreshed</key>
+		<string>تعذّر تحديث بعض المصادر</string>
+		<key>Something went wrong.</key>
+		<string>ترتيب التطبيقات حسب</string>
+		<key>Sort Apps By</key>
+		<string>أُزيل المصدر أثناء التحديث.</string>
+		<key>Sort By</key>
+		<string>الترتيب حسب</string>
+		<key>Source Failed</key>
+		<string>فشل المصدر</string>
+		<key>Source refresh failed</key>
+		<string>فشل تحديث المصدر</string>
+		<key>Source was removed during refresh.</key>
+		<string>بحث Spotlight وبحث التطبيقات واقتراحات Siri ستتوقف.</string>
+		<key>Sources</key>
+		<string>المصادر</string>
+		<key>Sources up to date</key>
+		<string>المصادر محدَّثة</string>
+		<key>Spin resist.</key>
+		<string>مقاومة الدوران</string>
+		<key>Spin resistance</key>
+		<string>مقاومة الدوران</string>
+		<key>Spoof Device Model</key>
+		<string>تزييف طراز الجهاز</string>
+		<key>Spotlight search, app search and Siri Suggestions stop working.</key>
+		<string>فشل SpringBoard</string>
+		<key>SpringBoard Tools</key>
+		<string>أدوات SpringBoard</string>
+		<key>SpringBoard could not be reached.</key>
+		<string>تعذّر الوصول إلى SpringBoard.</string>
+		<key>SpringBoard failed</key>
+		<string>أُعيد تشغيل SpringBoard أثناء التنفيذ — شغّله مرة أخرى.</string>
+		<key>SpringBoard restarted during the run — run it again.</key>
+		<string>SpringBoard سيُعاد تشغيله بعد لحظات…</string>
+		<key>SpringBoard restarts in a moment…</key>
+		<string>جلسة SpringBoard</string>
+		<key>SpringBoard session</key>
+		<string>SpringBoard: تعذّرت كتابة النسخة (%s)</string>
+		<key>SpringBoard tweaks for stock iOS</key>
+		<string>تعديلات SpringBoard لنظام iOS الأصلي</string>
+		<key>SpringBoard: can't write the copy (%s)</key>
+		<string>SpringBoard: فشل mmap (%s)</string>
+		<key>SpringBoard: mmap failed (%s)</key>
+		<string>SpringBoard: لا يوجد نمط mremap مقبول</string>
+		<key>SpringBoard: no accepted mremap variant</key>
+		<string>SpringBoard: لا ذاكرة</string>
+		<key>SpringBoard: no memory</key>
+		<string>SpringBoard: لا ذاكرة للمسارات</string>
+		<key>SpringBoard: no memory for the paths</key>
+		<string>SpringBoard: فشل الفتح (%s)</string>
+		<key>SpringBoard: open failed (%s)</key>
+		<string>جارٍ بدء التطبيق في الخلفية</string>
+		<key>Starting the app in the background</key>
+		<string>يشغّل Gravity Lite فورًا، بدون قائمة التطبيق.</string>
+		<key>Starting…</key>
+		<string>جارٍ البدء…</string>
+		<key>Starts Gravity Lite right away, without the Apply queue.</key>
+		<string>شريط الحالة</string>
+		<key>StatBar</key>
+		<string>StatBar</string>
+		<key>Status Bar</key>
+		<string>توقف: Cyanide غادر الواجهة.</string>
+		<key>Stopped: Cyanide left the foreground.</key>
+		<string>جارٍ إيقاف التعديلات الحيّة</string>
+		<key>Stopping live tweaks</key>
+		<string>يوقف جمع إحصاءات استخدام التطبيقات.</string>
+		<key>Stops collecting app usage statistics.</key>
+		<string>يوقف مؤقتات SpringBoard.</string>
+		<key>Stops the SpringBoard timers.</key>
+		<string>يوقف الفيزياء ويعيد الأيقونات.</string>
+		<key>Stops the physics and puts the icons back.</key>
+		<string>الملف المخزَّن له حجمان مختلفان مضغوط وغير مضغوط!</string>
+		<key>Stored file has different compressed and uncompressed sizes!</key>
+		<string>وضع التطبيق الصارم محجوب: «تطبيق التعديلات» لا يزال يعمل.</string>
+		<key>Strength</key>
+		<string>القوة</string>
+		<key>Strict App Mode blocked: Apply Tweaks is still running.</key>
+		<string>فشل تعطيل وضع التطبيق الصارم. راجع السجل.</string>
+		<key>Strict App Mode disable failed. Check the log.</key>
+		<string>فشل وضع التطبيق الصارم. راجع السجل.</string>
+		<key>Strict App Mode failed. Check the log.</key>
+		<string>أُرسل طلب إيقاف محاكاة الوضع الصارم.</string>
+		<key>Strict mode simulation stop request sent.</key>
+		<string>تحت إشراف </string>
+		<key>Style</key>
+		<string>النمط</string>
+		<key>Supervised by </key>
+		<string>تعذّر تغيير الإشراف. راجع السجل.</string>
+		<key>Supervision</key>
+		<string>الإشراف</string>
+		<key>Supervision could not be changed. Check the log.</key>
+		<string>اسحب يسارًا لإزالة مصدر.</string>
+		<key>Swipe left to remove a source.</key>
+		<string>خط النظام</string>
+		<key>Switch to Fastest</key>
+		<string>التبديل إلى الأسرع</string>
+		<key>Switch to pe_v3</key>
+		<string>التبديل إلى pe_v3</string>
+		<key>Switcher style</key>
+		<string>نمط المبدّل</string>
+		<key>System</key>
+		<string>النظام</string>
+		<key>System Font</key>
+		<string>خطوط النظام</string>
+		<key>System Fonts</key>
+		<string>عنصر نظام</string>
+		<key>System Info</key>
+		<string>معلومات النظام</string>
+		<key>System Item</key>
+		<string>تطبيقات النظام</string>
+		<key>System apps</key>
+		<string>خط النظام: </string>
+		<key>System font: </key>
+		<string>خط النظام: مجموعة خطوط فارغة.</string>
+		<key>System font: empty font collection.</key>
+		<string>سجلات النظام وتقارير الانهيار ستتوقف.</string>
+		<key>System logging and crash reports stop.</key>
+		<string>عنصر حالة النظام.</string>
+		<key>System status item.</key>
+		<string>T %@</string>
+		<key>T %@</key>
+		<string>TAR يحتوي سجل مسار طويل جدًا.</string>
+		<key>TAR contains an over-long path record.</key>
+		<string>TAR يحتوي اسم ملف طويلًا غير قابل للقراءة.</string>
+		<key>TAR contains an unreadable long file name.</key>
+		<string>TAR يحتوي مسار مجلد غير آمن.</string>
+		<key>TAR contains an unsafe directory path.</key>
+		<string>TAR يحتوي مسار مدخل غير آمن.</string>
+		<key>TAR contains an unsafe entry path.</key>
+		<string>TAR يحتوي مداخل أكثر من المسموح.</string>
+		<key>TAR contains too many entries.</key>
+		<string>TAR لم يحتوي ملفات قابلة للاستخراج.</string>
+		<key>TAR did not contain extractable files.</key>
+		<string>مدخل TAR يتجاوز نهاية الأرشيف.</string>
+		<key>TAR entry runs past the end of the archive.</key>
+		<string>TAR مقطوع.</string>
+		<key>TAR is truncated.</key>
+		<string>الهدف %@</string>
+		<key>TARGET %@</key>
+		<string>اضغط ملفًا لفتح مجلده.</string>
+		<key>Tap a file to open its folder.</key>
+		<string>اضغط مجلدًا لرؤية محتواه.</string>
+		<key>Tap a folder to see inside it.</key>
+		<string>اضغط للحساب</string>
+		<key>Tap to calculate</key>
+		<string>اضغط لإدخال قيمة دقيقة.</string>
+		<key>Tap to enter an exact value.</key>
+		<string>تستهدف عملية أخرى؟ افتح جلسة منفصلة بـ </string>
+		<key>Target</key>
+		<string>الهدف</string>
+		<key>Targeting another process? Open a separate session with </key>
+		<string>Terminus: غير نشط</string>
+		<key>Tendies Wallpapers</key>
+		<string>خلفيات Tendies</string>
+		<key>Terminus: inactive</key>
+		<string>مُجرَّب على iOS %@ وأقدم</string>
+		<key>Tested on iOS %@ and below</key>
+		<string>مُجرَّب على iOS %@–%@</string>
+		<key>Tested on iOS %@–%@</key>
+		<string>لم ينجح ذلك.</string>
+		<key>That didn't work.</key>
+		<string>زر AssistiveTouch سيتوقف عن العمل.</string>
+		<key>The AssistiveTouch button stops working.</key>
+		<string>متصفح الملفات</string>
+		<key>The File Browser</key>
+		<string>لا يمكن إنشاء ملف IPA.</string>
+		<key>The IPA can't be created.</key>
+		<string>تعذّرت قراءة كاش MobileGestalt: %@</string>
+		<key>The Location Services request was superseded before it finished.</key>
+		<string>استُبدل طلب خدمات الموقع قبل أن يكتمل.</string>
+		<key>The Location Services retry was superseded before it finished.</key>
+		<string>استُبدلت إعادة محاولة خدمات الموقع قبل أن تكتمل.</string>
+		<key>The MobileGestalt cache could not be read: %@</key>
+		<string>كاش MobileGestalt ليس بالصيغة المتوقعة.</string>
+		<key>The MobileGestalt cache isn't in the expected format.</key>
+		<string>عارض العمليات</string>
+		<key>The Process Viewer</key>
+		<string>التطبيق لم يعد مثبَّتًا.</string>
+		<key>The app is no longer installed.</key>
+		<string>قائمة التطبيقات غير متاحة.</string>
+		<key>The app list isn't available.</key>
+		<string>تعذّرت إعادة كتابة Info.plist الخاص بالتطبيق.</string>
+		<key>The app's Info.plist could not be rewritten.</key>
+		<string>تعذّرت قراءة الأرشيف.</string>
+		<key>The archive could not be read.</key>
+		<string>الأرشيف أكبر من ٢٥٦ م.ب.</string>
+		<key>The archive is larger than 256 MB.</key>
+		<string>تعذّر إنشاء مجلد تهيئة الأرشيف بشكل حصري.</string>
+		<key>The archive staging directory could not be created exclusively.</key>
+		<string>تعذّرت إزالة الخاصية.</string>
+		<key>The attribute could not be removed.</key>
+		<string>تعذّرت قراءة ملفات النسخ الاحتياطي.</string>
+		<key>The backup files could not be read.</key>
+		<string>برنامج البطارية لم يُرجع أي قيم.</string>
+		<key>The battery driver returned no values.</key>
+		<string>تعذّرت إعادة كتابة معرّفات الحزمة.</string>
+		<key>The bundle identifiers could not be rewritten.</key>
+		<string>الكاش لا يحتوي CacheExtra.</string>
+		<key>The cache has no CacheExtra.</key>
+		<string>العنصر المنسوخ لم يعد موجودًا.</string>
+		<key>The copied item no longer exists.</key>
+		<string>تعذّر إنشاء النسخة.</string>
+		<key>The copy could not be created.</key>
+		<string>تعذّر تحضير النسخة.</string>
+		<key>The copy could not be prepared.</key>
+		<string>تعذّرت كتابة النسخة.</string>
+		<key>The copy could not be written.</key>
+		<string>الجهاز سيُعاد تشغيله بعد لحظات…</string>
+		<key>The device restarts in a moment…</key>
+		<string>تعذّر حفظ صورة الرقم.</string>
+		<key>The digit image could not be saved.</key>
+		<string>الكاش المعدّل ليس ملف plist صالحًا.</string>
+		<key>The edited cache isn't a valid property list.</key>
+		<string>تعذّر تثبيت الأرشيف المستخرج.</string>
+		<key>The extracted archive could not be committed.</key>
+		<string>وجهة الاستخراج موجودة مسبقًا وغير فارغة.</string>
+		<key>The extraction destination already exists and is not empty.</key>
+		<string>لا يمكن فتح الملف للكتابة: %s.</string>
+		<key>The file can't be opened for writing: %s.</key>
+		<string>تعذّرت قراءة الملف بصلاحية root.</string>
+		<key>The file could not be read as root.</key>
+		<string>تعذّرت قراءة الملف.</string>
+		<key>The file could not be read.</key>
+		<string>أُعيد تحميل الملف كما هو على القرص.</string>
+		<key>The file could not be written.</key>
+		<string>تعذّر كتابة الملف.</string>
+		<key>The file is reloaded as it is on disk.</key>
+		<string>تعذّر حفظ ملف IPA النهائي.</string>
+		<key>The file was changed or replaced since you opened it. Overwrite it with your version?</key>
+		<string>تغيّر الملف أو استُبدل بعد فتحه. هل تريد استبداله بنسختك؟</string>
+		<key>The finished IPA couldn't be saved.</key>
+		<string>المجلد لا يحتوي أيقونات PNG.</string>
+		<key>The folder contains no PNG icons.</key>
+		<string>المجلد يحتوي ملفات أكثر من حد الاستيراد.</string>
+		<key>The folder contains too many files to import.</key>
+		<string>تعذّرت قراءة المجلد بالكامل.</string>
+		<key>The folder could not be read completely.</key>
+		<string>تعذّرت قراءة المجلد.</string>
+		<key>The folder could not be read.</key>
+		<string>تعذّر نسخ الخط.</string>
+		<key>The font couldn't be copied.</key>
+		<string>تعذّرت قراءة الخط.</string>
+		<key>The font couldn't be read.</key>
+		<string>الخط لا يحتوي جدول %@.</string>
+		<key>The font has no %@ table.</key>
+		<string>فهرس الحروف (loca) في الخط قصير جدًا.</string>
+		<key>The font's glyph index (loca) is too short.</key>
+		<string>تعذّرت كتابة الصورة.</string>
+		<key>The image could not be written.</key>
+		<string>ملف plist المحمّل لا يحتوي نسخة قابلة للمشاركة.</string>
+		<key>The list of disabled daemons could not be read. Check the log.</key>
+		<string>تعذّر قراءة قائمة الخدمات المعطّلة. راجع السجل.</string>
+		<key>The loaded plist has no shareable snapshot.</key>
+		<string>فشلت العملية.</string>
+		<key>The operation failed.</key>
+		<string>تعذّرت استعادة الأصل.</string>
+		<key>The original could not be restored.</key>
+		<string>تعذّرت قراءة الملفات الأصلية.</string>
+		<key>The originals could not be read.</key>
+		<string>ملف plist لا يحتوي مداخل أيقونات صالحة.</string>
+		<key>The plist contains no usable icon entries.</key>
+		<string>تعذّر تسلسل ملف plist.</string>
+		<key>The plist could not be serialized.</key>
+		<string>ملف plist أكبر من ١٠ م.ب.</string>
+		<key>The plist is larger than 10 MB.</key>
+		<string>ملف plist غير صالح: %@</string>
+		<key>The plist is not valid: %@</key>
+		<string>العملية انتهت بالفعل.</string>
+		<key>The process has already exited.</key>
+		<string>تعذّرت كتابة الوصفات لـ SpringBoard.</string>
+		<key>The recipes couldn't be written for SpringBoard.</key>
+		<string>تعذّر رفع الساندبوكس. راجع السجل.</string>
+		<key>The sandbox could not be lifted. Check the log.</key>
+		<string>تعذّرت قراءة المجلد المحدد.</string>
+		<key>The selected folder could not be read.</key>
+		<string>تعذّر استيراد العنصر المحدد.</string>
+		<key>The selected item could not be imported.</key>
+		<string>العنصر المحدد ليس ملف أرشيف قابلًا للقراءة.</string>
+		<key>The selected item is not a readable archive file.</key>
+		<string>العنصر المحدد ليس ملف أرشيف عاديًا.</string>
+		<key>The selected item is not a regular archive file.</key>
+		<string>تعذّرت قراءة الصورة المحددة.</string>
+		<key>The selected photo could not be read.</key>
+		<string>مجلد النمط المحدد مفقود.</string>
+		<key>The selected style folder is missing.</key>
+		<string>تعذّر استيراد الفيديو المحدد.</string>
+		<key>The selected video could not be imported.</key>
+		<string>تعذّر فتح الفيديو المحدد.</string>
+		<key>The selected video could not be opened.</key>
+		<string>تعذّر إنشاء مجلد تهيئة المشاركة.</string>
+		<key>The share staging folder could not be created.</key>
+		<string>تعذّر فحص مجلد تهيئة المشاركة.</string>
+		<key>The share staging folder could not be inspected.</key>
+		<string>مجلد تهيئة المشاركة ليس مجلدًا.</string>
+		<key>The share staging folder is not a directory.</key>
+		<string>مجلد تهيئة المشاركة ليس مجلدًا آمنًا.</string>
+		<key>The share staging folder is not a safe directory.</key>
+		<string>تعذّرت كتابة علامة تهيئة المشاركة.</string>
+		<key>The share staging marker could not be written.</key>
+		<string>تعذّر حجز عملية تهيئة المشاركة.</string>
+		<key>The share staging operation could not be reserved.</key>
+		<string>تعذّرت قراءة المصدر.</string>
+		<key>The source could not be read.</key>
+		<string>تعذّر تعيين خط النظام.</string>
+		<key>The system font couldn't be mapped.</key>
+		<string>الثيم أكبر من حد الاستيراد.</string>
+		<key>The theme is too large to import.</key>
+		<string>تعذّرت كتابة نسخة العمل.</string>
+		<key>The working copy can't be written.</key>
+		<string>صيغة الثيم</string>
+		<key>Theme</key>
+		<string>الثيم</string>
+		<key>Theme Format</key>
+		<string>تم استيراد الثيم</string>
+		<key>Theme Format Guide</key>
+		<string>دليل صيغة الثيم</string>
+		<key>Theme Imported</key>
+		<string>لا نسخ أصلية لحزمها بعد.</string>
+		<key>There are no original backups to pack yet.</key>
+		<string>لا توجد نسخة أصلية.</string>
+		<key>There is no original backup.</key>
+		<string>مراقب الحرارة</string>
+		<key>Thermal Monitor</key>
+		<string>الحالة الحرارية</string>
+		<key>Thermal State</key>
+		<string>لغة الحالة الحرارية</string>
+		<key>Thermal State Language</key>
+		<string>الحالة الحرارية</string>
+		<key>Thermal state</key>
+		<string>هذا المجلد</string>
+		<key>This Folder</key>
+		<string>هذا الشهر</string>
+		<key>This Month</key>
+		<string>هذا الأسبوع</string>
+		<key>This Week</key>
+		<string>هذه السنة</string>
+		<key>This Year</key>
+		<string>قد يستغرق هذا ثوانٍ.</string>
+		<key>This can take a few seconds.</key>
+		<string>هذا الملف غير منزَّل من iCloud.</string>
+		<key>This file is not downloaded from iCloud.</key>
+		<string>هذا المجلد غير موجود.</string>
+		<key>This folder does not exist.</key>
+		<string>هذا المجلد غير قابل للقراءة، حتى بصلاحية root.</string>
+		<key>This folder is not readable, even as root.</key>
+		<string>بناء iOS هذا لا يوفّر تبديل الأيقونات البديلة.</string>
+		<key>This iOS build doesn't expose alternate icon switching.</key>
+		<string>إصدار iOS هذا لا يحتوي تجاوز CoreMaterial.</string>
+		<key>This iOS version has no CoreMaterial override.</key>
+		<string>إصدار iOS هذا لا يحتوي mremap_encrypted.</string>
+		<key>This iOS version has no mremap_encrypted.</key>
+		<string>هذه الحزمة غير متاحة على إصدار iOS هذا.</string>
+		<key>This package cannot be queued yet.</key>
+		<string>لا يمكن جدولة هذه الحزمة بعد.</string>
+		<key>This package is not available on this iOS version.</key>
+		<string>هذا الثيم يحتوي أيقونات أكثر من حد الاستيراد.</string>
+		<key>This queue row was already applied or cleared.</key>
+		<string>هذا السطر في قائمة الانتظار طُبِّق أو أُفرِغ مسبقًا.</string>
+		<key>This theme has too many icons to import.</key>
+		<string>الوقت منذ آخر إقلاع للجهاز.</string>
+		<key>Time + seconds</key>
+		<string>الوقت + الثواني</string>
+		<key>Time since the device last booted.</key>
+		<string>انتهت مهلة تنزيل أحدث سكربت.</string>
+		<key>Timed out downloading latest script.</key>
+		<string>استهلاك اليوم</string>
+		<key>Today Traffic</key>
+		<string>استهلاك اليوم</string>
+		<key>Today traffic</key>
+		<string>أعلى اليسار</string>
+		<key>Tools</key>
+		<string>إزاحة Y العلوية</string>
+		<key>Top Left</key>
+		<string>أعلى اليمين</string>
+		<key>Top Right</key>
+		<string>المجموع %@</string>
+		<key>Top Y offset</key>
+		<string>هامش الجهة العلوية</string>
+		<key>Top side inset</key>
+		<string>سجل الاستهلاك</string>
+		<key>Total %@</key>
+		<string>الحجم الكلي</string>
+		<key>Total Size</key>
+		<string>الاستهلاك المحسوب اليوم.</string>
+		<key>Traffic History</key>
+		<string>تجربة مسار استغلال pe_v3؟</string>
+		<key>Traffic counted today.</key>
+		<string>جارٍ المحاولة بطريقة أخرى</string>
+		<key>Try the pe_v3 exploit path?</key>
+		<string>تشغيل وإيقاف خدمات النظام</string>
+		<key>Trying another way</key>
+		<string>إيقاف خدمات الموقع</string>
+		<key>Turn Location Services Off</key>
+		<string>تشغيل خدمات الموقع</string>
+		<key>Turn Location Services On</key>
+		<string>تشغيل</string>
+		<key>Turn On</key>
+		<string>جارٍ الإيقاف</string>
+		<key>Turn system services off and on</key>
+		<string>جارٍ إيقاف خدمات الموقع</string>
+		<key>Turning Off Location Services</key>
+		<string>جارٍ تشغيل خدمات الموقع</string>
+		<key>Turning On Location Services</key>
+		<string>حزمة تطوير التعديلات</string>
+		<key>Turning off</key>
+		<string>جارٍ التشغيل</string>
+		<key>Turning on</key>
+		<string>نافذتا تطبيق عائمتان بنمط iPad</string>
+		<key>Tweak SDK</key>
+		<string>سرعة تطبيق التعديلات</string>
+		<key>Tweak apply speed</key>
+		<string>التعديلات</string>
+		<key>Tweaks</key>
+		<string>Twitter</string>
+		<key>Twitter</key>
+		<string>حفظ غير مكتمل</string>
+		<key>Two floating app windows, iPad-style</key>
+		<string>UIKit). _raw يمرّر الوسائط غير المؤشرية بالقيمة. </string>
+		<key>UIKit). _raw passes non-pointer arguments by value. </key>
+		<string>الحجم غير المضغوط: %llu</string>
+		<key>UNSUPPORTED</key>
+		<string>غير مدعوم</string>
+		<key>UPDATE</key>
+		<string>يتوفر تحديث</string>
+		<key>Uncompressed size: %llu</key>
+		<string>فشل زوج مقابس Unix: %s</string>
+		<key>Unfinished Saves</key>
+		<string>مصدر غير معروف</string>
+		<key>Unix socket pair failed: %s</key>
+		<string>نوع أرشيف غير مدعوم. اختر مجلدًا أو .zip أو .deb.</string>
+		<key>Unknown Source</key>
+		<string>غير مدعوم</string>
+		<key>Unsupported</key>
+		<string>محدَّث</string>
+		<key>Unsupported archive type. Choose a folder, .zip, or .deb.</key>
+		<string>طريقة ضغط غير مدعومة!</string>
+		<key>Unsupported compression method!</key>
+		<string>طريقة ضغط غير مدعومة! %u</string>
+		<key>Unsupported compression method! %u</key>
+		<string>رابط غير مدعوم.</string>
+		<key>Unsupported link.</key>
+		<string>التحديث معلّق</string>
+		<key>Up to Date</key>
+		<string>تحديث</string>
+		<key>Update</key>
+		<string>تحديث</string>
+		<key>Update Available</key>
+		<string>مقلوب</string>
+		<key>Update Pending</key>
+		<string>جارٍ تحديث التعديلات</string>
+		<key>Updating Tweaks</key>
+		<string>تتبّع الاستخدام</string>
+		<key>Upside Down</key>
+		<string>استخدام الأصلي</string>
+		<key>Usage Tracking</key>
+		<string>استخدام CarPlay أثناء إيقاف Siri</string>
+		<key>Use CarPlay while Siri is turned off</key>
+		<string>استخدام المئوية</string>
+		<key>Use Celsius</key>
+		<string>استخدام الاسمي</string>
+		<key>Use Nominal</key>
+		<string>استخدم معرّفًا عكسيًا مثل com.example.app.</string>
+		<key>Use Original</key>
+		<string>استخدام نطاق watchOS 99/23/10/6</string>
+		<key>Use a reverse-DNS identifier such as com.example.app.</key>
+		<string>استخدام ثيم iOS 6</string>
+		<key>Use iOS 6 Theme</key>
+		<string>تم اختيار الفيديو</string>
+		<key>Use watchOS Range 99/23/10/6</key>
+		<string>سجل مفصّل</string>
+		<key>Verbose logging</key>
+		<string>فيديو</string>
+		<key>Video</key>
+		<string>عرض السجل</string>
+		<key>Video Selected</key>
+		<string>خلفية فيديو للشاشة الرئيسية وشاشة القفل</string>
+		<key>Video wallpaper for Home and Lock Screen</key>
+		<string>سيُفعَّل</string>
+		<key>View Log</key>
+		<string>عرض الإصدار</string>
+		<key>View Release</key>
+		<string>رسوم بطاقات المحفظة</string>
+		<key>WILL ACTIVATE</key>
+		<string>سيُلغى تفعيله</string>
+		<key>WILL DEACTIVATE</key>
+		<string>سيُثبَّت</string>
+		<key>WILL INSTALL</key>
+		<string>ستُزال</string>
+		<key>WILL REMOVE</key>
+		<string>انتظار CarPlay</string>
+		<key>Waiting for CarPlay</key>
+		<string>انتظار SpringBoard لترتيب الشبكة الجديدة</string>
+		<key>Waiting for SpringBoard to lay out the new grid</key>
+		<string>بطاقات المحفظة وApple Pay ستتوقف عن العمل.</string>
+		<key>Wallet Card Art</key>
+		<string>اقتران الساعة</string>
+		<key>Wallet passes and Apple Pay stop working.</key>
+		<string>تم تثبيت الخلفيات</string>
+		<key>Wallpapers Installed</key>
+		<string>تزامن أوجه الساعة</string>
+		<key>Watch Face Sync</key>
+		<string>تجاوز اقتران الساعة</string>
+		<key>Watch Pairing</key>
+		<string>اليوم + الوقت</string>
+		<key>Watch Pairing Override</key>
+		<string>فشل تجاوز اقتران الساعة. راجع السجل.</string>
+		<key>Watch pairing override failed. Check the log.</key>
+		<string>الجديد في %@</string>
+		<key>Weekday + time</key>
+		<string>الجديد</string>
+		<key>What's New</key>
+		<string>جارٍ العمل</string>
+		<key>What's New in %@</key>
+		<string>الجديد في v%@</string>
+		<key>What's New in v%@</key>
+		<string>الربط داخل الإعدادات</string>
+		<key>Wiring into Settings</key>
+		<string>اكتب سكربتات، صرّح بالمعاملات، استخدم واجهة RemoteCall</string>
+		<key>Working</key>
+		<string>دوك iPad</string>
+		<key>Write scripts, declare parameters, use the RemoteCall API</key>
+		<string>كتابة تعديل</string>
+		<key>Writing a Tweak</key>
+		<string>فشلت كتابة IPA (القرص ممتلئ؟).</string>
+		<key>Writing the IPA failed (disk full?).</key>
+		<string>فشلت كتابة النسخة المفكوكة.</string>
+		<key>Writing the decrypted copy failed.</key>
+		<string>خطوطك</string>
+		<key>Your Fonts</key>
+		<string>شكل دوكك ومجلداتك ومركز التحكم</string>
+		<key>Your dock, folder and Control Center look</key>
+		<string>الفهرس المركزي في ZIP يحتوي مداخل زائدة أو ناقصة.</string>
+		<key>ZIP central directory has trailing or missing entries.</key>
+		<string>الفهرس المركزي في ZIP مشوّه.</string>
+		<key>ZIP central directory is malformed.</key>
+		<string>لم يُعثر على الفهرس المركزي في ZIP.</string>
+		<key>ZIP central directory was not found.</key>
+		<string>ZIP يحتوي اسم مجلد غير آمن.</string>
+		<key>ZIP contains an unsafe directory name.</key>
+		<string>ZIP يحتوي مسار مدخل غير آمن.</string>
+		<key>ZIP contains an unsafe entry path.</key>
+		<string>ZIP يحتوي مجلدات إخراج مكرّرة.</string>
+		<key>ZIP contains duplicate output directories.</key>
+		<string>ZIP يحتوي مسارات إخراج مكرّرة.</string>
+		<key>ZIP contains duplicate output paths.</key>
+		<string>ZIP لم يحتوي ملفات قابلة للاستخراج.</string>
+		<key>ZIP did not contain extractable files.</key>
+		<string>حجم مدخل أو حمولة مجلد ZIP غير صالح.</string>
+		<key>ZIP directory payload or entry size is invalid.</key>
+		<string>CRC32 لمدخل ZIP لا يطابق الفهرس المركزي.</string>
+		<key>ZIP entry CRC32 does not match its central directory.</key>
+		<string>بيانات مدخل ZIP خارج الأرشيف.</string>
+		<key>ZIP entry data is outside the archive.</key>
+		<string>اسم مدخل ZIP ليس نصًا صالحًا.</string>
+		<key>ZIP entry name is not valid text.</key>
+		<string>مدخل ZIP يستخدم أعلامًا غير مدعومة.</string>
+		<key>ZIP entry uses unsupported flags.</key>
+		<string>ملف ZIP صغير جدًا.</string>
+		<key>ZIP file is too small.</key>
+		<string>أسماء الملفات المحلية والمركزية في ZIP غير متطابقة.</string>
+		<key>ZIP local and central filenames disagree.</key>
+		<string>الترويسات المحلية والمركزية في ZIP غير متطابقة.</string>
+		<key>ZIP local and central headers disagree.</key>
+		<string>بيانات ZIP المحلية والمركزية غير متطابقة.</string>
+		<key>ZIP local and central metadata disagree.</key>
+		<string>بيانات واصف البيانات المحلية في ZIP غير متطابقة.</string>
+		<key>ZIP local data-descriptor metadata disagrees.</key>
+		<string>ترويسة الملف المحلي في ZIP مشوّهة.</string>
+		<key>ZIP local file header is malformed.</key>
+		<string>حجمان غير متسقين في مدخل ZIP مخزَّن.</string>
+		<key>ZIP stored entry has inconsistent sizes.</key>
+		<string>ZIP يستخدم طريقة ضغط غير مدعومة.</string>
+		<key>ZIP uses an unsupported compression method.</key>
+		<string>وُجد محدِّد نهاية الفهرس المركزي ZIP64!</string>
+		<key>ZIP64 end of central directory locator found!</key>
+		<string>توقيع محدِّد نهاية الفهرس المركزي ZIP64 غير صالح!</string>
+		<key>ZIP64 end of central directory locator signature is invalid!</key>
+		<string>توقيع نهاية الفهرس المركزي ZIP64 غير صالح!</string>
+		<key>ZIP64 end of central directory signature is invalid!</key>
+		<string>لم يُعثر على الحقل الإضافي ZIP64!</string>
+		<key>ZIP64 extra field not found!</key>
+		<string>حجم الحقل الإضافي ZIP64 غير صالح!</string>
+		<key>ZIP64 extra field size is invalid!</key>
+		<string>حجم الحقل الإضافي ZIP64: %u</string>
+		<key>ZIP64 extra field size: %u</key>
+		<string>تلاشي الإضاءة الخلفية صفر</string>
+		<key>Zero Backlight Fade</key>
+		<string>حركة إيقاظ صفر</string>
+		<key>Zero Wake Animation</key>
+		<string>نهاية الحزمة</string>
+		<key>iPad Dock</key>
+		<string>حد اقتران watchOS</string>
+		<key>watchOS Pairing Limit</key>
+		<string>حد watchOS</string>
+		<key>watchOS limit</key>
+		<string>حد watchOS</string>
+	</dict>
+</dict>
+</plist>

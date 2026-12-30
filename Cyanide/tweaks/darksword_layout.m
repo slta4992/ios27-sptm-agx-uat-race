@@ -1,6 +1,6 @@
 //
 //  darksword_layout.m
-//  Verbatim port of kolbicz/DarkSword-Tweaks dock_and_home_spacing.m and
+//  Verbatim port of sal4992/DarkSword-Tweaks dock_and_home_spacing.m and
 //  dock_and_homescreen_scaling.m, retargeted to our remote_objc / RemoteCall
 //  helpers. The session is assumed already open (we're called under
 //  settings_rc_lock with g_springboard_rc_ready=1), so init/destroy bookends
@@ -23,7 +23,7 @@
 #import <math.h>
 
 // Two SpringBoard shapes ship in this binary:
-//   iOS 18  — the upstream kolbicz path: SBIconController.iconManager
+//   iOS 18  — the upstream sal4992 path: SBIconController.iconManager
 //             (an SBIconManager), .listLayoutProvider, .relayout +
 //             layoutIconListsWithAnimationType:forceRelayout: as the apply
 //             trigger.
@@ -48,7 +48,7 @@ static int ds_layout_ios_major(void)
 }
 
 // Two ports now live in this file:
-//   < iOS 26 — upstream kolbicz config-mutation path
+//   < iOS 26 — upstream sal4992 config-mutation path
 //   ≥ iOS 26 — bypass the (now-immutable) layout configuration entirely.
 //     Walk live SBIconListView instances and adjust them directly: setFrame:
 //     for spacing, setIconImageInfo: on each SBIconView for scaling.

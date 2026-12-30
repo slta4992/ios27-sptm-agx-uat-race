@@ -11,7 +11,7 @@
 #include <stdlib.h>
 
 #include "hexdump.h"
-#import "../kexploit/kexploit_opa334.h"
+#import "../kexploit/kexploit_sal4992.h"
 
 void hexdump(const void* data, size_t size) {
     char ascii[17];

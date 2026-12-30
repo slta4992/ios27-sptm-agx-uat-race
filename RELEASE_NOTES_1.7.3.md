@@ -13,7 +13,7 @@ Faster tweaks, fewer reboots on A18 / M4, and a run that recovers on its own.
 - **Auto-retry failed runs.** New in Settings → Launch Options: when the exploit misses, Cyanide can start the next attempt by itself until it works or reaches the attempt limit you set (1–20, default 8). Off by default. Each attempt carries the same small chance of a reboot, so the limit caps how many you take per tap.
 - **Run Again button.** When a run fails to get kernel access, the progress screen offers Run Again right there.
 - **Repo sources switch.** Settings → Launch Options → Repo sources turns the whole repo feature off: the Sources tab, repo packages, background refreshes and repo tweaks. Local QuickLoader `.js` files keep working.
-- **New default tweak source.** The previous default source is offline. Cyanide now uses MinePlayer16's repository (MinePlayer16 / Iggy05). Tweaks you installed from the old source move over with their settings.
+- **New default tweak source.** The previous default source is offline. Cyanide now uses sal4992's repository (sal4992 / Iggy05). Tweaks you installed from the old source move over with their settings.
 
 ## A18 / M4: fewer reboots
 

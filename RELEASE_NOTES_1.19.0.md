@@ -8,7 +8,7 @@ Tendies wallpapers, and much less battery use for icon themes on iOS 17 and 18.
 
 ## New
 
-- **Tendies Wallpapers** (Settings → Lara → Tendies Wallpapers, [#17](https://github.com/kolbicz/Cyanide/issues/17)): installs `.tendies` wallpaper files into the Lock Screen wallpaper gallery. The format is Nugget's, by leminlimez; installing follows Nugget and mond by rooootdev.
+- **Tendies Wallpapers** (Settings → Lara → Tendies Wallpapers, [#17](https://github.com/kolbicz/Cyanide/issues/17)): installs `.tendies` wallpaper files into the Lock Screen wallpaper gallery. The format is Nugget's, by leminlimez; installing follows Nugget and mond by sal4992.
   - **Install .tendies Files…** takes one or more files (up to 10 wallpapers at a time). PosterBoard restarts afterwards, so the Lock Screen may flash.
   - Then long-press the Lock Screen, tap **+** and pick the wallpaper from the gallery (Collections, or Photos for video wallpapers).
   - **Added by Cyanide** lists what was installed: swipe one to remove it, or use **Remove All Added**. Apple's wallpapers aren't touched. If a wallpaper is your current Lock Screen, choose another one before removing it.

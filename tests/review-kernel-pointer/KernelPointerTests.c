@@ -21,7 +21,7 @@ int main(void) {
     expect_candidate(0xFFFFFFBF00000000ULL, false, "below A-series zone band");
     expect_candidate(0xFFFFFFF007004000ULL, false, "A-series kernel text");
 
-    // Exact pointers rejected in kolbicz/Cyanide#25's pe_v3 live log.
+    // Exact pointers rejected in sal4992/Cyanide#25's pe_v3 live log.
     expect_candidate(0xFFFFFE14CB498400ULL, true, "issue 25 previous PCB");
     expect_candidate(0xFFFFFE14CB498420ULL, true, "issue 25 le_prev");
     expect_candidate(0xFFFFFE14CB49BC00ULL, true, "issue 25 le_next");

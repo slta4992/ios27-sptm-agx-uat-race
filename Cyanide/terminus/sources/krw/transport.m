@@ -9,7 +9,7 @@
 #import <sys/sysctl.h>
 #import <unistd.h>
 
-static NSString *const KRWTransportErrorDomain = @"com.0xjohnny.krw.transport";
+static NSString *const KRWTransportErrorDomain = @"com.sal4992.krw.transport";
 static const NSUInteger KRWLoadRetryLimit = 5;
 static const NSUInteger KRWPendingUnloadHighWater = 4;
 static const useconds_t KRWLoadRetryDelayUS = 400 * 1000;
@@ -132,7 +132,7 @@ static NSLock *KRWLoadJournalLock(void) {
     static dispatch_once_t onceToken;
     dispatch_once(&onceToken, ^{
         lock = [NSLock new];
-        lock.name = @"com.0xjohnny.krw.load-journal";
+        lock.name = @"com.sal4992.krw.load-journal";
     });
     return lock;
 }
@@ -602,11 +602,11 @@ static BOOL KRWDirectLoadClonedModel(
         _heldObjects = [NSMutableArray array];
         [_heldObjects addObject:_client];
         _cleanupQueue = dispatch_queue_create(
-            "com.0xjohnny.krw.ane-cleanup", DISPATCH_QUEUE_SERIAL);
+            "com.sal4992.krw.ane-cleanup", DISPATCH_QUEUE_SERIAL);
         _loadAdmissionLock = [NSLock new];
-        _loadAdmissionLock.name = @"com.0xjohnny.krw.ane-load-admission";
+        _loadAdmissionLock.name = @"com.sal4992.krw.ane-load-admission";
         _unloadCondition = [NSCondition new];
-        _unloadCondition.name = @"com.0xjohnny.krw.ane-unloads";
+        _unloadCondition.name = @"com.sal4992.krw.ane-unloads";
         _pendingUnloads = 0;
         _unloadFailureCount = 0;
         _lastUnloadFailure = nil;

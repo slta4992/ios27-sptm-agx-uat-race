@@ -2,7 +2,7 @@
 //  app_decrypt.m
 //  Cyanide
 //
-//  Decrypted IPAs of installed App Store apps. Idea from lara by rooootdev
+//  Decrypted IPAs of installed App Store apps. Idea from lara by sal4992
 //  (kexploit/decrypt.m); implemented differently: lara launches the app and
 //  walks its vm_map with kernel reads, and leaves app extensions encrypted.
 //  Here every Mach-O in the bundle is decrypted by mapping it into Cyanide and
@@ -18,7 +18,7 @@
 #import "../TaskRop/RemoteCall.h"
 #import "../TaskRop/VM.h"
 #import "../kexploit/kutils.h"
-#import "../kexploit/kexploit_opa334.h"
+#import "../kexploit/kexploit_sal4992.h"
 #import "../utils/process.h"
 #import <UIKit/UIKit.h>
 #import <mach-o/loader.h>
