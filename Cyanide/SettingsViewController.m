@@ -16109,7 +16109,7 @@ UIViewController *settings_make_daemons_viewer(void)
         case 0:
             cell.imageView.image = [SettingsViewController iconBadgeWithSymbol:@"at" color:UIColor.systemBlueColor size:29.0];
             cell.textLabel.text = @"Twitter";
-            cell.detailTextLabel.text = @"@_kolbicz";
+            cell.detailTextLabel.text = @"@sal4992";
             break;
         case 1:
             cell.imageView.image = [SettingsViewController iconBadgeWithSymbol:@"book.closed.fill" color:UIColor.systemPurpleColor size:29.0];
@@ -17939,7 +17939,7 @@ didPickDocumentsAtURLs:(NSArray<NSURL *> *)urls
 
 - (void)openTwitter
 {
-    NSURL *url = [NSURL URLWithString:@"https://twitter.com/_kolbicz"];
+    NSURL *url = [NSURL URLWithString:@"https://github.com/slta4992"];
     if (url) [[UIApplication sharedApplication] openURL:url options:@{} completionHandler:nil];
 }
 
@@ -18147,7 +18147,7 @@ void cyanide_present_contact(UIViewController *host)
 
     UIAlertController *ac = [UIAlertController
         alertControllerWithTitle:@"Mail Not Available"
-                         message:@"Set up Mail in iOS Settings to send feedback, or DM @_kolbicz on Twitter. View Log in Settings to copy the latest diagnostic log."
+                         message:@"Set up Mail in iOS Settings to send feedback, or DM @sal4992 on GitHub. View Log in Settings to copy the latest diagnostic log."
                   preferredStyle:UIAlertControllerStyleAlert];
     [ac addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
     [host presentViewController:ac animated:YES completion:nil];
