@@ -376,7 +376,7 @@ static NSString *const kSalRowDanger = @"danger";
     });
 }
 
-- (void)sal_run:(NSString *)title block:(NSString *) (^)(void)block
+- (void)sal_run:(NSString *)title block:(NSString * (^)(void))block
 {
     [self sal_beginProgress:title];
     dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0), ^{
@@ -411,15 +411,14 @@ static NSString *const kSalRowDanger = @"danger";
 {
     [self sal_beginProgress:SalText(@"App registrations", @"تسجيلات التطبيقات", @"应用注册")];
     dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0), ^{
-        NSError *error = nil;
+        NSString *errorText = nil;
         NSDictionary *result = nil;
         @try {
             result = [SalTools repairAppRegistrationsWithProgress:^(NSString *line) {
                 [self sal_progress:line];
-            } error:&error];
+            } error:&errorText];
         } @catch (NSException *e) {
-            error = [NSError errorWithDomain:@"Sal4992" code:9
-                                    userInfo:@{NSLocalizedDescriptionKey: e.reason ?: @"exception"}];
+            errorText = e.reason ?: @"exception";
         }
         NSString *message;
         if (result) {
@@ -431,7 +430,7 @@ static NSString *const kSalRowDanger = @"danger";
                 [result[@"rebuilt"] boolValue] ? SalText(@"yes", @"نعم", @"是") : SalText(@"no", @"لا", @"否"),
                 [result[@"iconsCleared"] boolValue] ? SalText(@"yes", @"نعم", @"是") : SalText(@"no", @"لا", @"否")];
         } else {
-            message = error.localizedDescription ?: @"—";
+            message = errorText ?: @"—";
         }
         [self sal_finish:SalText(@"App registrations", @"تسجيلات التطبيقات", @"应用注册") message:message];
     });
