@@ -49,8 +49,8 @@ SDK=iphoneos ARCHS=arm64e ./build.sh
 
 Output: `build/Penumbra-<version>.ipa` (arm64e, unsigned — sign it yourself).
 
-Bundle identifier: `com.sal4992.penumbra` (extension:
-`com.sal4992.penumbra.controls`).
+Bundle identifier: `com.sociart.penumbra` (extension:
+`com.sociart.penumbra.controls`).
 
 ## Layout
 
@@ -67,5 +67,10 @@ turn builds on:
 - [Terminus](https://github.com/Revealer-team/Terminus) — GPL-3.0 (with the
   Dopamine exception)
 - Cyanide — AGPL-3.0
+
+Contributors are listed in [README.upstream.md](README.upstream.md#credits) —
+including `sal4992` ([Telegram](https://t.me/sal4992)) for the iPhone15,4 /
+iOS 27.2.1 (24B156) device profile, the A16 build pipeline and the Tools panel
+(project `slta`).
 
 Penumbra follows the same licences.

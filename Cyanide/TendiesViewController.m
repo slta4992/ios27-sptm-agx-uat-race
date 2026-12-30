@@ -13,7 +13,7 @@
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
 
 static NSString * const kTDCredit =
-    @"The .tendies format is Nugget's, by leminlimez. Installing follows Nugget and mond by sal4992.";
+    @"The .tendies format is Nugget's, by leminlimez. Installing follows Nugget and mond by rooootdev.";
 
 typedef NS_ENUM(NSInteger, TDSection) {
     TDSectionActions,

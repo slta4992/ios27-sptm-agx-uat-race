@@ -28,8 +28,8 @@
 #endif
 
 #define CY_BRIDGE_MAGIC 0x43595342u
-#define CY_BRIDGE_SOCK "/private/var/mobile/Library/Caches/com.sal4992.cyanide.vphone-springboard.sock"
-#define CY_BRIDGE_LOG  "/private/var/mobile/Library/Caches/com.sal4992.cyanide.vphone-springboard.log"
+#define CY_BRIDGE_SOCK "/private/var/mobile/Library/Caches/com.zeroxjf.cyanide.vphone-springboard.sock"
+#define CY_BRIDGE_LOG  "/private/var/mobile/Library/Caches/com.zeroxjf.cyanide.vphone-springboard.log"
 
 typedef struct __attribute__((packed)) {
     uint32_t magic;

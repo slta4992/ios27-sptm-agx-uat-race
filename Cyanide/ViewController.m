@@ -9,7 +9,7 @@
 #import "Penumbra/PenumbraManager.h"
 #import "LogTextView.h"
 #import "SettingsViewController.h"
-#import "kexploit/kexploit_sal4992.h"
+#import "kexploit/kexploit_opa334.h"
 #import "kexploit/krw.h"
 #import "kexploit/kutils.h"
 #import "kexploit/vnode.h"
@@ -243,10 +243,10 @@ int escape_sbx_demo3(void) {
     return;
     // Do any additional setup after loading the view.
     
-//    kexploit_sal4992();
+//    kexploit_opa334();
 //    escape_sbx_demo2();
 //    return;
-    kexploit_sal4992();
+    kexploit_opa334();
 //    escape_sbx_demo3();
 //    research_sandbox(proc_find_by_name("calaccessd"));
     borrow_sandbox_ext("sysdiagnosed");

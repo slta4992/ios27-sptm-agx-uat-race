@@ -2,7 +2,7 @@
 //  LaraViewController.m
 //  Cyanide
 //
-//  Settings → Lara: tools ported from lara by sal4992
+//  Settings → Lara: tools ported from lara by rooootdev
 //  (https://github.com/rooootdev/lara), with his permission. The SpringBoard
 //  work lives in tweaks/lara_tools.m; this screen only drives it.
 //
@@ -19,7 +19,7 @@
 #import <PhotosUI/PhotosUI.h>
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
 
-static NSString * const kLaraCredit = @"Ported from lara by sal4992.";
+static NSString * const kLaraCredit = @"Ported from lara by rooootdev.";
 
 typedef struct { int mode; const char *title; } LaraHUDMode;
 static const LaraHUDMode kLaraHUDModes[] = {

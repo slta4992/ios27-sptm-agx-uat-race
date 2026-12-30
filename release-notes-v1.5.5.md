@@ -17,7 +17,7 @@
   iOS versions and devices are supported, and every release page carries a short
   version of the same. iOS 15 and 16 are deliberately out of scope — every device
   on those versions is jailbreakable with
-  [Dopamine](https://github.com/sal4992/Dopamine). iOS 17 is supported in full,
+  [Dopamine](https://github.com/opa334/Dopamine). iOS 17 is supported in full,
   including versions a jailbreak already covers, because Cyanide does not
   jailbreak the device: tweaks are applied in memory for the current boot, so
   apps that refuse to run on a jailbroken device keep working.

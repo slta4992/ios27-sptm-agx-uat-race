@@ -2,7 +2,7 @@
 //  MobileGestaltViewController.m
 //  Cyanide
 //
-//  Settings → Lara → MobileGestalt. Ported from lara by sal4992
+//  Settings → Lara → MobileGestalt. Ported from lara by rooootdev
 //  (views/tweaks/mobilegestalt/GestaltView.swift and GestaltFileView.swift),
 //  with his permission. Changes are collected here and written in one go with
 //  Apply; tweaks/mobilegestalt.m does the file work.
@@ -14,7 +14,7 @@
 #import "tweaks/mobilegestalt.h"
 
 static NSString * const kMGCredit =
-    @"Ported from lara by sal4992. Keys from Nugget by leminlimez and SparseBox by sal4992; China restrictions from GestaltX by huamidev.";
+    @"Ported from lara by rooootdev. Keys from Nugget by leminlimez and SparseBox by khanhduytran0; China restrictions from GestaltX by huamidev.";
 
 typedef NS_ENUM(NSInteger, MGRowKind) {
     MGRowApply,

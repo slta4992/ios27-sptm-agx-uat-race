@@ -1,7 +1,7 @@
 //
 //  darksword_drag.m
 //
-//  Adapted from sal4992/DarkSword-Tweaks override_drag_coefficient.m
+//  Adapted from kolbicz/DarkSword-Tweaks override_drag_coefficient.m
 //  (licensed for use in projects including Cyanide per the upstream README).
 //
 //  Overrides _UIAnimationDragCoefficient in SpringBoard.

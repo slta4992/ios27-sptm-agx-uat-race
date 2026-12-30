@@ -48,7 +48,7 @@ static dispatch_queue_t g_repo_queue = nil;
 static uint64_t g_repo_generation = 1;
 
 static dispatch_queue_t repotweaks_create_js_queue_locked(void) {
-    NSString *label = [NSString stringWithFormat:@"com.sal4992.cyanide.repotweaks.js.%llu",
+    NSString *label = [NSString stringWithFormat:@"com.zeroxjf.cyanide.repotweaks.js.%llu",
                        (unsigned long long)g_repo_generation];
     dispatch_queue_t q = dispatch_queue_create(label.UTF8String, DISPATCH_QUEUE_SERIAL);
     dispatch_queue_set_specific(q, &g_repo_queue_key, &g_repo_queue_key, NULL);
@@ -635,9 +635,9 @@ void repotweaks_seed_default_repos(void) {
     BOOL firstSeedForVersion = ![seedVersion isEqualToString:kRepoTweaksDefaultReposSeedVersion];
     BOOL changed = NO;
 
-    // Migration: the default source has moved twice -- sal4992.github.io
+    // Migration: the default source has moved twice -- zeroxjf.github.io
     // (renamed, now 404), then 0xjohnnydev.github.io (dead) -- and now lives
-    // in sal4992's repository. Existing installs switch over with their
+    // in MinePlayer16's repository. Existing installs switch over with their
     // installed tweaks' state carried across.
     for (NSString *deadRepoURL in @[ @"https://zeroxjf.github.io/cyanide-repotweaks.json",
                                      @"https://0xjohnnydev.github.io/cyanide-repotweaks.json" ]) {
@@ -660,8 +660,8 @@ void repotweaks_seed_default_repos(void) {
 
     if ([urls containsObject:kRepoTweaksDefaultRepoURL] && ![caches[kRepoTweaksDefaultRepoURL] isKindOfClass:NSDictionary.class]) {
         caches[kRepoTweaksDefaultRepoURL] = @{
-            @"repoName": @"sal4992's Repository",
-            @"author": @"sal4992/Iggy05",
+            @"repoName": @"MinePlayer16's Repository",
+            @"author": @"MinePlayer16/Iggy05",
             @"tweaks": @[],
         };
         changed = YES;

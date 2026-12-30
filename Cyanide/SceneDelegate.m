@@ -16,7 +16,7 @@
 #import "Localization/CyanideLanguage.h"
 #import "Penumbra/PenumbraToolboxBridge.h"
 #import "Penumbra/PenumbraManager.h"
-#import "Sal4992/SalTools.h"
+#import "PenumbraTools/PenumbraTools.h"
 #import "TaskRop/Exception.h"   // round 30: excport lifecycle gate (early close)
 
 /// SwiftUI home panel (Cyanide/Penumbra/PenumbraHome.swift)
@@ -383,7 +383,7 @@ static BOOL scene_is_power_url(NSURL *url) {
 }
 
 // Strictly parses cyanide://location-services/<toggle|on|off>
-// [?keepInSwitcher=<1|0>][&log=<1|0>] (also under the com.sal4992.penumbra
+// [?keepInSwitcher=<1|0>][&log=<1|0>] (also under the com.sociart.penumbra
 // and penumbra schemes). Anything else — another scheme, extra path parts, an unknown
 // action or option, or an unclear value — is rejected, never treated as a
 // toggle. Returns NO with *error set.
@@ -400,7 +400,7 @@ static BOOL scene_parse_location_url(NSURL *url, int *desiredOut, BOOL *keepCard
 {
     NSURLComponents *c = [NSURLComponents componentsWithURL:url resolvingAgainstBaseURL:NO];
     NSString *scheme = c.scheme.lowercaseString;
-    if (!c || !([scheme isEqualToString:@"cyanide"] || [scheme isEqualToString:@"com.sal4992.penumbra"] ||
+    if (!c || !([scheme isEqualToString:@"cyanide"] || [scheme isEqualToString:@"com.sociart.penumbra"] ||
                   [scheme isEqualToString:@"penumbra"])) {
         *error = @"Unsupported link.";
         return NO;
@@ -1180,11 +1180,11 @@ static const double kQuietMinPhase = 0.35;   // a phase stays readable at least 
         return;
     }
     NSString *gateReason = nil;
-    if (![SalTools activationAllowed:&gateReason]) {
+    if (![PenumbraTools activationAllowed:&gateReason]) {
         log_user("[AUTO] auto-activate skipped: %s\n", gateReason.UTF8String ?: "");
         return;
     }
-    [SalTools noteActivation];
+    [PenumbraTools noteActivation];
     log_user("[AUTO] auto-activate on launch\n");
     [PenumbraManager activateWithProgress:^(NSString *line) {
         log_user("[AUTO] %s\n", line.UTF8String ?: "");

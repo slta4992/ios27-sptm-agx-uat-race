@@ -78,7 +78,7 @@ struct pm_rusage_v0 {
 #include "../kexploit/xpaci.h"
 #include "../kexploit/offsets.h"
 #include "../kexploit/ksafe.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 #import "../kpf/patchfinder.h"
 
 // --- Process Manager --------------------------------------------------------

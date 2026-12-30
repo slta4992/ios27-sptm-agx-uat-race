@@ -6,7 +6,7 @@
 #import "PenumbraToolboxBridge.h"
 #import "../SettingsViewController.h"
 #import "../installer/MainTabBarController.h"
-#import "../Sal4992/SalToolsViewController.h"
+#import "../PenumbraTools/PenumbraToolsViewController.h"
 
 static __weak UIViewController *gPenumbraLegacyRoot;
 
@@ -19,7 +19,7 @@ static __weak UIViewController *gPenumbraLegacyRoot;
     if ([identifier isEqualToString:@"cleaner"]) return settings_make_cleaner_viewer();
     if ([identifier isEqualToString:@"sysinfo"]) return settings_make_system_info_viewer();
     if ([identifier isEqualToString:@"daemons"]) return settings_make_daemons_viewer();
-    if ([identifier isEqualToString:@"sal4992"]) return sal_tools_make_view_controller();
+    if ([identifier isEqualToString:@"tools"]) return penumbra_tools_make_view_controller();
     return nil;
 }
 

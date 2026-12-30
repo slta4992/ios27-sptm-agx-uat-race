@@ -6,7 +6,7 @@
 #import "remote_objc.h"
 #import "../LogTextView.h"
 #import "../TaskRop/RemoteCall.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 #import "../kexploit/krw.h"
 #import "../kexploit/kutils.h"
 #import "../kexploit/offsets.h"

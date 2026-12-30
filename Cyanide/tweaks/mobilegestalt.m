@@ -2,9 +2,9 @@
 //  mobilegestalt.m
 //  Cyanide
 //
-//  Ported from lara by sal4992 (https://github.com/rooootdev/lara,
+//  Ported from lara by rooootdev (https://github.com/rooootdev/lara,
 //  views/tweaks/mobilegestalt/GestaltView.swift), with his permission. lara's
-//  editor is based on SparseBox by sal4992 (thanks to @jurre111 and
+//  editor is based on SparseBox by khanhduytran0 (thanks to @jurre111 and
 //  @lunginspector, as credited there); the keys are Nugget's by leminlimez.
 //
 //  Differences from lara:

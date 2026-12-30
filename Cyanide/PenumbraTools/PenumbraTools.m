@@ -1,15 +1,15 @@
 //
-//  SalTools.m
-//  Sal4992 tools — backend for the extra panel.
+//  PenumbraTools.m
+//  PenumbraTools tools — backend for the extra panel.
 //
 
-#import "SalTools.h"
-#import "SalZip.h"
-#import "SalMachO.h"
+#import "PenumbraTools.h"
+#import "PenumbraZip.h"
+#import "PenumbraMachO.h"
 #import "../SBLArchiveExtractor.h"
 #import "../FBAppContainers.h"
 #import "../tweaks/app_decrypt.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 #import "../kexploit/krw.h"
 #import "../kexploit/kutils.h"
 #import "../utils/sandbox.h"
@@ -27,7 +27,7 @@
 
 #pragma mark - Localisation
 
-NSString *SalText(NSString *en, NSString *ar, NSString *zh)
+NSString *PenumbraText(NSString *en, NSString *ar, NSString *zh)
 {
     NSString *code = CyanideLanguageCurrentCode();
     if ([code isEqualToString:@"ar"] && ar.length) return ar;
@@ -37,20 +37,20 @@ NSString *SalText(NSString *en, NSString *ar, NSString *zh)
 
 #pragma mark - Small helpers
 
-static NSString *const kSalCrashTimesKey      = @"Sal4992CrashGuardLaunchTimes";
-static NSString *const kSalCrashBlockedKey    = @"Sal4992CrashGuardBlocked";
-static NSString *const kSalSingleRunKey       = @"Sal4992SingleRunLock";
-static NSString *const kSalLastActivationKey  = @"Sal4992LastActivation";
-static NSString *const kSalDebRootKey         = @"Sal4992DebRoot";
-static NSString *const kSalInstalledDebsKey   = @"Sal4992InstalledDebs";
+static NSString *const kPenumbraCrashTimesKey      = @"PenumbraToolsCrashGuardLaunchTimes";
+static NSString *const kPenumbraCrashBlockedKey    = @"PenumbraToolsCrashGuardBlocked";
+static NSString *const kPenumbraSingleRunKey       = @"PenumbraToolsSingleRunLock";
+static NSString *const kPenumbraLastActivationKey  = @"PenumbraToolsLastActivation";
+static NSString *const kPenumbraDebRootKey         = @"PenumbraToolsDebRoot";
+static NSString *const kPenumbraInstalledDebsKey   = @"PenumbraToolsInstalledDebs";
 
-static NSError *SalError(NSString *message)
+static NSError *PenumbraError(NSString *message)
 {
-    return [NSError errorWithDomain:@"Sal4992" code:1
+    return [NSError errorWithDomain:@"PenumbraTools" code:1
                            userInfo:@{NSLocalizedDescriptionKey: message}];
 }
 
-@implementation SalTools
+@implementation PenumbraTools
 
 #pragma mark - Paths
 
@@ -62,7 +62,7 @@ static NSError *SalError(NSString *message)
 
 + (NSString *)workPath
 {
-    NSString *p = [[self documentsPath] stringByAppendingPathComponent:@"Sal4992"];
+    NSString *p = [[self documentsPath] stringByAppendingPathComponent:@"PenumbraTools"];
     [NSFileManager.defaultManager createDirectoryAtPath:p withIntermediateDirectories:YES attributes:nil error:nil];
     return p;
 }
@@ -91,7 +91,7 @@ static NSError *SalError(NSString *message)
 + (void)crashGuardRegisterLaunch
 {
     NSUserDefaults *d = NSUserDefaults.standardUserDefaults;
-    NSMutableArray<NSNumber *> *times = [[d arrayForKey:kSalCrashTimesKey] mutableCopy]
+    NSMutableArray<NSNumber *> *times = [[d arrayForKey:kPenumbraCrashTimesKey] mutableCopy]
                                         ?: [NSMutableArray array];
     NSTimeInterval now = NSDate.date.timeIntervalSince1970;
     [times addObject:@(now)];
@@ -100,13 +100,13 @@ static NSError *SalError(NSString *message)
         if (now - t.doubleValue <= 900) [keep addObject:t];   // keep 15 minutes
     }
     while (keep.count > 40) [keep removeObjectAtIndex:0];
-    [d setObject:keep forKey:kSalCrashTimesKey];
+    [d setObject:keep forKey:kPenumbraCrashTimesKey];
     [d synchronize];
 }
 
 + (NSArray<NSNumber *> *)crashGuardLaunchTimes
 {
-    return [NSUserDefaults.standardUserDefaults arrayForKey:kSalCrashTimesKey] ?: @[];
+    return [NSUserDefaults.standardUserDefaults arrayForKey:kPenumbraCrashTimesKey] ?: @[];
 }
 
 + (NSInteger)crashGuardLaunchesLastTwoMinutes
@@ -127,15 +127,15 @@ static NSError *SalError(NSString *message)
 + (void)crashGuardReset
 {
     NSUserDefaults *d = NSUserDefaults.standardUserDefaults;
-    [d removeObjectForKey:kSalCrashTimesKey];
-    [d setBool:NO forKey:kSalCrashBlockedKey];
+    [d removeObjectForKey:kPenumbraCrashTimesKey];
+    [d setBool:NO forKey:kPenumbraCrashBlockedKey];
     [d synchronize];
 }
 
-+ (BOOL)crashGuardBlocked { return [NSUserDefaults.standardUserDefaults boolForKey:kSalCrashBlockedKey]; }
++ (BOOL)crashGuardBlocked { return [NSUserDefaults.standardUserDefaults boolForKey:kPenumbraCrashBlockedKey]; }
 + (void)setCrashGuardBlocked:(BOOL)blocked
 {
-    [NSUserDefaults.standardUserDefaults setBool:blocked forKey:kSalCrashBlockedKey];
+    [NSUserDefaults.standardUserDefaults setBool:blocked forKey:kPenumbraCrashBlockedKey];
     [NSUserDefaults.standardUserDefaults synchronize];
 }
 
@@ -177,26 +177,26 @@ static NSError *SalError(NSString *message)
     return YES;
 }
 
-+ (BOOL)singleRunLock { return [NSUserDefaults.standardUserDefaults boolForKey:kSalSingleRunKey]; }
++ (BOOL)singleRunLock { return [NSUserDefaults.standardUserDefaults boolForKey:kPenumbraSingleRunKey]; }
 + (void)setSingleRunLock:(BOOL)on
 {
-    [NSUserDefaults.standardUserDefaults setBool:on forKey:kSalSingleRunKey];
+    [NSUserDefaults.standardUserDefaults setBool:on forKey:kPenumbraSingleRunKey];
     [NSUserDefaults.standardUserDefaults synchronize];
 }
 
 + (BOOL)activationAllowed:(NSString **)reasonOut
 {
     if ([self crashGuardBlocked]) {
-        if (reasonOut) *reasonOut = SalText(@"Blocked: launch loop detected",
+        if (reasonOut) *reasonOut = PenumbraText(@"Blocked: launch loop detected",
                                             @"موقوف: تم كشف حلقة إعادة تشغيل",
                                             @"已阻止：检测到启动循环");
         return NO;
     }
     if ([self singleRunLock]) {
-        NSTimeInterval last = [NSUserDefaults.standardUserDefaults doubleForKey:kSalLastActivationKey];
+        NSTimeInterval last = [NSUserDefaults.standardUserDefaults doubleForKey:kPenumbraLastActivationKey];
         NSTimeInterval now = NSDate.date.timeIntervalSince1970;
         if (last > 0 && now - last < 90) {
-            if (reasonOut) *reasonOut = SalText(@"Single-run lock: wait 90 s between activations",
+            if (reasonOut) *reasonOut = PenumbraText(@"Single-run lock: wait 90 s between activations",
                                                 @"قفل التجربة الواحدة: انتظر ٩٠ ثانية بين كل محاولة",
                                                 @"单次锁：两次启用间隔需 90 秒");
             return NO;
@@ -208,20 +208,20 @@ static NSError *SalError(NSString *message)
 + (void)noteActivation
 {
     [NSUserDefaults.standardUserDefaults setDouble:NSDate.date.timeIntervalSince1970
-                                            forKey:kSalLastActivationKey];
+                                            forKey:kPenumbraLastActivationKey];
     [NSUserDefaults.standardUserDefaults synchronize];
 }
 
 #pragma mark - Profiles (item 4)
 
-static NSString *SalMachineIdentifier(void)
+static NSString *PenumbraMachineIdentifier(void)
 {
     struct utsname u = {0};
     if (uname(&u) == 0 && u.machine[0]) return [NSString stringWithUTF8String:u.machine];
     return @"unknown";
 }
 
-static NSString *SalOSBuild(void)
+static NSString *PenumbraOSBuild(void)
 {
     char buf[64] = {0};
     size_t len = sizeof(buf);
@@ -245,8 +245,8 @@ static NSString *SalOSBuild(void)
 {
     NSMutableArray<NSDictionary *> *out = [NSMutableArray array];
     NSMutableSet<NSString *> *seen = [NSMutableSet set];
-    NSString *machine = SalMachineIdentifier();
-    NSString *build = SalOSBuild();
+    NSString *machine = PenumbraMachineIdentifier();
+    NSString *build = PenumbraOSBuild();
     for (NSString *dir in [self profileSearchDirectories]) {
         if (![[self fm] fileExistsAtPath:dir]) continue;
         for (NSString *fn in [[self fm] contentsOfDirectoryAtPath:dir error:nil]) {
@@ -354,7 +354,7 @@ static NSString *SalOSBuild(void)
     }
 
     NSArray<NSString *> *onDisk = [self installedBundleIdentifiersOnDisk];
-    say([NSString stringWithFormat:SalText(@"Bundles on disk: %lu", @"الحزم على القرص: %lu", @"磁盘上的包：%lu"),
+    say([NSString stringWithFormat:PenumbraText(@"Bundles on disk: %lu", @"الحزم على القرص: %lu", @"磁盘上的包：%lu"),
          (unsigned long)onDisk.count]);
 
     NSInteger missingBefore = 0;
@@ -364,12 +364,12 @@ static NSString *SalOSBuild(void)
             id app = ((id (*)(id, SEL, id))objc_msgSend)(workspace, appForID, bid);
             if (!app) missingBefore++;
         }
-        say([NSString stringWithFormat:SalText(@"Unknown to LaunchServices before repair: %ld",
+        say([NSString stringWithFormat:PenumbraText(@"Unknown to LaunchServices before repair: %ld",
                                                @"غير معروفة لخدمات التشغيل قبل الإصلاح: %ld",
                                                @"修复前 LaunchServices 未知：%ld"), (long)missingBefore]);
     }
 
-    say(SalText(@"Rebuilding the application database…", @"إعادة بناء قاعدة بيانات التطبيقات…", @"正在重建应用数据库…"));
+    say(PenumbraText(@"Rebuilding the application database…", @"إعادة بناء قاعدة بيانات التطبيقات…", @"正在重建应用数据库…"));
     BOOL rebuilt = NO;
     SEL rebuild = NSSelectorFromString(@"_LSPrivateRebuildApplicationDatabasesForSystemApps:internal:user:");
     if ([workspace respondsToSelector:rebuild]) {
@@ -383,12 +383,12 @@ static NSString *SalOSBuild(void)
         }
     }
     if (!rebuilt) {
-        say(SalText(@"This build of LaunchServices has no rebuild entry point.",
+        say(PenumbraText(@"This build of LaunchServices has no rebuild entry point.",
                     @"نسخة خدمات التشغيل هذه ما فيها مدخل إعادة بناء.",
                     @"此版本 LaunchServices 没有重建入口。"));
     }
 
-    say(SalText(@"Clearing the icon cache…", @"تفريغ كاش الأيقونات…", @"正在清理图标缓存…"));
+    say(PenumbraText(@"Clearing the icon cache…", @"تفريغ كاش الأيقونات…", @"正在清理图标缓存…"));
     NSString *icons = @"/var/containers/Shared/SystemGroup/systemgroup.com.apple.lsd.iconscache/Library/Caches/com.apple.IconsCache";
     [[self fm] removeItemAtPath:icons error:nil];
 
@@ -399,7 +399,7 @@ static NSString *SalOSBuild(void)
             if (!app) missingAfter++;
         }
     }
-    say([NSString stringWithFormat:SalText(@"Unknown after repair: %ld", @"غير معروفة بعد الإصلاح: %ld",
+    say([NSString stringWithFormat:PenumbraText(@"Unknown after repair: %ld", @"غير معروفة بعد الإصلاح: %ld",
                                             @"修复后未知：%ld"), (long)missingAfter]);
 
     return @{
@@ -415,7 +415,7 @@ static NSString *SalOSBuild(void)
 
 + (NSString *)debRootPath
 {
-    NSString *p = [NSUserDefaults.standardUserDefaults stringForKey:kSalDebRootKey];
+    NSString *p = [NSUserDefaults.standardUserDefaults stringForKey:kPenumbraDebRootKey];
     if (!p.length) p = [[self workPath] stringByAppendingPathComponent:@"jbroot"];
     [[self fm] createDirectoryAtPath:p withIntermediateDirectories:YES attributes:nil error:nil];
     return p;
@@ -423,13 +423,13 @@ static NSString *SalOSBuild(void)
 
 + (void)setDebRootPath:(NSString *)path
 {
-    [NSUserDefaults.standardUserDefaults setObject:path forKey:kSalDebRootKey];
+    [NSUserDefaults.standardUserDefaults setObject:path forKey:kPenumbraDebRootKey];
     [NSUserDefaults.standardUserDefaults synchronize];
 }
 
 // --- ar + gzip + tar helpers -------------------------------------------------
 
-static NSArray<NSDictionary *> *SalArMembers(NSData *data)
+static NSArray<NSDictionary *> *PenumbraArMembers(NSData *data)
 {
     NSMutableArray *out = [NSMutableArray array];
     const uint8_t *b = data.bytes;
@@ -457,7 +457,7 @@ static NSArray<NSDictionary *> *SalArMembers(NSData *data)
     return out;
 }
 
-static NSData *SalGunzip(NSData *data)
+static NSData *PenumbraGunzip(NSData *data)
 {
     if (data.length < 18) return nil;
     z_stream zs; memset(&zs, 0, sizeof(zs));
@@ -480,7 +480,7 @@ static NSData *SalGunzip(NSData *data)
     return out;
 }
 
-static NSString *SalControlField(NSString *control, NSString *field)
+static NSString *PenumbraControlField(NSString *control, NSString *field)
 {
     for (NSString *line in [control componentsSeparatedByString:@"\n"]) {
         if ([line.lowercaseString hasPrefix:[field.lowercaseString stringByAppendingString:@":"]] &&
@@ -492,16 +492,16 @@ static NSString *SalControlField(NSString *control, NSString *field)
     return nil;
 }
 
-static NSString *SalReadControlFromDeb(NSData *deb)
+static NSString *PenumbraReadControlFromDeb(NSData *deb)
 {
-    for (NSDictionary *m in SalArMembers(deb)) {
+    for (NSDictionary *m in PenumbraArMembers(deb)) {
         NSString *name = m[@"name"];
         if (![name hasPrefix:@"control.tar"]) continue;
         NSData *member = [deb subdataWithRange:NSMakeRange([m[@"offset"] unsignedIntegerValue],
                                                           [m[@"size"] unsignedIntegerValue])];
         NSData *tar = nil;
         if ([name hasSuffix:@".gz"]) {
-            tar = SalGunzip(member);
+            tar = PenumbraGunzip(member);
         }
         if (!tar) return nil;   // xz/lzma control: metadata stays unknown
         const uint8_t *t = tar.bytes;
@@ -535,36 +535,36 @@ static NSString *SalReadControlFromDeb(NSData *deb)
 {
     NSData *deb = [NSData dataWithContentsOfFile:path options:NSDataReadingMappedIfSafe error:nil];
     if (!deb) { if (errorOut) *errorOut = @"cannot read the package"; return @{}; }
-    NSArray<NSDictionary *> *members = SalArMembers(deb);
+    NSArray<NSDictionary *> *members = PenumbraArMembers(deb);
     NSMutableArray *names = [NSMutableArray array];
     unsigned long long payload = 0;
     for (NSDictionary *m in members) {
         [names addObject:m[@"name"]];
         if ([m[@"name"] hasPrefix:@"data.tar"]) payload = [m[@"size"] unsignedLongLongValue];
     }
-    NSString *control = SalReadControlFromDeb(deb);
+    NSString *control = PenumbraReadControlFromDeb(deb);
     NSMutableDictionary *out = [NSMutableDictionary dictionary];
     out[@"members"] = names;
     out[@"payloadBytes"] = @(payload);
     if (control) {
-        out[@"package"] = SalControlField(control, @"Package") ?: @"—";
-        out[@"version"] = SalControlField(control, @"Version") ?: @"—";
-        out[@"depends"] = SalControlField(control, @"Depends") ?: @"—";
-        out[@"architecture"] = SalControlField(control, @"Architecture") ?: @"—";
-        out[@"description"] = SalControlField(control, @"Description") ?: @"—";
+        out[@"package"] = PenumbraControlField(control, @"Package") ?: @"—";
+        out[@"version"] = PenumbraControlField(control, @"Version") ?: @"—";
+        out[@"depends"] = PenumbraControlField(control, @"Depends") ?: @"—";
+        out[@"architecture"] = PenumbraControlField(control, @"Architecture") ?: @"—";
+        out[@"description"] = PenumbraControlField(control, @"Description") ?: @"—";
     }
     return out;
 }
 
 + (NSArray<NSDictionary *> *)installedDebs
 {
-    NSArray *list = [NSUserDefaults.standardUserDefaults arrayForKey:kSalInstalledDebsKey];
+    NSArray *list = [NSUserDefaults.standardUserDefaults arrayForKey:kPenumbraInstalledDebsKey];
     return [list isKindOfClass:NSArray.class] ? list : @[];
 }
 
-+ (void)sal_saveInstalledDebs:(NSArray<NSDictionary *> *)list
++ (void)penumbra_saveInstalledDebs:(NSArray<NSDictionary *> *)list
 {
-    [NSUserDefaults.standardUserDefaults setObject:list forKey:kSalInstalledDebsKey];
+    [NSUserDefaults.standardUserDefaults setObject:list forKey:kPenumbraInstalledDebsKey];
     [NSUserDefaults.standardUserDefaults synchronize];
 }
 
@@ -583,7 +583,7 @@ static NSString *SalReadControlFromDeb(NSData *deb)
                            [NSString stringWithFormat:@"sal-deb-%@", NSUUID.UUID.UUIDString]];
     [[self fm] createDirectoryAtPath:tmpParent withIntermediateDirectories:YES attributes:nil error:nil];
     NSString *payloadDir = [tmpParent stringByAppendingPathComponent:@"payload"];
-    say(SalText(@"Extracting the payload…", @"جاري فك حزمة البيانات…", @"正在解包…"));
+    say(PenumbraText(@"Extracting the payload…", @"جاري فك حزمة البيانات…", @"正在解包…"));
     NSError *extractError = nil;
     if (!SBLExtractArchiveToDirectory([NSURL fileURLWithPath:path], payloadDir, &extractError)) {
         if (errorOut) *errorOut = extractError.localizedDescription ?: @"extraction failed";
@@ -591,11 +591,11 @@ static NSString *SalReadControlFromDeb(NSData *deb)
     }
 
     NSString *root = [self debRootPath];
-    say([NSString stringWithFormat:SalText(@"Copying into %@…", @"جاري النسخ إلى %@…", @"正在复制到 %@…"), root]);
+    say([NSString stringWithFormat:PenumbraText(@"Copying into %@…", @"جاري النسخ إلى %@…", @"正在复制到 %@…"), root]);
 
     NSMutableArray<NSString *> *installedFiles = [NSMutableArray array];
     NSMutableArray<NSString *> *scripts = [NSMutableArray array];
-    NSString *scriptDir = [root stringByAppendingPathComponent:@".sal4992-scripts"];
+    NSString *scriptDir = [root stringByAppendingPathComponent:@".penumbra-scripts"];
 
     NSDirectoryEnumerator *en = [[self fm] enumeratorAtPath:payloadDir];
     for (NSString *rel in en) {
@@ -639,12 +639,12 @@ static NSString *SalReadControlFromDeb(NSData *deb)
 
     NSMutableArray *list = [[self installedDebs] mutableCopy];
     [list insertObject:record atIndex:0];
-    [self sal_saveInstalledDebs:list];
+    [self penumbra_saveInstalledDebs:list];
 
-    say([NSString stringWithFormat:SalText(@"Installed %lu files.", @"تم تثبيت %lu ملف.",
+    say([NSString stringWithFormat:PenumbraText(@"Installed %lu files.", @"تم تثبيت %lu ملف.",
                                            @"已安装 %lu 个文件。"), (unsigned long)installedFiles.count]);
     if (scripts.count) {
-        say(SalText(@"Maintainer scripts were saved for inspection, not run.",
+        say(PenumbraText(@"Maintainer scripts were saved for inspection, not run.",
                     @"سكربتات الصيانة حُفظت للفحص ولم تُنفَّذ.",
                     @"维护脚本已保存供查看，未执行。"));
     }
@@ -664,7 +664,7 @@ static NSString *SalReadControlFromDeb(NSData *deb)
         // nothing left on disk; just drop the record
     }
     [list removeObject:found];
-    [self sal_saveInstalledDebs:list];
+    [self penumbra_saveInstalledDebs:list];
     return YES;
 }
 
@@ -685,7 +685,7 @@ static NSString *SalReadControlFromDeb(NSData *deb)
     void (^say)(NSString *) = ^(NSString *line) { if (progress) progress(line); };
     NSString *tmp = [NSTemporaryDirectory() stringByAppendingPathComponent:
                      [NSString stringWithFormat:@"sal-repack-%@", NSUUID.UUID.UUIDString]];
-    if (!SalZipExtract(ipaPath, tmp, nil)) {
+    if (!PenumbraZipExtract(ipaPath, tmp, nil)) {
         if (errorOut) *errorOut = @"cannot unpack the IPA";
         return nil;
     }
@@ -710,7 +710,7 @@ static NSString *SalReadControlFromDeb(NSData *deb)
         return nil;
     }
     NSString *binary = [appPath stringByAppendingPathComponent:exeName];
-    say([NSString stringWithFormat:SalText(@"Main binary: %@", @"الباينري الأساسي: %@", @"主程序：%@"), exeName]);
+    say([NSString stringWithFormat:PenumbraText(@"Main binary: %@", @"الباينري الأساسي: %@", @"主程序：%@"), exeName]);
 
     if (bundleID.length) {
         NSString *newInfo = [appPath stringByAppendingPathComponent:@"Info.plist"];
@@ -718,7 +718,7 @@ static NSString *SalReadControlFromDeb(NSData *deb)
         if ([mutableInfo isKindOfClass:NSMutableDictionary.class]) {
             mutableInfo[@"CFBundleIdentifier"] = bundleID;
             [mutableInfo writeToFile:newInfo atomically:YES];
-            say([NSString stringWithFormat:SalText(@"Bundle identifier set to %@", @"معرّف الحزمة صار %@",
+            say([NSString stringWithFormat:PenumbraText(@"Bundle identifier set to %@", @"معرّف الحزمة صار %@",
                                                    @"包标识已设为 %@"), bundleID]);
         }
     }
@@ -739,13 +739,13 @@ static NSString *SalReadControlFromDeb(NSData *deb)
         }
         NSString *installName = [NSString stringWithFormat:@"@executable_path/Frameworks/%@", name];
         NSError *injectError = nil;
-        SalMachOInjectResult res = SalMachOAddDylibLoader(binary, installName, &injectError);
-        if (res == SalMachOInjectOK) {
-            say([NSString stringWithFormat:SalText(@"Injected %@", @"تم حقن %@", @"已注入 %@"), name]);
+        PenumbraMachOInjectResult res = PenumbraMachOAddDylibLoader(binary, installName, &injectError);
+        if (res == PenumbraMachOInjectOK) {
+            say([NSString stringWithFormat:PenumbraText(@"Injected %@", @"تم حقن %@", @"已注入 %@"), name]);
         } else {
-            say([NSString stringWithFormat:@"%@ → %@", name, SalMachOInjectResultText(res)]);
-            if (errorOut && res == SalMachOInjectNoRoom) {
-                *errorOut = SalText(@"The main binary has no header padding left; use a build with -headerpad_max_install_names.",
+            say([NSString stringWithFormat:@"%@ → %@", name, PenumbraMachOInjectResultText(res)]);
+            if (errorOut && res == PenumbraMachOInjectNoRoom) {
+                *errorOut = PenumbraText(@"The main binary has no header padding left; use a build with -headerpad_max_install_names.",
                                     @"الباينري الأساسي ما فيه مساحة في الترويسة؛ استخدم بناء فيه -headerpad_max_install_names.",
                                     @"主程序头部没有剩余空间；请使用带 -headerpad_max_install_names 的构建。");
             }
@@ -759,14 +759,14 @@ static NSString *SalReadControlFromDeb(NSData *deb)
     [[self fm] createDirectoryAtPath:[outPath stringByDeletingLastPathComponent]
          withIntermediateDirectories:YES attributes:nil error:nil];
     [[self fm] removeItemAtPath:outPath error:nil];
-    say(SalText(@"Repacking…", @"جاري إعادة التحزيم…", @"正在重新打包…"));
-    if (!SalZipWriteDirectory(tmp, outPath, YES, nil)) {
+    say(PenumbraText(@"Repacking…", @"جاري إعادة التحزيم…", @"正在重新打包…"));
+    if (!PenumbraZipWriteDirectory(tmp, outPath, YES, nil)) {
         [[self fm] removeItemAtPath:tmp error:nil];
         if (errorOut) *errorOut = @"repack failed";
         return nil;
     }
     [[self fm] removeItemAtPath:tmp error:nil];
-    say([NSString stringWithFormat:SalText(@"Done: %@", @"خلص: %@", @"完成：%@"), outName]);
+    say([NSString stringWithFormat:PenumbraText(@"Done: %@", @"خلص: %@", @"完成：%@"), outName]);
     return outPath;
 }
 
@@ -808,13 +808,13 @@ static NSString *SalReadControlFromDeb(NSData *deb)
             [entries addObject:@{ @"name": name, @"path": full }];
         }
     }
-    if (progress) progress([NSString stringWithFormat:SalText(@"%lu files", @"%lu ملف", @"%lu 个文件"),
+    if (progress) progress([NSString stringWithFormat:PenumbraText(@"%lu files", @"%lu ملف", @"%lu 个文件"),
                             (unsigned long)entries.count]);
     if (entries.count == 0) {
         if (errorOut) *errorOut = @"nothing to back up in this container";
         return NO;
     }
-    return SalZipWriteEntries(entries, zipPath, YES, nil);
+    return PenumbraZipWriteEntries(entries, zipPath, YES, nil);
 }
 
 + (BOOL)restoreContainerFromZip:(NSString *)zipPath
@@ -824,7 +824,7 @@ static NSString *SalReadControlFromDeb(NSData *deb)
     [self ensureFileAccess];
     NSString *tmp = [NSTemporaryDirectory() stringByAppendingPathComponent:
                      [NSString stringWithFormat:@"sal-restore-%@", NSUUID.UUID.UUIDString]];
-    if (!SalZipExtract(zipPath, tmp, nil)) {
+    if (!PenumbraZipExtract(zipPath, tmp, nil)) {
         if (errorOut) *errorOut = @"cannot open the backup";
         return NO;
     }
@@ -871,9 +871,9 @@ static NSString *SalReadControlFromDeb(NSData *deb)
         @"com.apple.private.mobileinstall.allowedSPI": @[@"Install", @"InstallProfile", @"Lookup"],
         @"com.apple.private.launchservices.canchangeapplications": @YES,
         @"com.apple.private.MobileGestalt.AllowedProtectedKeys": @[@"SerialNumber", @"UniqueDeviceID"],
-        @"com.apple.developer.team-identifier": @"SAL4992",
+        @"com.apple.developer.team-identifier": @"YOUR_TEAM_ID",
     };
-    NSString *path = [dir stringByAppendingPathComponent:@"sal4992.entitlements"];
+    NSString *path = [dir stringByAppendingPathComponent:@"penumbra.entitlements"];
     NSData *data = [NSPropertyListSerialization dataWithPropertyList:entitlements
                                                               format:NSPropertyListXMLFormat_v1_0
                                                              options:0 error:nil];

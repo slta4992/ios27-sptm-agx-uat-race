@@ -18,7 +18,7 @@ enum PenumbraTool: String, CaseIterable, Identifiable {
     case cleaner
     case sysinfo
     case daemons
-    case sal4992
+    case tools
 
     var id: String { rawValue }
 
@@ -29,7 +29,7 @@ enum PenumbraTool: String, CaseIterable, Identifiable {
         case .cleaner:   return PenumbraL10n.t("Cache Cleaner", "缓存清理")
         case .sysinfo:   return PenumbraL10n.t("System Info", "系统信息")
         case .daemons:   return PenumbraL10n.t("Daemons", "守护进程")
-        case .sal4992:   return "Sal4992"
+        case .tools:   return "Tools"
         }
     }
 
@@ -50,7 +50,7 @@ enum PenumbraTool: String, CaseIterable, Identifiable {
         case .daemons:
             return PenumbraL10n.t("Enable or disable launchd services",
                                   "启用或停用 launchd 服务")
-        case .sal4992:
+        case .tools:
             return PenumbraL10n.t("Repair, repack, profiles, packages, backups",
                                   "修复、重打包、配置、软件包、备份")
         }
@@ -63,7 +63,7 @@ enum PenumbraTool: String, CaseIterable, Identifiable {
         case .cleaner:   return "sparkles"
         case .sysinfo:   return "info.circle.fill"
         case .daemons:   return "gearshape.2.fill"
-        case .sal4992:   return "wrench.and.screwdriver.fill"
+        case .tools:   return "wrench.and.screwdriver.fill"
         }
     }
 }

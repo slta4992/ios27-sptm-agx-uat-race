@@ -2,7 +2,7 @@
 //  font_overwrite.h
 //  Cyanide
 //
-//  Settings → Lara → Font Overwrite. Idea from lara by sal4992: replace a
+//  Settings → Lara → Font Overwrite. Idea from lara by rooootdev: replace a
 //  system font in memory (the file cache), so SpringBoard and apps loading it
 //  after a respring get another font; the sealed system volume itself never
 //  changes and a reboot brings the original back. lara makes its read-only

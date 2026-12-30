@@ -3,7 +3,7 @@
 //  Cyanide
 //
 //  Makes an ordinary TrueType font usable as an iOS system font, on the
-//  device: the same idea as lara's font patcher (sal4992 / neonmodder123,
+//  device: the same idea as lara's font patcher (rooootdev / neonmodder123,
 //  which uses fontTools in the browser). iOS asks for the system font by its
 //  weight axes and their names, which a plain font doesn't have, so it falls
 //  back to another font. The result keeps the system font's identity (fvar,

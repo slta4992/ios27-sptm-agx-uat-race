@@ -1,14 +1,14 @@
 //
-//  SalMachO.m
-//  Sal4992 tools — Mach-O helpers for the repack pipeline.
+//  PenumbraMachO.m
+//  PenumbraTools tools — Mach-O helpers for the repack pipeline.
 //
 
-#import "SalMachO.h"
+#import "PenumbraMachO.h"
 #import <mach-o/loader.h>
 #import <mach-o/fat.h>
 #import <mach-o/nlist.h>
 
-static BOOL sal_read_header(NSString *path, NSData **outData)
+static BOOL penumbra_read_header(NSString *path, NSData **outData)
 {
     NSFileHandle *fh = [NSFileHandle fileHandleForReadingAtPath:path];
     if (!fh) return NO;
@@ -28,7 +28,7 @@ static BOOL sal_read_header(NSString *path, NSData **outData)
     return YES;
 }
 
-static BOOL sal_is_thin_arm64(NSData *data)
+static BOOL penumbra_is_thin_arm64(NSData *data)
 {
     if (data.length < sizeof(struct mach_header_64)) return NO;
     const struct mach_header_64 *mh = data.bytes;
@@ -36,11 +36,11 @@ static BOOL sal_is_thin_arm64(NSData *data)
     return mh->cputype == CPU_TYPE_ARM64;
 }
 
-NSArray<NSString *> *SalMachOLoadedDylibs(NSString *binaryPath)
+NSArray<NSString *> *PenumbraMachOLoadedDylibs(NSString *binaryPath)
 {
     NSMutableArray *out = [NSMutableArray array];
     NSData *data = nil;
-    if (!sal_read_header(binaryPath, &data) || !sal_is_thin_arm64(data)) return out;
+    if (!penumbra_read_header(binaryPath, &data) || !penumbra_is_thin_arm64(data)) return out;
     const struct mach_header_64 *mh = data.bytes;
     const uint8_t *base = data.bytes;
     NSUInteger limit = data.length;
@@ -66,10 +66,10 @@ NSArray<NSString *> *SalMachOLoadedDylibs(NSString *binaryPath)
     return out;
 }
 
-NSUInteger SalMachOHeaderPadding(NSString *binaryPath)
+NSUInteger PenumbraMachOHeaderPadding(NSString *binaryPath)
 {
     NSData *data = nil;
-    if (!sal_read_header(binaryPath, &data) || !sal_is_thin_arm64(data)) return 0;
+    if (!penumbra_read_header(binaryPath, &data) || !penumbra_is_thin_arm64(data)) return 0;
     const struct mach_header_64 *mh = data.bytes;
     const uint8_t *base = data.bytes;
     NSUInteger commandsEnd = sizeof(struct mach_header_64) + mh->sizeofcmds;
@@ -98,49 +98,49 @@ NSUInteger SalMachOHeaderPadding(NSString *binaryPath)
     return firstData > commandsEnd ? (firstData - commandsEnd) : 0;
 }
 
-NSString *SalMachOInjectResultText(SalMachOInjectResult result)
+NSString *PenumbraMachOInjectResultText(PenumbraMachOInjectResult result)
 {
     switch (result) {
-        case SalMachOInjectOK: return @"ok";
-        case SalMachOInjectNotMachO: return @"not a thin 64-bit arm64 Mach-O image";
-        case SalMachOInjectBadArgs: return @"missing binary path or load path";
-        case SalMachOInjectNoRoom: return @"no header padding left for another load command";
-        case SalMachOInjectIOError: return @"read or write failed";
+        case PenumbraMachOInjectOK: return @"ok";
+        case PenumbraMachOInjectNotMachO: return @"not a thin 64-bit arm64 Mach-O image";
+        case PenumbraMachOInjectBadArgs: return @"missing binary path or load path";
+        case PenumbraMachOInjectNoRoom: return @"no header padding left for another load command";
+        case PenumbraMachOInjectIOError: return @"read or write failed";
     }
     return @"unknown";
 }
 
-SalMachOInjectResult SalMachOAddDylibLoader(NSString *binaryPath, NSString *installName,
+PenumbraMachOInjectResult PenumbraMachOAddDylibLoader(NSString *binaryPath, NSString *installName,
                                             NSError **error)
 {
-    if (binaryPath.length == 0 || installName.length == 0) return SalMachOInjectBadArgs;
+    if (binaryPath.length == 0 || installName.length == 0) return PenumbraMachOInjectBadArgs;
 
     NSData *data = nil;
-    if (!sal_read_header(binaryPath, &data)) {
-        if (error) *error = [NSError errorWithDomain:@"SalMachO" code:1
+    if (!penumbra_read_header(binaryPath, &data)) {
+        if (error) *error = [NSError errorWithDomain:@"PenumbraMachO" code:1
                                             userInfo:@{NSLocalizedDescriptionKey: @"cannot read binary"}];
-        return SalMachOInjectIOError;
+        return PenumbraMachOInjectIOError;
     }
-    if (!sal_is_thin_arm64(data)) return SalMachOInjectNotMachO;
+    if (!penumbra_is_thin_arm64(data)) return PenumbraMachOInjectNotMachO;
 
     const char *nameUtf8 = installName.UTF8String;
-    if (!nameUtf8) return SalMachOInjectBadArgs;
+    if (!nameUtf8) return PenumbraMachOInjectBadArgs;
     NSUInteger nameLen = strlen(nameUtf8) + 1;
 
     // struct dylib_command already contains one byte of the name (name.offset).
     NSUInteger cmdSize = sizeof(struct dylib_command) + nameLen - 1;
     cmdSize = (cmdSize + 7u) & ~(NSUInteger)7u;   // 8-byte aligned on arm64
-    if (cmdSize > 0xFFFF) return SalMachOInjectBadArgs;
+    if (cmdSize > 0xFFFF) return PenumbraMachOInjectBadArgs;
 
-    NSUInteger padding = SalMachOHeaderPadding(binaryPath);
-    if (padding < cmdSize) return SalMachOInjectNoRoom;
+    NSUInteger padding = PenumbraMachOHeaderPadding(binaryPath);
+    if (padding < cmdSize) return PenumbraMachOInjectNoRoom;
 
     const struct mach_header_64 *mh = data.bytes;
     NSUInteger commandsEnd = sizeof(struct mach_header_64) + mh->sizeofcmds;
 
     // Build the new load command.
     uint8_t *cmd = calloc(1, cmdSize);
-    if (!cmd) return SalMachOInjectIOError;
+    if (!cmd) return PenumbraMachOInjectIOError;
     struct dylib_command *dc = (struct dylib_command *)cmd;
     dc->cmd = LC_LOAD_DYLIB;
     dc->cmdsize = (uint32_t)cmdSize;
@@ -173,9 +173,9 @@ SalMachOInjectResult SalMachOAddDylibLoader(NSString *binaryPath, NSString *inst
     }
     free(cmd);
     if (!ok) {
-        if (error) *error = [NSError errorWithDomain:@"SalMachO" code:2
+        if (error) *error = [NSError errorWithDomain:@"PenumbraMachO" code:2
                                             userInfo:@{NSLocalizedDescriptionKey: @"write failed"}];
-        return SalMachOInjectIOError;
+        return PenumbraMachOInjectIOError;
     }
-    return SalMachOInjectOK;
+    return PenumbraMachOInjectOK;
 }

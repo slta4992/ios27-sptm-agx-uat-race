@@ -22,7 +22,7 @@
 #import <string.h>
 #import <unistd.h>
 
-static NSString *const KRWErrorDomain = @"com.sal4992.krw";
+static NSString *const KRWErrorDomain = @"com.0xjohnny.krw";
 
 static const uint64_t kScratchChildAOffset = 0x800ULL;
 static const uint64_t kScratchChildBOffset = 0xa00ULL;

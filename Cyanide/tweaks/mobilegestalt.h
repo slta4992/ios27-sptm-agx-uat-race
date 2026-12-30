@@ -4,8 +4,8 @@
 //
 //  MobileGestalt editor: switches device capabilities by editing the cached
 //  answers in com.apple.MobileGestalt.plist (CacheExtra and CacheData).
-//  Ported from lara by sal4992 (views/tweaks/mobilegestalt/GestaltView.swift),
-//  with his permission. lara's version is based on SparseBox by sal4992;
+//  Ported from lara by rooootdev (views/tweaks/mobilegestalt/GestaltView.swift),
+//  with his permission. lara's version is based on SparseBox by khanhduytran0;
 //  the keys are the ones Nugget by leminlimez and SparseBox use.
 //
 //  Every call that touches the file needs live kernel access (the file lives in

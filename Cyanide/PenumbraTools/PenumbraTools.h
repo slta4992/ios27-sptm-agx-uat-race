@@ -1,6 +1,6 @@
 //
-//  SalTools.h
-//  Sal4992 tools — backend for the extra panel.
+//  PenumbraTools.h
+//  PenumbraTools tools — backend for the extra panel.
 //
 //  Everything here works inside the app (no shell): the kernel primitive the
 //  app already has is used only for filesystem reach, and each feature says
@@ -12,9 +12,9 @@
 NS_ASSUME_NONNULL_BEGIN
 
 /// Trilingual UI string (active pack first): english, arabic, chinese.
-FOUNDATION_EXPORT NSString *SalText(NSString *en, NSString *ar, NSString *zh);
+FOUNDATION_EXPORT NSString *PenumbraText(NSString *en, NSString *ar, NSString *zh);
 
-@interface SalTools : NSObject
+@interface PenumbraTools : NSObject
 
 #pragma mark - Filesystem reach
 
@@ -23,7 +23,7 @@ FOUNDATION_EXPORT NSString *SalText(NSString *en, NSString *ar, NSString *zh);
 + (BOOL)ensureFileAccess;
 + (BOOL)fileAccessReady;
 + (NSString *)documentsPath;
-+ (NSString *)workPath;                 // Documents/Sal4992
++ (NSString *)workPath;                 // Documents/PenumbraTools
 
 #pragma mark - Crash-loop guard (item 3)
 

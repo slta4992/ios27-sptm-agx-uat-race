@@ -9,7 +9,7 @@
 #import <unistd.h>
 
 static NSString *const KRWConformanceErrorDomain =
-    @"com.sal4992.krw.libkrw-conformance";
+    @"com.0xjohnny.krw.libkrw-conformance";
 
 /*
  * iPhone19,4 / 24A94425 only. These values were recovered from the exact

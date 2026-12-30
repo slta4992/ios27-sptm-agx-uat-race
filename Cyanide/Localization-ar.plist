@@ -95,8 +95,8 @@
 		<string>وقت ٢٤ ساعة</string>
 		<key>3-App Limit</key>
 		<string>حد ٣ تطبيقات</string>
-		<key>@sal4992</key>
-		<string>@sal4992</string>
+		<key>@_kolbicz</key>
+		<string>@_kolbicz</string>
 		<key>A Location Services change is already in progress.</key>
 		<string>هناك تغيير على خدمات الموقع قيد التنفيذ.</string>
 		<key>A call into launchd did not complete. Try again.</key>
@@ -1255,8 +1255,8 @@
 		<string>JIT مفعّل لـ %@ حتى إغلاقه.</string>
 		<key>JavaScript Tweaks</key>
 		<string>تعديلات JavaScript</string>
-		<key>JavaScript engine contributed by @sal4992</key>
-		<string>محرّك JavaScript مقدَّم من @sal4992</string>
+		<key>JavaScript engine contributed by @MinePlayer16</key>
+		<string>محرّك JavaScript مقدَّم من @MinePlayer16</string>
 		<key>JavaScript tweak from a source</key>
 		<string>تعديل JavaScript من مصدر</string>
 		<key>JavaScript tweak from a source.</key>
@@ -1802,7 +1802,7 @@
 		<key>Plist Theme</key>
 		<string>ثيم plist</string>
 		<key>Ported from lara by rooootdev.</key>
-		<string>منقول من lara بواسطة sal4992.</string>
+		<string>منقول من lara بواسطة rooootdev.</string>
 		<key>Position</key>
 		<string>الموضع</string>
 		<key>PosterBoard's data folder wasn't found.</key>
@@ -2979,7 +2979,7 @@ If tapping Open does nothing, your signing tool may need "Match provisioning ide
 
 Set the coefficient in the Drag Coefficient settings panel. 50% = 0.50× (2× faster), 25% = 0.25× (4× faster), 100% = stock.
 
-Imported from sal4992/DarkSword-Tweaks.</key>
+Imported from kolbicz/DarkSword-Tweaks.</key>
 		<string>يتجاوز _UIAnimationDragCoefficient في SpringBoard فتسرع أو تبطئ حركات UIKit النابضة. 50% = أسرع مرتين، 25% = أسرع 4 مرات، 100% = الأصلي. منقول من kolbicz/DarkSword-Tweaks.</string>
 		<key>Pick a .passthm style or a ZIP of keypad digit art — a .passthm is the same archive under another extension. An export of the saved originals works too. The art is copied into Cyanide's library; the file you pick stays untouched.</key>
 		<string>اختر نمط .passthm أو ZIP فيه رسومات أرقام لوحة المفاتيح — .passthm هو نفس الأرشيف بامتداد ثاني. تصدير النسخ الأصلية المحفوظة يشتغل بعد. الرسومات تُنسخ لمكتبة Cyanide؛ والملف اللي تختاره ما ينلمس.</string>
@@ -3019,8 +3019,8 @@ Works on iOS 17 and later.</key>
 
 Only run scripts you trust. JavaScript tweaks can send private SpringBoard messages and destabilize the device if the script is buggy.</key>
 		<string>اختر ملف JavaScript محلياً من الملفات، اضبط أي باراميترات معلنة، وشغّله عبر جسر RemoteCall في SpringBoard. شغّل بس السكربتات اللي تثق فيها: تعديلات JavaScript تقدر ترسل رسائل SpringBoard خاصة وتزعزع استقرار الجهاز لو فيه خلل.</string>
-		<key>Set up Mail in iOS Settings to send feedback, or DM @sal4992 on GitHub. View Log in Settings to copy the latest diagnostic log.</key>
-		<string>اضبط البريد في إعدادات iOS لإرسال الملاحظات، أو راسل @sal4992 على GitHub. «عرض السجل» في الإعدادات ينسخ أحدث سجل تشخيصي.</string>
+		<key>Set up Mail in iOS Settings to send feedback, or DM @_kolbicz on Twitter. View Log in Settings to copy the latest diagnostic log.</key>
+		<string>اضبط البريد في إعدادات iOS لإرسال الملاحظات، أو راسل @_kolbicz على Twitter. «عرض السجل» في الإعدادات ينسخ أحدث سجل تشخيصي.</string>
 		<key>Silencing call-recording disclosure sounds may violate consent, notice, or privacy laws where you live or where the call participants are located. Only use this where you have permission and understand the rules that apply to you.
 
 Cyanide modifies CallServices system files and keeps a backup when possible. You can restore the original sounds from this package.</key>

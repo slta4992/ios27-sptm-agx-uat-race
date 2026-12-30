@@ -158,7 +158,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Battery temperature + free RAM overlay"
                                 longDescription:@"Installs an overlay window in SpringBoard that shows live battery temperature and free RAM next to the system status bar. Refresh timing is adjustable so you can trade live updates for battery life.\n\nConfigure units, visible metrics, and refresh speed in the Settings tab."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"zeroxjf"
                                        category:@"Status Bar"
                                      symbolName:@"thermometer.medium"
                                            kind:PackageInstallKindToggle
@@ -200,7 +200,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Custom dock, grid, app placement, and page counts"
                                 longDescription:@"Customizes the dock icon count and the home screen icon grid (columns and rows). It can move a selected app into a newly available Dock slot, optionally hide icon labels, and apply separate icon capacities to the first and remaining Home Screen pages.\n\nThe Watusi WhatsApp duplicate is selected by default for the optional Dock move; enter another app's bundle identifier in Settings to change it."
                                         version:@"1.1"
-                                         author:@"sal4992"
+                                         author:@"zeroxjf / Kolbicz"
                                        category:@"Home Screen"
                                      symbolName:@"square.grid.3x3.fill"
                                            kind:PackageInstallKindToggle
@@ -229,7 +229,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Use CarPlay while Siri is turned off"
                                 longDescription:@"Since iOS 18, CarPlay shows \"CarPlay Not Available — To use CarPlay, enable Siri\" while Siri is off. That screen is drawn by the iPhone itself; this lifts it, and Siri stays off.\n\nThis is a manual tool, not a queued package. CarPlay restarts with every connection, so the lift is done once per connection, while the car is connected: tap Lift CarPlay Lock-out under Open Controls, use the \"CarPlay\" Control Center button, the \"CarPlay without Siri\" Shortcuts action (e.g. in a \"When CarPlay connects\" automation, set to run immediately), or a cyanide://carplay link. It needs kernel access from an earlier Run; without a car connected it does nothing.\n\nThe car's voice button does nothing while Siri is off. Not tested in many cars yet: if it doesn't work, send the Log right after applying."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"System"
                                      symbolName:@"car.fill"
                                            kind:PackageInstallKindDirectTool
@@ -242,7 +242,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Group Notification Center requests by app"
                                 longDescription:@"Groups visible Notification Center requests by app in a SpringBoard overlay and filters duplicates while Cyanide keeps the RemoteCall session alive.\n\nNo extra configuration."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"zeroxjf"
                                        category:@"SpringBoard"
                                      symbolName:@"bell.badge.fill"
                                            kind:PackageInstallKindToggle
@@ -272,7 +272,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
             @"• Auto-close on full-screen launch is not yet hooked up; close manually with the X.\n"
             @"• Gestures may stutter while the App Library is still filling in."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"zeroxjf"
                                        category:@"Beta"
                                      symbolName:@"sidebar.left"
                                            kind:PackageInstallKindToggle
@@ -284,9 +284,9 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
         Package *locationSim = [[Package alloc] initWithIdentifier:@"com.darksword.locationsim"
                                            name:@"Location Simulator"
                                shortDescription:@"CoreLocation static point simulation"
-                                longDescription:@"Spoofs the device's GPS location via Apple's CLSimulationManager. Requires Apple Maps installed and set up — Maps is the RemoteCall host process that drives the simulation.\n\nThis is a manual tool, not an installable package. Open Controls, choose a target, then use Simulate Current Target or Restore Real Location. Each run opens the activity log and marks completion when the request returns. Reset may take a few minutes and may require a reboot plus extra wait time.\n\nSettings exposes the current target plus altitude and accuracy. v1 is static-point only; route playback and alternate daemon hosts are next.\n\nNot all apps respect the simulated location. Apps that use their own location validation or additional signals may ignore it.\n\nCredits: sal4992 provided the GPS spoofer RemoteCall/CLSimulationManager prototype this is based on. sal4992's LSpoof provided the app-side CLLocationManager spoofing, picker, bookmarks, and route-simulation reference.\n\nSystem-behavior warning: simulated locations can affect more than maps. Features tied to location, including time zone, date/time behavior, weather, automation, reminders, and service checks, may behave unexpectedly. Only use this if you know what you're doing.\n\nLegal and service-use note: simulated locations may violate app terms, platform rules, game rules, ride-share or delivery policies, or local law depending on how they are used. Use only where you have permission. You are responsible for your use and apply or restore this tweak at your own risk."
+                                longDescription:@"Spoofs the device's GPS location via Apple's CLSimulationManager. Requires Apple Maps installed and set up — Maps is the RemoteCall host process that drives the simulation.\n\nThis is a manual tool, not an installable package. Open Controls, choose a target, then use Simulate Current Target or Restore Real Location. Each run opens the activity log and marks completion when the request returns. Reset may take a few minutes and may require a reboot plus extra wait time.\n\nSettings exposes the current target plus altitude and accuracy. v1 is static-point only; route playback and alternate daemon hosts are next.\n\nNot all apps respect the simulated location. Apps that use their own location validation or additional signals may ignore it.\n\nCredits: kolbicz provided the GPS spoofer RemoteCall/CLSimulationManager prototype this is based on. ezzuldinSt's LSpoof provided the app-side CLLocationManager spoofing, picker, bookmarks, and route-simulation reference.\n\nSystem-behavior warning: simulated locations can affect more than maps. Features tied to location, including time zone, date/time behavior, weather, automation, reminders, and service checks, may behave unexpectedly. Only use this if you know what you're doing.\n\nLegal and service-use note: simulated locations may violate app terms, platform rules, game rules, ride-share or delivery policies, or local law depending on how they are used. Use only where you have permission. You are responsible for your use and apply or restore this tweak at your own risk."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"zeroxjf, kolbicz, ezzuldinSt"
                                        category:@"System"
                                      symbolName:@"location.fill"
                                            kind:PackageInstallKindDirectTool
@@ -326,9 +326,9 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
         Package *layoutExtras = [[Package alloc] initWithIdentifier:@"com.darksword.layoutextras"
                                            name:@"Home Layout Extras"
                                shortDescription:@"Extra home/dock padding and per-icon scaling"
-                                longDescription:@"Adds extra padding around the home grid and the dock, and scales icons up or down. Stacks on top of SBCustomizer.\n\nDial in left/right/top/bottom padding for the home screen, horizontal padding for the dock, and home/dock icon scale in the Settings tab. Defaults match stock (zero padding, 100% scale).\n\nApplied at Run; not persisted across respring.\n\niOS 18: mutates the SBIconController layout configuration directly (upstream sal4992 path).\niOS 26: walks the live SBIconListView/SBIconView hierarchy and adjusts frames + iconImageInfo per icon (the iOS 26 layout class is read-only). One-shot at Run on iOS 26 — rotation/page swipe may force iOS 26's auto-layout to re-fit, so re-Run if that happens."
+                                longDescription:@"Adds extra padding around the home grid and the dock, and scales icons up or down. Stacks on top of SBCustomizer.\n\nDial in left/right/top/bottom padding for the home screen, horizontal padding for the dock, and home/dock icon scale in the Settings tab. Defaults match stock (zero padding, 100% scale).\n\nApplied at Run; not persisted across respring.\n\niOS 18: mutates the SBIconController layout configuration directly (upstream kolbicz path).\niOS 26: walks the live SBIconListView/SBIconView hierarchy and adjusts frames + iconImageInfo per icon (the iOS 26 layout class is read-only). One-shot at Run on iOS 26 — rotation/page swipe may force iOS 26's auto-layout to re-fit, so re-Run if that happens."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                       category:@"Home Screen"
                                      symbolName:@"square.dashed.inset.filled"
                                            kind:PackageInstallKindToggle
@@ -352,7 +352,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Keep the lock screen awake longer"
                                 longDescription:@"Extends the lock screen's own dim-then-sleep timer — the short countdown that turns the screen off while you read notifications, separate from Settings > Auto-Lock.\n\nThis is a manual tool, not a queued package. Open Controls, set the number of seconds, then tap Apply Lock Screen Duration. It writes the SpringBoard preference SBMinimumLockscreenIdleTime (a global floor applied to every lock-screen idle state, including after Face ID) and offers a respring to apply it. The value persists across respring and reboot. Use Remove to restore stock timing, or Read Current Value to see what is configured.\n\nMechanism: -[SBIdleTimerDescriptorFactory sanitizeDescriptorForLockscreenDefaults:] floors every lock-screen interval with max(interval, minimumLockscreenIdleTime). Face ID gaze (Attention Aware) can keep the screen on even longer.\n\nRun the chain at least once first so kernel access is active. Takes effect on the next respring."
                                         version:@"1.0"
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"lock.rectangle.on.rectangle"
                                            kind:PackageInstallKindDirectTool
@@ -365,7 +365,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Grid-style app switcher"
                                 longDescription:@"Applies a runtime SpringBoard method patch that makes the app switcher use grid/deck style.\n\nThis does not write system files. A respring restores the stock app switcher. If you respring after Hide Home Bar, run App Switcher Grid again because respring resets this live SpringBoard patch.\n\nPorted from d1y/cyanide-ios."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"rooootdev"
                                        category:@"SpringBoard"
                                      symbolName:@"square.grid.2x2.fill"
                                            kind:PackageInstallKindToggle
@@ -393,7 +393,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Notification previews for Face ID-locked apps"
                                 longDescription:@"Apps locked with \"Require Face ID\" (iOS 18) show their notifications without content, whatever the preview setting says. This lets the normal preview setting apply to them again: Always, When Unlocked or Never, per app or globally. Opening a locked app still asks for Face ID.\n\nThe restored setting is saved by iOS and stays after a respring. Turning this off hides the previews of locked apps again. iOS 18 and later."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"lock.rectangle.stack"
                                            kind:PackageInstallKindToggle
@@ -405,7 +405,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Remove an app's switcher card when it quits"
                                 longDescription:@"When one of the apps you choose quits, SpringBoard removes its App Switcher card, as if you had swiped it away. It works for any app: the card goes as soon as the app's process ends, whether it quits on its own, crashes or is closed by iOS. Apps that are only in the background keep their card.\n\nUseful for apps that open another app and quit, for example a push receiver that opens a chat, which otherwise leave an empty card behind after every use.\n\nChoose the apps in the tweak's settings. Applied in memory: a respring undoes it until the next Cyanide run."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"rectangle.stack.badge.minus"
                                            kind:PackageInstallKindToggle
@@ -420,7 +420,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Hide \"Running your automation\""
                                 longDescription:@"Bluetooth, Wi-Fi, Location, Email and Message automations always show a \"Running your automation\" banner, and iOS doesn't list Shortcuts in Settings › Notifications, so it can't be turned off there. This turns Shortcuts' notifications off, as that switch would. The automations still run.\n\nThis is a manual tool, not a queued package. Open Controls, then tap Hide Automation Banners; the change is made immediately, with no Run or Apply step. iOS saves it like any notification setting, so it stays after a respring and a reboot. Show Automation Banners turns the notifications back on, and Read Current Status reports which is set.\n\nIt also hides Shortcuts' other notifications (\"Notify When Run\", errors). Run the chain at least once first so kernel access is active."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"System"
                                      symbolName:@"bell.slash.fill"
                                            kind:PackageInstallKindDirectTool
@@ -446,9 +446,9 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
         Package *fastLockXLite = [[Package alloc] initWithIdentifier:@"com.darksword.fastlockx-lite"
                                            name:@"FastLockX Lite"
                                shortDescription:@"Face ID retry + unlock controls"
-                                longDescription:@"RemoteCall-only port of the usable FastLockX primitives recovered from the iOS 15 tweak by sal4992.\n\nCredits: original FastLockX by sal4992; Cyanide FastLockX Lite port by sal4992.\n\nIt can pulse SpringBoard's biometric retry path, ask the iOS 26 biometric coordinator to start a Mesa/Face ID unlock, and send the original Lock Screen unlock request as a fallback. Installing it through Apply Tweaks keeps those retry/unlock requests armed with SpringBoard timers so pickup-to-unlock can work after Cyanide closes. The pulse loop pauses again after unlock.\n\nUse Disable, Clean Up, or a respring to stop the timers."
+                                longDescription:@"RemoteCall-only port of the usable FastLockX primitives recovered from the iOS 15 tweak by Artem Kasper.\n\nCredits: original FastLockX by Artem Kasper; Cyanide FastLockX Lite port by zeroxjf.\n\nIt can pulse SpringBoard's biometric retry path, ask the iOS 26 biometric coordinator to start a Mesa/Face ID unlock, and send the original Lock Screen unlock request as a fallback. Installing it through Apply Tweaks keeps those retry/unlock requests armed with SpringBoard timers so pickup-to-unlock can work after Cyanide closes. The pulse loop pauses again after unlock.\n\nUse Disable, Clean Up, or a respring to stop the timers."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"Artem Kasper / zeroxjf"
                                        category:@"Beta"
                                      symbolName:@"lock.open.fill"
                                            kind:PackageInstallKindToggle
@@ -463,7 +463,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Pair a newer watch or revive an older one"
                                 longDescription:@"Changes the watchOS pairing range saved on this iPhone.\n\nMost people should use watchOS Range 99/23/10/6 in Settings, then apply the override. These are pairing protocol generations, not Apple Watch model numbers. 99 raises the watchOS pairing ceiling. 23 keeps the generation-23 setup protocol accepted. 10 and 6 leave the legacy chip and multi-watch floors at their normal values.\n\nApple Watch Ultra 3 cannot pair on iOS versions below 26 at this time.\n\nSystem-file warning: this modifies the local NanoRegistry compatibility-index MobileAsset and saves a .cyanide.bak backup beside the original file. Pairing-asset edits can fail, partially apply, require a respring or reboot to settle, or leave pairing state inconsistent. You apply or remove this override at your own risk.\n\nRespring or reboot after installing or removing the override before trying to pair."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"zeroxjf"
                                        category:@"System"
                                      symbolName:@"applewatch.radiowaves.left.and.right"
                                            kind:PackageInstallKindNanoRegistry
@@ -475,9 +475,9 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
         Package *callRecordingSound = [[Package alloc] initWithIdentifier:@"com.darksword.callrecording-sound"
                                            name:@"Call Recording Sound"
                                shortDescription:@"Silence disclosure start/stop sounds"
-                                longDescription:@"Replaces the CallServices StartDisclosureWithTone and StopDisclosure audio files with Cyanide's bundled silent payloads.\n\nCredits: sal4992 (@sal4992) for the EnsWilde and Disable Call Recording BookRestore reference tools. @sal4992 is credited by the original projects for the Disable Call Recording concept. Cyanide port, KRW-backed implementation, and generated replacement silent audio assets by sal4992.\n\nSystem-file warning: this modifies files under /var/mobile/Library/CallServices/Greetings/default. Cyanide backs up the first originals into its app container, but system file replacement can fail, partially apply, or require a respring/reboot to settle.\n\nLegal note: call-recording disclosure sounds may exist to satisfy consent, notification, or privacy-law requirements in some places. You are responsible for understanding and following the laws that apply to you.\n\nThis port does not use the old Books/BookRestore/sparserestore path. Cyanide runs KRW, unlocks local /private/var write access, then writes directly to the CallServices files.\n\nUse Restore Original Sounds to write Cyanide's backups back when present. You apply or restore this tweak at your own risk."
+                                longDescription:@"Replaces the CallServices StartDisclosureWithTone and StopDisclosure audio files with Cyanide's bundled silent payloads.\n\nCredits: YangJiiii (@duongduong0908) for the EnsWilde and Disable Call Recording BookRestore reference tools. @Little_34306 is credited by the original projects for the Disable Call Recording concept. Cyanide port, KRW-backed implementation, and generated replacement silent audio assets by zeroxjf.\n\nSystem-file warning: this modifies files under /var/mobile/Library/CallServices/Greetings/default. Cyanide backs up the first originals into its app container, but system file replacement can fail, partially apply, or require a respring/reboot to settle.\n\nLegal note: call-recording disclosure sounds may exist to satisfy consent, notification, or privacy-law requirements in some places. You are responsible for understanding and following the laws that apply to you.\n\nThis port does not use the old Books/BookRestore/sparserestore path. Cyanide runs KRW, unlocks local /private/var write access, then writes directly to the CallServices files.\n\nUse Restore Original Sounds to write Cyanide's backups back when present. You apply or restore this tweak at your own risk."
                                         version:version
-                                         author:@"sal4992 (@sal4992) / sal4992"
+                                         author:@"YangJiiii (@duongduong0908) / zeroxjf"
                                        category:@"System"
                                      symbolName:@"speaker.slash.fill"
                                            kind:PackageInstallKindCallRecordingSound
@@ -503,9 +503,9 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
         Package *hideHomeBar = [[Package alloc] initWithIdentifier:@"com.darksword.hide-home-bar"
                                            name:@"Hide Home Bar"
                                shortDescription:@"Hide the bottom home indicator"
-                                longDescription:@"Zeros the first page of /System/Library/PrivateFrameworks/MaterialKit.framework/Assets.car using Cyanide's stable file-page zero path, which hides the bottom home indicator after SpringBoard reloads assets.\n\nRun Hide Home Bar by itself, then respring so SpringBoard refreshes the asset cache. To bring the home indicator back, choose Restore Home Bar and respring again. Other live SpringBoard tweaks, such as App Switcher Grid, should be applied in a separate run after the respring.\n\nCredits: C4ndyF1sh/ZeroCalories for the Home Bar target and jailbreakdotparty/dirtyZero for the original page-zeroing idea. Cyanide port by sal4992."
+                                longDescription:@"Zeros the first page of /System/Library/PrivateFrameworks/MaterialKit.framework/Assets.car using Cyanide's stable file-page zero path, which hides the bottom home indicator after SpringBoard reloads assets.\n\nRun Hide Home Bar by itself, then respring so SpringBoard refreshes the asset cache. To bring the home indicator back, choose Restore Home Bar and respring again. Other live SpringBoard tweaks, such as App Switcher Grid, should be applied in a separate run after the respring.\n\nCredits: C4ndyF1sh/ZeroCalories for the Home Bar target and jailbreakdotparty/dirtyZero for the original page-zeroing idea. Cyanide port by zeroxjf."
                                         version:version
-                                         author:@"C4ndyF1sh / jailbreakdotparty / sal4992"
+                                         author:@"C4ndyF1sh / jailbreakdotparty / zeroxjf"
                                        category:@"Home Screen"
                                      symbolName:@"line.3.horizontal"
                                            kind:PackageInstallKindHideHomeBar
@@ -524,7 +524,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Enable or disable over-the-air system updates"
                                 longDescription:@"Disables or enables the launchd jobs responsible for over-the-air system updates by editing disabled.plist. State persists across reboots.\n\nSystem-file warning: this edits /private/var/db/com.apple.xpc.launchd/disabled.plist. Incorrect or partial writes can affect launchd job state across boot. You disable or re-enable OTA updates at your own risk.\n\nThis is a manual tool, not a queued package. Open Controls, then tap Disable OTA Updates to block them or Enable OTA Updates to restore them; the change is written immediately, with no Run or Apply step. Read Current Status reports whether the update daemons are currently blocked.\n\nRun the chain at least once first so kernel access is active — Read Current Status will not start it on its own.\n\nVersion 1.2 moves the controls into Settings; 1.1 added Read Current Status."
                                         version:@"1.2"
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"System"
                                      symbolName:@"icloud.slash.fill"
                                           kind:PackageInstallKindDirectTool
@@ -538,7 +538,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Remove the App Library page"
                                 longDescription:@"Removes the App Library page that sits past your last home-screen page. Swiping past the last page becomes a no-op.\n\nWorks on iOS 17 and later."
                                         version:@"1.1"
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"square.grid.2x2.fill"
                                            kind:PackageInstallKindToggle
@@ -560,7 +560,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Skip the icon spring animation"
                                 longDescription:@"Skips the spring animation that plays when home screen icons appear after unlock or app switch. Icons just appear in their final position."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"sparkles"
                                            kind:PackageInstallKindToggle
@@ -572,7 +572,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Your dock, folder and Control Center look"
                                 longDescription:@"Applies the look set in Settings → Lara → SpringBoard Tools (dock, folders, Control Center, notifications, app switcher) together with the other tweaks, so it comes back with Apply Tweaks after a respring."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"dock.rectangle"
                                            kind:PackageInstallKindToggle
@@ -584,7 +584,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"No blue dot next to new or updated apps"
                                 longDescription:@"Removes the blue dot iOS shows next to the names of newly installed and recently updated apps, and keeps new ones from appearing until the next respring."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"circle.slash"
                                            kind:PackageInstallKindToggle
@@ -596,7 +596,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Snap on instantly when waking"
                                 longDescription:@"Removes the fade-in animation when waking the display. The screen pops on at full brightness immediately."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"moon.zzz.fill"
                                            kind:PackageInstallKindToggle
@@ -608,7 +608,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Instant lock/unlock backlight"
                                 longDescription:@"Cuts the backlight fade duration to zero so the display switches on or off instantly on lock and unlock."
                                         version:version
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"sun.max.fill"
                                            kind:PackageInstallKindToggle
@@ -620,7 +620,7 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                                shortDescription:@"Lock with a wallpaper double-tap"
                                 longDescription:@"Double-tap an empty area of the Home Screen or Lock Screen background to lock the device. Version 1.1 excludes icons and the passcode screen, fixing accidental locks while opening apps or entering a passcode."
                                         version:@"1.1"
-                                         author:@"sal4992"
+                                         author:@"kolbicz"
                                        category:@"SpringBoard"
                                      symbolName:@"hand.tap.fill"
                                            kind:PackageInstallKindToggle
@@ -631,9 +631,9 @@ static const NSInteger kSecAutomationBanners = SectionAutomationBanners;
                 Package *drag = [[Package alloc] initWithIdentifier:@"com.darksword.drag-coefficient"
                                                                name:@"Drag Coefficient"
                                                    shortDescription:@"Custom SpringBoard animation speed multiplier"
-                                                    longDescription:@"Overrides _UIAnimationDragCoefficient in SpringBoard to make all UIKit spring animations faster or slower.\n\nSet the coefficient in the Drag Coefficient settings panel. 50% = 0.50× (2× faster), 25% = 0.25× (4× faster), 100% = stock.\n\nImported from sal4992/DarkSword-Tweaks."
+                                                    longDescription:@"Overrides _UIAnimationDragCoefficient in SpringBoard to make all UIKit spring animations faster or slower.\n\nSet the coefficient in the Drag Coefficient settings panel. 50% = 0.50× (2× faster), 25% = 0.25× (4× faster), 100% = stock.\n\nImported from kolbicz/DarkSword-Tweaks."
                                                             version:@"1.1"
-                                                             author:@"sal4992"
+                                                             author:@"kolbicz"
                                                            category:@"SpringBoard"
                                                          symbolName:@"dial.medium.fill"
                                                                kind:PackageInstallKindToggle
