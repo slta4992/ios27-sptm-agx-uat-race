@@ -1,6 +1,6 @@
 //
 //  PenumbraMachO.m
-//  PenumbraTools tools — Mach-O helpers for the repack pipeline.
+//  Penumbra tools — Mach-O helpers for the repack pipeline.
 //
 
 #import "PenumbraMachO.h"

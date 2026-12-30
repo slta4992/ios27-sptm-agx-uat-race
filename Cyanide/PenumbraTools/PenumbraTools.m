@@ -1,6 +1,6 @@
 //
 //  PenumbraTools.m
-//  PenumbraTools tools — backend for the extra panel.
+//  Penumbra tools — backend for the extra panel.
 //
 
 #import "PenumbraTools.h"

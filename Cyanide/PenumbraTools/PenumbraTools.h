@@ -1,6 +1,6 @@
 //
 //  PenumbraTools.h
-//  PenumbraTools tools — backend for the extra panel.
+//  Penumbra tools — backend for the extra panel.
 //
 //  Everything here works inside the app (no shell): the kernel primitive the
 //  app already has is used only for filesystem reach, and each feature says

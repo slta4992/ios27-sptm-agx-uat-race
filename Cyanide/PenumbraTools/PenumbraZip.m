@@ -1,6 +1,6 @@
 //
 //  PenumbraZip.m
-//  PenumbraTools tools — ZIP writer/reader built on zlib.
+//  Penumbra tools — ZIP writer/reader built on zlib.
 //
 
 #import "PenumbraZip.h"

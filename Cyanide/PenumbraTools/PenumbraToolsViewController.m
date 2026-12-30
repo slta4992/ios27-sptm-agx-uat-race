@@ -1,6 +1,6 @@
 //
 //  PenumbraToolsViewController.m
-//  PenumbraTools tools — the extra panel screen.
+//  Penumbra tools — the extra panel screen.
 //
 
 #import "PenumbraToolsViewController.h"

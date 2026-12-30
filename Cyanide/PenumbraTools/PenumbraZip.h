@@ -1,6 +1,6 @@
 //
 //  PenumbraZip.h
-//  PenumbraTools tools — self-contained ZIP writer/reader (no zip64, no external libs
+//  Penumbra tools — self-contained ZIP writer/reader (no zip64, no external libs
 //  beyond zlib, which the app already links).
 //
 //  Used by the IPA repack pipeline and by the container backup/restore tool so

@@ -1,6 +1,6 @@
 //
 //  PenumbraMachO.h
-//  PenumbraTools tools — Mach-O helpers for the repack pipeline.
+//  Penumbra tools — Mach-O helpers for the repack pipeline.
 //
 //  Only thin arm64 / arm64e images are handled (that is what iOS apps ship).
 //  Injection writes an extra LC_LOAD_DYLIB into the header padding that Xcode
