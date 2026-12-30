@@ -14,3 +14,13 @@ session-memory tweak injection and runtime entitlement patching (no verified cs_
 Item 10 changed: user asked to leave every name/signature/dylib carrying his handle untouched, so no renames.
 Arabic pack: 1394 → 1464 entries (tool descriptions, alerts, cache cleaner, thermal, dock, switcher).
 Not device-tested (no iOS hardware here).
+
+## 2026-12-30 — round57: identifiers/credits restored to original owners
+- Bundle id back to `com.sociart.penumbra` (+ `.controls`); URL scheme + keychain/queue domains restored.
+- `kexploit_sal4992.{h,m}` → `kexploit_opa334.{h,m}`; all symbols back to `kexploit_opa334*`.
+- `Cyanide/Sal4992/` → `Cyanide/PenumbraTools/`; classes `PenumbraTools`, `PenumbraZip`,
+  `PenumbraMachO`, `PenumbraToolsViewController`; C entry `penumbra_tools_make_view_controller`;
+  UserDefaults keys `PenumbraTools*`; work dir `Documents/PenumbraTools`; toolbox id `tools`.
+- Arabic pack + source json author strings → `@_kolbicz`, `@MinePlayer16`, `rooootdev`, `kolbicz`.
+- About → Twitter link back to `twitter.com/_kolbicz`.
+- Credit only: `sal4992` (Telegram) added to README.upstream.md credits, README.md, About row.
