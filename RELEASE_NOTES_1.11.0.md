@@ -8,7 +8,7 @@ A new **Lara** section with tools ported from lara, a more capable File Browser,
 
 ## New
 
-- **Lara** (Settings → Lara). Tools ported from [lara](https://github.com/rooootdev/lara) by sal4992, with his permission, rebuilt on Cyanide's own kernel access and SpringBoard calls:
+- **Lara** (Settings → Lara). Tools ported from [lara](https://github.com/rooootdev/lara) by rooootdev, with his permission, rebuilt on Cyanide's own kernel access and SpringBoard calls:
   - **Performance HUD:** Apple's frame-rate and GPU overlay, in ten modes (Basic, Full, Power, GPU Time and more).
   - **Debug Overlay:** Apple's internal UIKit inspector, opened by double-tapping the status bar. Until the next respring.
   - **Upside Down:** the Home Screen and Lock Screen can rotate to portrait upside down. Until the next respring.

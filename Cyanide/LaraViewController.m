@@ -2,7 +2,7 @@
 //  LaraViewController.m
 //  Cyanide
 //
-//  Settings → Lara: tools ported from lara by sal4992
+//  Settings → Lara: tools ported from lara by rooootdev
 //  (https://github.com/rooootdev/lara), with his permission. The SpringBoard
 //  work lives in tweaks/lara_tools.m; this screen only drives it.
 //

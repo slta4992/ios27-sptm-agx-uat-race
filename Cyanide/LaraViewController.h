@@ -2,7 +2,7 @@
 //  LaraViewController.h
 //  Cyanide
 //
-//  Settings → Lara: tools ported from lara by sal4992
+//  Settings → Lara: tools ported from lara by rooootdev
 //  (https://github.com/rooootdev/lara), with his permission.
 //
 

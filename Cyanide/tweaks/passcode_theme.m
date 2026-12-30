@@ -18,7 +18,7 @@
 
 #import "../LogTextView.h"
 #import "../SBLArchiveExtractor.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 #import "../kexploit/persistence.h"
 #import "../kexploit/vnode.h"
 #import "../utils/sandbox.h"

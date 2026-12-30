@@ -8,6 +8,7 @@
 #import "AppDelegate.h"
 #import "SceneDelegate.h"
 #import "SettingsViewController.h"
+#import "Sal4992/SalTools.h"
 #import "TaskRop/Exception.h"   // round 21: excport lifecycle gate
 #import "DSKeepAlive.h"
 #import "tweaks/darksword_layout.h"
@@ -63,6 +64,13 @@ static dispatch_source_t g_sigterm_source;
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     cyanide_launch_trace("didFinishLaunching: entry");
+    // Launch-loop guard: records this launch and blocks auto-activation when the
+    // previous ones died inside two minutes (see Sal4992 → Safety).
+    [SalTools crashGuardRegisterLaunch];
+    if ([SalTools crashGuardLoopDetected]) {
+        [SalTools setCrashGuardBlocked:YES];
+        cyanide_launch_trace("launch loop detected: auto-activate blocked");
+    }
     [self logBootIdentity];
     settings_register_defaults();
     darksword_layout_prepare_device_info();   // UIKit, so here on main

@@ -49,8 +49,8 @@ SDK=iphoneos ARCHS=arm64e ./build.sh
 
 Output: `build/Penumbra-<version>.ipa` (arm64e, unsigned — sign it yourself).
 
-Bundle identifier: `com.sal4992.penumbra` (extension:
-`com.sal4992.penumbra.controls`).
+Bundle identifier: `com.sociart.penumbra` (extension:
+`com.sociart.penumbra.controls`).
 
 ## Layout
 

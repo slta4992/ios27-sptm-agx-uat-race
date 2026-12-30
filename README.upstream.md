@@ -106,7 +106,7 @@ the Cache Cleaner deletes what you select.
 
 ### Settings → Lara
 
-Ideas from [lara](https://github.com/rooootdev/lara) by sal4992, ported with
+Ideas from [lara](https://github.com/rooootdev/lara) by rooootdev, ported with
 his permission.
 
 | Tool | What it does |

@@ -15,7 +15,7 @@
 #import "../TaskRop/RemoteCall.h"
 #import "../TaskRop/VM.h"
 #import "../kexploit/kutils.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 #import "../utils/process.h"
 #import <fcntl.h>
 #import <sys/mman.h>

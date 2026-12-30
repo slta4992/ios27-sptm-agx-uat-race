@@ -10,13 +10,13 @@
 #import <sys/stat.h>
 
 #import "sandbox.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 #import "../kexploit/krw.h"
 #import "../kexploit/kutils.h"
 #import "../kexploit/vnode.h"
 #import "../kexploit/offsets.h"
 #import "../research/sandbox_research.h"
-#import "../kexploit/kexploit_sal4992.h"
+#import "../kexploit/kexploit_opa334.h"
 
 
 // The original idea is from https://x.com/CrazyMind90/status/2040484080622465056
