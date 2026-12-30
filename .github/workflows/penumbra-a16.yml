@@ -4,7 +4,7 @@ on:
     branches: [ci-build]
 jobs:
   build:
-    runs-on: macos-26-intel
+    runs-on: macos-26
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
