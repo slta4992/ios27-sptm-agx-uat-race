@@ -1,0 +1,13 @@
+name: probe
+on:
+  push:
+    branches: [probe]
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo linux-ok && uname -a
+  mac:
+    runs-on: macos-15
+    steps:
+      - run: echo mac-ok && xcodebuild -version
