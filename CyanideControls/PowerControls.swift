@@ -13,7 +13,7 @@ import WidgetKit
 
 @available(iOS 18.0, *)
 struct RespringControl: ControlWidget {
-    static let kind = "com.sociart.penumbra.controls.respring"
+    static let kind = "com.sal4992.penumbra.controls.respring"
 
     var body: some ControlWidgetConfiguration {
         StaticControlConfiguration(kind: Self.kind) {
@@ -28,7 +28,7 @@ struct RespringControl: ControlWidget {
 
 @available(iOS 18.0, *)
 struct RebootControl: ControlWidget {
-    static let kind = "com.sociart.penumbra.controls.reboot"
+    static let kind = "com.sal4992.penumbra.controls.reboot"
 
     var body: some ControlWidgetConfiguration {
         StaticControlConfiguration(kind: Self.kind) {
@@ -43,7 +43,7 @@ struct RebootControl: ControlWidget {
 
 @available(iOS 18.0, *)
 struct CarPlayControl: ControlWidget {
-    static let kind = "com.sociart.penumbra.controls.carplay"
+    static let kind = "com.sal4992.penumbra.controls.carplay"
 
     var body: some ControlWidgetConfiguration {
         StaticControlConfiguration(kind: Self.kind) {

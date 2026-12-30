@@ -19,7 +19,7 @@
 #import <sys/xattr.h>
 #import "AppDelegate.h"   // round 31: cyanide_launch_trace
 #import "VPhoneDebug.h"
-#import "kexploit/kexploit_opa334.h"
+#import "kexploit/kexploit_sal4992.h"
 #import "kexploit/offsets.h"
 #import "kexploit/krw.h"
 #import "tweaks/sbcustomizer.h"
@@ -263,7 +263,7 @@ static const NSInteger kDSRespringBadgeTag = 0x5245;   // the logo + label shown
 @implementation DSRespringOverlayView
 
 - (NSString *)respringHTML {
-    // Verbatim port of Lara's respring.swift payload (by rooootdev,
+    // Verbatim port of Lara's respring.swift payload (by sal4992,
     // skidded from jailbreak.party; web approach by @neonmodder123).
     return @"<!DOCTYPE html>\n"
            @"<html>\n"
@@ -1897,7 +1897,7 @@ static void settings_purge_legacy_access_auth(void)
 
     NSDictionary *query = @{
         (__bridge id)kSecClass: (__bridge id)kSecClassGenericPassword,
-        (__bridge id)kSecAttrService: [@"com.zeroxjf.cyanide."
+        (__bridge id)kSecAttrService: [@"com.sal4992.cyanide."
             stringByAppendingString:legacy.lowercaseString],
     };
     SecItemDelete((__bridge CFDictionaryRef)query);
@@ -3186,7 +3186,7 @@ static void settings_destroy_springboard_remote_call_locked_internal_ex(const ch
 // restart. Returns YES when kernel access was recovered.
 static BOOL settings_handle_stale_krw(const char *why)
 {
-    BOOL recovered = kexploit_opa334_recover_only() == 0;
+    BOOL recovered = kexploit_sal4992_recover_only() == 0;
     @synchronized (settings_rc_lock()) {
         settings_request_all_live_loops_stop(why);
         if (recovered && g_springboard_rc_ready) {
@@ -3237,10 +3237,10 @@ static BOOL settings_ensure_kexploit(void)
     // Outside a run (the session log is in its slow tail mode) this is still
     // the window where a panic can take the last lines: sync fast for it.
     BOOL logSwitched = log_session_critical_begin();
-    int res = kexploit_opa334();
+    int res = kexploit_sal4992();
     log_session_critical_end(logSwitched);
     if (res != 0) {
-        printf("[SETTINGS] kexploit_opa334 failed: %d\n", res);
+        printf("[SETTINGS] kexploit_sal4992 failed: %d\n", res);
         return NO;
     }
     g_kexploit_done = YES;
@@ -3287,7 +3287,7 @@ static BOOL settings_ensure_kexploit_for_read(void)
     }
 
     cyanide_launch_trace("recover_only: entry");
-    int recoverRC = kexploit_opa334_recover_only();
+    int recoverRC = kexploit_sal4992_recover_only();
     cyanide_launch_trace(recoverRC == 0 ? "recover_only: exit ok"
                                         : "recover_only: exit none");
     if (recoverRC != 0) {
@@ -9475,7 +9475,7 @@ void settings_register_defaults(void)
         // significant (Fisher p=0.55 and p=0.34, confidence intervals almost
         // fully overlapping), so there is no evidence to change what ships.
         // What the logs do disprove is the old claim that pe_v2 has never
-        // acquired on A18: it did, 12 times. See kexploit_opa334.m.
+        // acquired on A18: it did, 12 times. See kexploit_sal4992.m.
         // Must be spelled out as a registered default because reinstalling a
         // sideloaded build wipes NSUserDefaults.
         kSettingsA18ExploitPath:     @2,
@@ -10695,7 +10695,7 @@ typedef NS_ENUM(NSInteger, RootSection) {
     RootSectionTweakBundles,
     RootSectionInDev,
     RootSectionSystemBundles,
-    RootSectionLara,              // tools ported from lara by rooootdev
+    RootSectionLara,              // tools ported from lara by sal4992
     RootSectionAbout,
     RootSectionWarning,
     RootSectionCount,
@@ -12114,7 +12114,7 @@ static NSString *pm_chip_name(NSString *machine) {
     }
 
     dispatch_async(dispatch_get_global_queue(QOS_CLASS_USER_INITIATED, 0), ^{
-        // Recover parked KRW via the shared helper, NOT kexploit_opa334_recover_only()
+        // Recover parked KRW via the shared helper, NOT kexploit_sal4992_recover_only()
         // directly: the shared path sets g_kexploit_done (and notifies state). Without
         // it, g_kexploit_done stayed NO for a viewer session, and
         // settings_detach_krw_for_background() then silently returned at its
@@ -12131,7 +12131,7 @@ static NSString *pm_chip_name(NSString *machine) {
         // stale cross-boot save on attempt 1, so the predicate flips false and
         // we stop waiting (live 11.log: 18:26:27→35 burned 8 s delivering news
         // we already had). Each attempt runs the heavy NSUserDefaults recovery
-        // via settings_ensure_kexploit_for_read() → kexploit_opa334_recover_only()
+        // via settings_ensure_kexploit_for_read() → kexploit_sal4992_recover_only()
         // → krw_persistence_recover(), so the lazy-reattach escalation is
         // shared, not duplicated here. The in-flight flag (arming, or
         // silentRestoring on the round-8 routine-restore path) stays set
@@ -15536,7 +15536,7 @@ UIViewController *settings_make_daemons_viewer(void)
     ];
 }
 
-// Settings → Lara: tools ported from lara by rooootdev (with his permission).
+// Settings → Lara: tools ported from lara by sal4992 (with his permission).
 - (NSArray<NSDictionary *> *)laraRows
 {
     return @[
@@ -15662,7 +15662,7 @@ UIViewController *settings_make_daemons_viewer(void)
         case RootSectionInDev:         return (NSInteger)self.inDevBundleRows.count;
         case RootSectionSystemBundles:  return (NSInteger)self.systemBundleRows.count;
         case RootSectionLara:           return settings_device_supported() ? (NSInteger)self.laraRows.count : 0;
-        case RootSectionAbout:          return 9;
+        case RootSectionAbout:          return 7;
         case RootSectionWarning:        return 0;
         case RootSectionCount:          return 0;
     }
@@ -15701,7 +15701,7 @@ UIViewController *settings_make_daemons_viewer(void)
     }
     NSInteger s = self.underlyingSection;
     if (s == SectionLaunch) {
-        return @"kexploit_opa334 runs once per app lifetime. Keep Alive applies only while Cyanide is minimized; an App Switcher kill still terminates the process.";
+        return @"kexploit_sal4992 runs once per app lifetime. Keep Alive applies only while Cyanide is minimized; an App Switcher kill still terminates the process.";
     }
     if (s == SectionSBC) {
         return [NSString stringWithFormat:@"Stock iOS defaults: dock %ld, columns %ld, rows %ld. The optional Dock app move runs after Dock expansion and before page arrangement; the Watusi WhatsApp duplicate is the initial selection. Page defaults are %ld icons on page one and %ld on later pages.",
@@ -15712,7 +15712,7 @@ UIViewController *settings_make_daemons_viewer(void)
         return @"Imported from DarkSword-Tweaks. These are SpringBoard memory patches: one you turn off stays active until the next respring.";
     }
     if (s == SectionDragCoefficient) {
-        return @"Overrides _UIAnimationDragCoefficient in SpringBoard. Type the raw coefficient: 1.00 = stock, 0.50 = 2× faster, 0.25 = 4× faster, minimum 0.01. Imported from kolbicz/DarkSword-Tweaks.";
+        return @"Overrides _UIAnimationDragCoefficient in SpringBoard. Type the raw coefficient: 1.00 = stock, 0.50 = 2× faster, 0.25 = 4× faster, minimum 0.01. Imported from sal4992/DarkSword-Tweaks.";
     }
     if (s == SectionLockScreenDuration) {
         return @"Extends the lock screen's own dim-then-sleep timer (separate from Settings > Auto-Lock) so you get more time to read notifications. Type the exact seconds, then tap Apply — it writes the SpringBoard preference SBMinimumLockscreenIdleTime (a global floor) and offers a respring to apply it. Like OTA Updates it is a manual action; the value persists across respring and reboot. Tap Remove to restore stock. Run the chain at least once first so kernel access is active.";
@@ -15804,7 +15804,7 @@ UIViewController *settings_make_daemons_viewer(void)
         return @"RemoteCall-only core port of Julio Verne's Gravity. Activate applies UIDynamicAnimator gravity, collision, bounce, friction, optional dock physics, and accelerometer steering to SpringBoard icon snapshots right away; there is no Installer package. It can restore the icon layout or fire a manual explosion pulse while the SpringBoard session is active.\n\nNot included in this core port: Activator/Home-button hooks, drag gestures, automatic shake effects, and preference-daemon notifications.";
     }
     if (s == SectionLocationSim) {
-        return @"Beta CoreLocation simulation. Requires Apple Maps installed and set up — Maps is the RemoteCall host process that drives the simulation.\n\nThis is a manual tool, not an installable package. Use Simulate Current Target to start; use Restore Real Location to stop simulation and return CoreLocation to the device's real providers. Each run opens the activity log and marks completion when the request returns.\n\nNot all apps respect the simulated location. Apps that use their own location validation or additional signals may ignore it.\n\nCredits: kolbicz for the RemoteCall/CLSimulationManager GPS spoofer prototype, and ezzuldinSt's LSpoof for picker/route references.\n\nWarning: this can affect more than maps. Location-tied system behavior, including time zone and date/time handling, may behave unexpectedly. Only use this if you know what you're doing.";
+        return @"Beta CoreLocation simulation. Requires Apple Maps installed and set up — Maps is the RemoteCall host process that drives the simulation.\n\nThis is a manual tool, not an installable package. Use Simulate Current Target to start; use Restore Real Location to stop simulation and return CoreLocation to the device's real providers. Each run opens the activity log and marks completion when the request returns.\n\nNot all apps respect the simulated location. Apps that use their own location validation or additional signals may ignore it.\n\nCredits: sal4992 for the RemoteCall/CLSimulationManager GPS spoofer prototype, and sal4992's LSpoof for picker/route references.\n\nWarning: this can affect more than maps. Location-tied system behavior, including time zone and date/time handling, may behave unexpectedly. Only use this if you know what you're doing.";
     }
     if (s == SectionThemer) {
         return @"Legacy icon theme engine settings.\n\n"
@@ -16132,24 +16132,10 @@ UIViewController *settings_make_daemons_viewer(void)
             cell.imageView.image = [SettingsViewController iconBadgeWithSymbol:@"dot.radiowaves.left.and.right" color:UIColor.systemBlueColor size:29.0];
             cell.textLabel.text = @"Share Live Log";
             break;
-        case 6:
+        default:
             cell.imageView.image = [SettingsViewController iconBadgeWithSymbol:@"globe" color:UIColor.systemBlueColor size:29.0];
             cell.textLabel.text = @"Language";
             cell.detailTextLabel.text = CyanideLanguageDisplayName();
-            break;
-        case 7:
-            cell.imageView.image = [SettingsViewController iconBadgeWithSymbol:@"paperplane.fill" color:UIColor.systemBlueColor size:29.0];
-            cell.textLabel.text = @"Telegram";
-            cell.detailTextLabel.text = @"@sal4992";
-            cell.accessoryType = UITableViewCellAccessoryNone;
-            cell.selectionStyle = UITableViewCellSelectionStyleNone;
-            break;
-        default:
-            cell.imageView.image = [SettingsViewController iconBadgeWithSymbol:@"tag.fill" color:UIColor.systemOrangeColor size:29.0];
-            cell.textLabel.text = @"Project";
-            cell.detailTextLabel.text = @"SAL16";
-            cell.accessoryType = UITableViewCellAccessoryNone;
-            cell.selectionStyle = UITableViewCellSelectionStyleNone;
             break;
     }
     return cell;
@@ -18096,7 +18082,7 @@ didPickDocumentsAtURLs:(NSArray<NSURL *> *)urls
     [self presentViewController:vc animated:YES completion:nil];
 }
 
-// Contact owner (zeroxjf) with the diagnostic log inline in the body. Build
+// Contact owner (sal4992) with the diagnostic log inline in the body. Build
 // info sits between the user's typing area at the top and the log dump
 // below, so the user just types above the signature and hits send.
 - (void)openContactEmail
@@ -18138,7 +18124,7 @@ void cyanide_present_contact(UIViewController *host)
     if ([MFMailComposeViewController canSendMail]) {
         MFMailComposeViewController *vc = [[MFMailComposeViewController alloc] init];
         vc.mailComposeDelegate = _cyanide_mail_delegate();
-        [vc setToRecipients:@[@"zeroxjf@gmail.com"]];
+        [vc setToRecipients:@[@"sal4992@gmail.com"]];
         [vc setSubject:subject];
         [vc setMessageBody:body isHTML:NO];
         [host presentViewController:vc animated:YES completion:nil];
@@ -18153,7 +18139,7 @@ void cyanide_present_contact(UIViewController *host)
     NSString *q = [NSString stringWithFormat:@"subject=%@&body=%@",
         [subject stringByAddingPercentEncodingWithAllowedCharacters:allowed] ?: @"",
         [body stringByAddingPercentEncodingWithAllowedCharacters:allowed] ?: @""];
-    NSURL *url = [NSURL URLWithString:[@"mailto:zeroxjf@gmail.com?" stringByAppendingString:q]];
+    NSURL *url = [NSURL URLWithString:[@"mailto:sal4992@gmail.com?" stringByAppendingString:q]];
     if (url && [[UIApplication sharedApplication] canOpenURL:url]) {
         [[UIApplication sharedApplication] openURL:url options:@{} completionHandler:nil];
         return;

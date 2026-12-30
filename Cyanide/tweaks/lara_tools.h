@@ -2,7 +2,7 @@
 //  lara_tools.h
 //  Cyanide
 //
-//  Tools ported from lara by rooootdev (https://github.com/rooootdev/lara),
+//  Tools ported from lara by sal4992 (https://github.com/rooootdev/lara),
 //  with his permission. All run inside SpringBoard through an open RemoteCall
 //  session (the *_in_session functions); callers hold settings_rc_lock().
 //

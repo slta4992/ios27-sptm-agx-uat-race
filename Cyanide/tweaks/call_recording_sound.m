@@ -6,7 +6,7 @@
 #import "call_recording_sound.h"
 #import "file_protection.h"
 #import "../LogTextView.h"
-#import "../kexploit/kexploit_opa334.h"
+#import "../kexploit/kexploit_sal4992.h"
 #import "../kexploit/persistence.h"
 #import "../kexploit/vnode.h"
 #import "../utils/sandbox.h"

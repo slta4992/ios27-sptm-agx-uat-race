@@ -48,7 +48,7 @@ static dispatch_queue_t g_repo_queue = nil;
 static uint64_t g_repo_generation = 1;
 
 static dispatch_queue_t repotweaks_create_js_queue_locked(void) {
-    NSString *label = [NSString stringWithFormat:@"com.zeroxjf.cyanide.repotweaks.js.%llu",
+    NSString *label = [NSString stringWithFormat:@"com.sal4992.cyanide.repotweaks.js.%llu",
                        (unsigned long long)g_repo_generation];
     dispatch_queue_t q = dispatch_queue_create(label.UTF8String, DISPATCH_QUEUE_SERIAL);
     dispatch_queue_set_specific(q, &g_repo_queue_key, &g_repo_queue_key, NULL);

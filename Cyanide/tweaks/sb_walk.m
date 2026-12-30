@@ -42,7 +42,7 @@ static uint64_t sw_safe_msg(bool onMain, uint64_t obj, const char *selname,
 }
 
 #define CY_VPHONE_BRIDGE_MAGIC 0x43595342u
-#define CY_VPHONE_BRIDGE_SOCK "/private/var/mobile/Library/Caches/com.zeroxjf.cyanide.vphone-springboard.sock"
+#define CY_VPHONE_BRIDGE_SOCK "/private/var/mobile/Library/Caches/com.sal4992.cyanide.vphone-springboard.sock"
 
 typedef struct __attribute__((packed)) {
     uint32_t magic;

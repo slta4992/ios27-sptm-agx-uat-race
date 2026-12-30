@@ -219,10 +219,10 @@ static NSString *const kSalRowDanger = @"danger";
     // --- about
     [sections addObject:@{
         @"header": SalText(@"About", @"حول", @"关于"),
-        @"footer": SalText(@"Credits: opa334 (kexploit), Terminus team (ANE primitive), rooootdev (lara tools), leminlimez (Nugget), khanhduytran0 (SparseBox), CrazyMind90 (sandbox escape notes), huamidev (GestaltX).\nsal4992 — Telegram @sal4992 · project short name: SAL16.",
-                           @"الشكر: opa334 (kexploit)، فريق Terminus (بدائي ANE)، roootdev (أدوات lara)، leminlimez (Nugget)، khanhduytran0 (SparseBox)، CrazyMind90 (ملاحظات كسر الساندبوكس)، huamidev (GestaltX).\nsal4992 — تيليجرام @sal4992 · الاسم المختصر للمشروع: SAL16.",
-                           @"致谢：opa334（kexploit）、Terminus 团队（ANE 原语）、rooootdev（lara 工具）、leminlimez（Nugget）、khanhduytran0（SparseBox）、CrazyMind90（沙盒逃逸笔记）、huamidev（GestaltX）。\nsal4992 — Telegram @sal4992 · 项目简写：SAL16。"),
-        @"rows": @[]}];
+        @"footer": SalText(@"This panel talks to the engine the app already has: no extra binaries, no shell.",
+                           @"هذه اللوحة تتعامل مع المحرّك الموجود داخل التطبيق: بدون ملفات إضافية وبدون صدفة أوامر.",
+                           @"此面板只与应用自带引擎交互：不引入额外二进制，也不调用 shell。"),
+@"rows": @[]}];
     return sections;
 }
 

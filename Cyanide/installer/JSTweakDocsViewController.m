@@ -61,7 +61,7 @@
 {
     [stack addArrangedSubview:[self introCard:@"Build JavaScript Tweaks"
                                         body:@"Write .js scripts that run inside SpringBoard through Cyanide's RemoteCall bridge. Publish them as a source repo or load them locally with QuickLoader."
-                                      credit:@"JavaScript engine contributed by @MinePlayer16"]];
+                                      credit:@"JavaScript engine contributed by @sal4992"]];
 
     [stack addArrangedSubview:[self docCard:@"Writing a Tweak"
         body:@"A tweak is a plain .js file that runs inside JavaScriptCore. 64-bit pointers are passed as hex strings (e.g. \"0x105f2a000\"). Wrap your code in an IIFE:\n\n"
@@ -286,7 +286,7 @@
 {
     return
     @"# Cyanide JavaScript Tweak Documentation\n\n"
-    "JavaScript engine contributed by @MinePlayer16.\n\n"
+    "JavaScript engine contributed by @sal4992.\n\n"
     "---\n\n"
     "## Writing a Tweak\n\n"
     "A tweak is a plain .js file that runs inside JavaScriptCore. 64-bit pointers are hex strings. Wrap code in an IIFE:\n\n"

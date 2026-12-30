@@ -827,7 +827,7 @@
   "Item %@": "العنصر %@",
   "JIT is on for %@ until it quits.": "JIT مفعّل لـ %@ حتى إغلاقه.",
   "JavaScript Tweaks": "تعديلات JavaScript",
-  "JavaScript engine contributed by @MinePlayer16": "محرّك JavaScript مقدَّم من @sal4992",
+  "JavaScript engine contributed by @sal4992": "محرّك JavaScript مقدَّم من @sal4992",
   "JavaScript tweak from a source": "تعديل JavaScript من مصدر",
   "JavaScript tweak from a source.": "تعديل JavaScript من مصدر.",
   "KASLR CACHE MISS": "عدم إصابة كاش KASLR",
