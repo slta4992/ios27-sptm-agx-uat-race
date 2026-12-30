@@ -1198,7 +1198,11 @@ static const double kQuietMinPhase = 0.35;   // a phase stays readable at least 
     UITabBarController *tab = (UITabBarController *)self.penumbraLegacyRoot;
     if (![tab isKindOfClass:UITabBarController.class] || tab.viewControllers.count == 0) return;
     self.didSelectInitialTab = YES;
-    tab.selectedIndex = 0; // Home tab (tab 0)
+    // The legacy tab UI is detached from the window (the SwiftUI home panel is
+    // the active root), so forcing selectedIndex here makes UIKit start a
+    // transition between controllers that have no parent -> assertion ->
+    // NSException -> abort on every launch. selectedIndex already defaults to
+    // 0, so there is nothing to select.
 }
 
 
