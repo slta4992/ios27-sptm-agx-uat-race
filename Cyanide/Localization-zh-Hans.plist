@@ -82,23 +82,69 @@
 			<key>template</key>
 			<string>待处理：$1 项</string>
 		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Device: (.+) \((.+)\)$</string>
+			<key>template</key>
+			<string>设备：$1 ($2)</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^System: iOS (.+)$</string>
+			<key>template</key>
+			<string>系统：iOS $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Window: (.+)$</string>
+			<key>template</key>
+			<string>漏洞窗口：$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Exact profile: (.+)$</string>
+			<key>template</key>
+			<string>精确 profile：$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^matched (.+) / (.+)$</string>
+			<key>template</key>
+			<string>命中 $1 / $2</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Kernel R/W: (.+)$</string>
+			<key>template</key>
+			<string>内核 R/W：$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^kernel_base: (.+)$</string>
+			<key>template</key>
+			<string>kernel_base：$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^kernel_slide: (.+)$</string>
+			<key>template</key>
+			<string>kernel_slide：$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Backend: (.+)$</string>
+			<key>template</key>
+			<string>后端：$1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Auto-activate: (.+)$</string>
+			<key>template</key>
+			<string>自动激活：$1</string>
+		</dict>
 	</array>
 	<key>strings</key>
 	<dict>
-		<key>Invalid request.</key>
-		<string>无效的请求。</string>
-		<key>Another Location Services request came first.</key>
-		<string>另一个定位服务请求先到达。</string>
-		<key>A newer Location Services request replaced this one.</key>
-		<string>此请求已被更新的定位服务请求取代。</string>
-		<key>The Location Services request was superseded before it finished.</key>
-		<string>定位服务请求在完成前已被取代。</string>
-		<key>The Location Services retry was superseded before it finished.</key>
-		<string>定位服务重试在完成前已被取代。</string>
-		<key>Location Services request cancelled: kernel access was not acquired.</key>
-		<string>定位服务请求已取消：未获得内核访问。</string>
-		<key>Cyanide has no saved kernel access (for example after a restart). Open Cyanide and run it once, then try again.</key>
-		<string>Cyanide 没有已保存的内核访问（例如重启后）。请打开 Cyanide 运行一次，然后重试。</string>
 		<key>(no information)</key>
 		<string>（无信息）</string>
 		<key>12h time</key>
@@ -109,6 +155,10 @@
 		<string>三应用限制</string>
 		<key>@_kolbicz</key>
 		<string>@_kolbicz</string>
+		<key>A newer Location Services request replaced this one.</key>
+		<string>此请求已被更新的定位服务请求取代。</string>
+		<key>A12/A13 can reach a full jailbreak with Momentarius; A14+ is limited to user-space injection.</key>
+		<string>A12/A13 可配合 Momentarius 实现完整越狱；A14+ 仅限用户空间注入。</string>
 		<key>A18 bounded search</key>
 		<string>A18 有界搜索</string>
 		<key>A18 exploit path</key>
@@ -133,10 +183,10 @@
 		<string>活动</string>
 		<key>Add</key>
 		<string>添加</string>
-		<key>Add a Source</key>
-		<string>添加软件源</string>
 		<key>Add Source</key>
 		<string>添加源</string>
+		<key>Add a Source</key>
+		<string>添加软件源</string>
 		<key>Add to Cache Cleaner?</key>
 		<string>添加到缓存清理？</string>
 		<key>Add to Favorites</key>
@@ -155,6 +205,8 @@
 		<string>另一个 Cyanide 操作正在运行。请稍后再试。</string>
 		<key>Another Cyanide action is still running. Try again in a moment.</key>
 		<string>另一个 Cyanide 操作仍在运行。请稍后再试。</string>
+		<key>Another Location Services request came first.</key>
+		<string>另一个定位服务请求先到达。</string>
 		<key>Another action is already running. Try again when it has finished.</key>
 		<string>另一个操作正在运行。请等待其完成后再试。</string>
 		<key>Another action is running. Try again in a moment.</key>
@@ -249,10 +301,10 @@
 		<string>检查更新</string>
 		<key>Checking Crash Logs</key>
 		<string>正在检查崩溃日志…</string>
-		<key>Checking for Updates…</key>
-		<string>正在检查更新…</string>
 		<key>Checking Running Apps</key>
 		<string>正在检查运行中的应用…</string>
+		<key>Checking for Updates…</key>
+		<string>正在检查更新…</string>
 		<key>Choose Position…</key>
 		<string>选择位置…</string>
 		<key>Choose Video…</key>
@@ -315,18 +367,14 @@
 		<string>当前（有未保存更改）</string>
 		<key>Cut</key>
 		<string>剪切</string>
-		<key>Data</key>
-		<string>数据</string>
-		<key>Deactivation pending</key>
-		<string>等待停用</string>
-		<key>Delete Backups</key>
-		<string>删除备份</string>
-		<key>Delete?</key>
-		<string>删除？</string>
+		<key>Cyanide has no saved kernel access (for example after a restart). Open Cyanide and run it once, then try again.</key>
+		<string>Cyanide 没有已保存的内核访问（例如重启后）。请打开 Cyanide 运行一次，然后重试。</string>
 		<key>DISABLED</key>
 		<string>已停用</string>
 		<key>Daemon Manager</key>
 		<string>守护进程管理器</string>
+		<key>Data</key>
+		<string>数据</string>
 		<key>Date</key>
 		<string>日期</string>
 		<key>Date + weekday</key>
@@ -335,10 +383,16 @@
 		<string>停用</string>
 		<key>Deactivate Supervision</key>
 		<string>停用监管</string>
+		<key>Deactivation pending</key>
+		<string>等待停用</string>
 		<key>Debug Overlay</key>
 		<string>调试叠加层</string>
 		<key>Delete</key>
 		<string>删除</string>
+		<key>Delete Backups</key>
+		<string>删除备份</string>
+		<key>Delete?</key>
+		<string>删除？</string>
 		<key>Deselect All</key>
 		<string>取消全选</string>
 		<key>Device Artwork</key>
@@ -353,12 +407,12 @@
 		<string>已停用</string>
 		<key>Discard</key>
 		<string>放弃</string>
-		<key>Discard all pending activation / deactivation changes.</key>
-		<string>放弃所有待处理的启用和停用更改。</string>
 		<key>Discard Changes</key>
 		<string>放弃更改</string>
 		<key>Discard Changes?</key>
 		<string>放弃更改？</string>
+		<key>Discard all pending activation / deactivation changes.</key>
+		<string>放弃所有待处理的启用和停用更改。</string>
 		<key>Dock</key>
 		<string>程序坞</string>
 		<key>Dock app bundle ID</key>
@@ -495,12 +549,6 @@
 		<string>如何编写 Cyanide 调整</string>
 		<key>I Understand</key>
 		<string>我已了解</string>
-		<key>Import from Files…</key>
-		<string>从“文件”导入…</string>
-		<key>Install pending</key>
-		<string>等待安装</string>
-		<key>Install Running</key>
-		<string>正在安装</string>
 		<key>INSTALLED</key>
 		<string>已安装</string>
 		<key>Import Custom Theme…</key>
@@ -517,16 +565,24 @@
 		<string>导入主题文件夹…</string>
 		<key>Import failed.</key>
 		<string>导入失败。</string>
+		<key>Import from Files…</key>
+		<string>从“文件”导入…</string>
 		<key>In Development</key>
 		<string>开发中</string>
 		<key>Include Dock</key>
 		<string>包含程序坞</string>
 		<key>Install</key>
 		<string>安装</string>
+		<key>Install Running</key>
+		<string>正在安装</string>
+		<key>Install pending</key>
+		<string>等待安装</string>
 		<key>Installed</key>
 		<string>已安装</string>
 		<key>Invalid Value</key>
 		<string>值无效</string>
+		<key>Invalid request.</key>
+		<string>无效的请求。</string>
 		<key>JIT Enabler</key>
 		<string>JIT 启用器</string>
 		<key>Keep Current</key>
@@ -539,6 +595,8 @@
 		<string>无法获取内核访问。请运行链后重试。</string>
 		<key>Kernel access for the tools</key>
 		<string>为工具提供内核访问</string>
+		<key>Kernel access is already being armed. Please wait.</key>
+		<string>内核访问正在激活中，请稍候。</string>
 		<key>Kernel access is not active. Run the chain first.</key>
 		<string>内核访问未启用。请先运行链。</string>
 		<key>Kernel access isn't active. Run the chain first, then try again.</key>
@@ -575,12 +633,14 @@
 		<string>定位服务</string>
 		<key>Location Services Link</key>
 		<string>定位服务链接</string>
-		<key>Location Services links</key>
-		<string>定位服务链接</string>
 		<key>Location Services Off</key>
 		<string>定位服务已关闭</string>
 		<key>Location Services On</key>
 		<string>定位服务已开启</string>
+		<key>Location Services links</key>
+		<string>定位服务链接</string>
+		<key>Location Services request cancelled: kernel access was not acquired.</key>
+		<string>定位服务请求已取消：未获得内核访问。</string>
 		<key>Location Simulator</key>
 		<string>位置模拟器</string>
 		<key>Lock Screen Duration</key>
@@ -591,6 +651,8 @@
 		<string>主要城市…</string>
 		<key>Measuring Caches</key>
 		<string>正在计算缓存大小…</string>
+		<key>Missing the Terminus profile for %@ / %@. Add the matching kernelcache adaptation first.</key>
+		<string>缺少 %@ / %@ 的 Terminus profile，请先补充对应 kernelcache 适配。</string>
 		<key>MobileGestalt</key>
 		<string>MobileGestalt</string>
 		<key>Mode</key>
@@ -605,10 +667,6 @@
 		<string>多手表切换</string>
 		<key>Multi-watch switch</key>
 		<string>多手表切换</string>
-		<key>No longer pending</key>
-		<string>已不在队列中</string>
-		<key>No matching container was found for this app.</key>
-		<string>未找到与此应用匹配的容器。</string>
 		<key>NSBar</key>
 		<string>NSBar</string>
 		<key>Name</key>
@@ -621,8 +679,12 @@
 		<string>新建文件夹</string>
 		<key>NiceBar Lite</key>
 		<string>NiceBar Lite</string>
+		<key>No longer pending</key>
+		<string>已不在队列中</string>
 		<key>No matches.</key>
 		<string>没有匹配项。</string>
+		<key>No matching container was found for this app.</key>
+		<string>未找到与此应用匹配的容器。</string>
 		<key>Not Now</key>
 		<string>以后再说</string>
 		<key>Not Saved</key>
@@ -631,20 +693,22 @@
 		<string>不支持</string>
 		<key>Not a regular file.</key>
 		<string>不是普通文件。</string>
+		<key>Note: the semi-jailbreak does not bypass SPTM. It ends on reboot and must be re-armed.</key>
+		<string>说明：半越狱不绕过 SPTM，重启后失效，需重新激活。</string>
 		<key>OK</key>
 		<string>好</string>
-		<key>On Disk</key>
-		<string>磁盘上的版本</string>
-		<key>Open as Text / Hex / Info</key>
-		<string>以文本／十六进制／信息模式打开</string>
 		<key>OTA Updates</key>
 		<string>OTA 更新</string>
 		<key>Off</key>
 		<string>关</string>
 		<key>On</key>
 		<string>开</string>
+		<key>On Disk</key>
+		<string>磁盘上的版本</string>
 		<key>Open QuickLoader</key>
 		<string>打开 QuickLoader</string>
+		<key>Open as Text / Hex / Info</key>
+		<string>以文本／十六进制／信息模式打开</string>
 		<key>Original Backup</key>
 		<string>原始备份</string>
 		<key>Originals</key>
@@ -773,12 +837,12 @@
 		<string>运行漏洞利用</string>
 		<key>Run a local .js tweak file</key>
 		<string>运行本地 .js 调整文件</string>
-		<key>Save Changes?</key>
-		<string>保存更改？</string>
 		<key>SBCustomizer</key>
 		<string>SBCustomizer</string>
 		<key>Save</key>
 		<string>保存</string>
+		<key>Save Changes?</key>
+		<string>保存更改？</string>
 		<key>Save Not Verified</key>
 		<string>保存未验证</string>
 		<key>Saved originals</key>
@@ -801,8 +865,6 @@
 		<string>选择所有应用</string>
 		<key>Select Automatically</key>
 		<string>自动选择</string>
-		<key>Select by Hand</key>
-		<string>手动选择</string>
 		<key>Select Items to Clean</key>
 		<string>选择要清理的项目</string>
 		<key>Select Large Caches (50 MB+)</key>
@@ -811,6 +873,8 @@
 		<string>选择主题</string>
 		<key>Select Video</key>
 		<string>选择视频</string>
+		<key>Select by Hand</key>
+		<string>手动选择</string>
 		<key>Selected Dock app</key>
 		<string>已选程序坞应用</string>
 		<key>Selected Style</key>
@@ -921,6 +985,14 @@
 		<string>目标</string>
 		<key>Tendies Wallpapers</key>
 		<string>Tendies 壁纸</string>
+		<key>Terminus failed to initialise. Check the log for the KASLR / ANE stage.</key>
+		<string>Terminus 初始化失败，请查看日志确认 KASLR / ANE 阶段。</string>
+		<key>The KRW session did not pass verification.</key>
+		<string>KRW 会话未通过校验。</string>
+		<key>The Location Services request was superseded before it finished.</key>
+		<string>定位服务请求在完成前已被取代。</string>
+		<key>The Location Services retry was superseded before it finished.</key>
+		<string>定位服务重试在完成前已被取代。</string>
 		<key>The file could not be written.</key>
 		<string>无法写入文件。</string>
 		<key>The file was changed or replaced since you opened it. Overwrite it with your version?</key>
@@ -961,19 +1033,19 @@
 		<string>微调</string>
 		<key>Twitter</key>
 		<string>Twitter</string>
+		<key>UNSUPPORTED</key>
+		<string>不支持</string>
+		<key>UPDATE</key>
+		<string>更新</string>
 		<key>Unfinished Saves</key>
 		<string>未完成的保存</string>
 		<key>Unknown Source</key>
 		<string>未知源</string>
-		<key>UNSUPPORTED</key>
-		<string>不支持</string>
 		<key>Unsupported</key>
 		<string>不支持</string>
 		<key>Up to Date</key>
 		<string>已是最新版本</string>
 		<key>Update</key>
-		<string>更新</string>
-		<key>UPDATE</key>
 		<string>更新</string>
 		<key>Update Available</key>
 		<string>有可用更新</string>
@@ -1001,8 +1073,42 @@
 		<string>新功能</string>
 		<key>Working</key>
 		<string>正在处理</string>
+		<key>[*] Initialising the Terminus ANE kernel read/write primitive…</key>
+		<string>[*] 初始化 Terminus ANE 内核读写原语...</string>
+		<key>[+] Kernel R/W is already active.</key>
+		<string>[+] 内核 R/W 已处于激活状态。</string>
+		<key>[+] Kernel R/W is ready. Semi-jailbreak armed.</key>
+		<string>[+] 内核 R/W 已就绪，半越狱激活成功。</string>
+		<key>[+] Triggered the enabled user-space injection actions.</key>
+		<string>[+] 已触发已启用的用户空间注入动作。</string>
+		<key>[-] Arm kernel R/W before applying injections.</key>
+		<string>[-] 请先激活内核 R/W 再应用注入。</string>
+		<key>[-] Kernel R/W verification failed.</key>
+		<string>[-] 内核 R/W 验证失败。</string>
+		<key>[-] Kernel chain initialisation failed.</key>
+		<string>[-] 内核链初始化失败。</string>
+		<key>[-] No exact profile for this device + build.</key>
+		<string>[-] 未找到当前机型 + build 的精确 profile。</string>
+		<key>[-] System is outside the 27.0–27.2.1 window. Stopping.</key>
+		<string>[-] 系统不在 27.0–27.2.1 漏洞窗口内，终止。</string>
+		<key>active</key>
+		<string>已激活</string>
+		<key>iOS 27.3 and later fixed the ANE bug, so the semi-jailbreak cannot be armed.</key>
+		<string>iOS 27.3 及以上已修复 ANE 漏洞，无法激活半越狱。</string>
 		<key>iPad Dock</key>
 		<string>iPad 程序坞</string>
+		<key>idle</key>
+		<string>未激活</string>
+		<key>missing (no profile for this device / build)</key>
+		<string>未命中（该机型/build 暂不可用）</string>
+		<key>off</key>
+		<string>关</string>
+		<key>on</key>
+		<string>开</string>
+		<key>supported (27.0–27.2.1)</key>
+		<string>مدعوم (27.0–27.2.1)</string>
+		<key>unsupported (fixed in 27.3+)</key>
+		<string>不受支持（27.3+ 已修复）</string>
 		<key>watchOS Pairing Limit</key>
 		<string>watchOS 配对限制</string>
 		<key>watchOS limit</key>

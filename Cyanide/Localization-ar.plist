@@ -82,6 +82,66 @@
 			<key>template</key>
 			<string>معلّق: $1</string>
 		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Device: (.+) \((.+)\)$</string>
+			<key>template</key>
+			<string>الجهاز: $1 ($2)</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^System: iOS (.+)$</string>
+			<key>template</key>
+			<string>النظام: iOS $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Window: (.+)$</string>
+			<key>template</key>
+			<string>نافذة الثغرة: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Exact profile: (.+)$</string>
+			<key>template</key>
+			<string>البروفايل المطابق: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^matched (.+) / (.+)$</string>
+			<key>template</key>
+			<string>مطابق $1 / $2</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Kernel R/W: (.+)$</string>
+			<key>template</key>
+			<string>قراءة/كتابة الكيرنل: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^kernel_base: (.+)$</string>
+			<key>template</key>
+			<string>kernel_base: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^kernel_slide: (.+)$</string>
+			<key>template</key>
+			<string>kernel_slide: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Backend: (.+)$</string>
+			<key>template</key>
+			<string>المحرّك الخلفي: $1</string>
+		</dict>
+		<dict>
+			<key>pattern</key>
+			<string>^Auto-activate: (.+)$</string>
+			<key>template</key>
+			<string>التفعيل التلقائي: $1</string>
+		</dict>
 	</array>
 	<key>strings</key>
 	<dict>
@@ -99,6 +159,12 @@
 		<string>@_kolbicz</string>
 		<key>A Location Services change is already in progress.</key>
 		<string>هناك تغيير على خدمات الموقع قيد التنفيذ.</string>
+		<key>A SpringBoard/launchd injection deadlocked and the init watchdog aborted it cleanly. Cyanide is safe — but the stuck system-process thread cannot be recovered, so the device will very likely reboot on its own within ~2 minutes.
+
+Save anything open and restart the iPhone proactively; a controlled reboot beats the watchdog's. Then relaunch Cyanide (no new injection channels can open in this session).</key>
+		<string>توقف حقن SpringBoard/launchd بجمود (deadlock) وأجهضه حارس الإقلاع بشكل نظيف. Cyanide سليم — لكن الخيط العالق في عملية النظام ما يمكن إنقاذه، فالجهاز غالباً بيعيد التشغيل من نفسه خلال دقيقتين تقريباً. احفظ أي شي مفتوح وأعد تشغيل الآيفون بنفسك؛ إعادة تشغيل تحت سيطرتك أفضل. بعدها شغّل Cyanide من جديد (ما تنفتح قنوات حقن جديدة في هذه الجلسة).</string>
+		<key>A SpringBoard/launchd injection deadlocked and the init watchdog aborted it cleanly. Cyanide is safe — but the stuck system-process thread cannot be recovered, so the device will very likely reboot on its own within ~2 minutes. Save anything open and restart the iPhone proactively; a controlled reboot beats the watchdog's. Then relaunch Cyanide (no new injection channels can open in this session).</key>
+		<string>حدث تعليق (deadlock) في حقن SpringBoard/launchd وأوقفه مراقب الإقلاع بنظافة. Cyanide سليم — لكن خيط عملية النظام العالق لا يمكن استرجاعه، فالجهاز غالباً سيعيد التشغيل وحده خلال دقيقتين تقريباً. احفظ ما هو مفتوح وأعد تشغيل الآيفون بنفسك؛ إعادة تشغيل مضبوطة أفضل من إعادة تشغيل المراقب. ثم أعد فتح Cyanide (لا يمكن فتح قنوات حقن جديدة في هذه الجلسة).</string>
 		<key>A call into launchd did not complete. Try again.</key>
 		<string>لم يكتمل نداء launchd. أعد المحاولة.</string>
 		<key>A composite glyph is damaged.</key>
@@ -109,6 +175,14 @@
 		<string>أحد الحروف تالف.</string>
 		<key>A glyph outline is damaged.</key>
 		<string>مخطط أحد الحروف تالف.</string>
+		<key>A link asked Cyanide to change Location Services. Links are off, so nothing was changed. </key>
+		<string>رابط طلب من Cyanide تغيير خدمات الموقع. الروابط مغلقة، فما تغيّر شي. </string>
+		<key>A link asked Cyanide to change Location Services. Links are off, so nothing was changed. Use the Control Center toggle or the Shortcuts action instead, or turn on Settings → Launch Options → Location Services links.</key>
+		<string>طلب رابط من Cyanide تغيير خدمات الموقع. الروابط مغلقة فلم يتغيّر شيء. استخدم مفتاح مركز التحكم أو أمر الاختصارات بدلاً منه، أو فعّل الإعدادات ← خيارات التشغيل ← روابط خدمات الموقع.</string>
+		<key>A link asked Cyanide to respring or reboot. These links are off, so nothing happened. </key>
+		<string>رابط طلب من Cyanide عمل respring أو إعادة تشغيل. الروابط مغلقة، فما صار شي. </string>
+		<key>A link asked Cyanide to respring or reboot. These links are off, so nothing happened. Use the Control Center buttons or the Shortcuts actions instead, or turn on Settings → Launch Options → Respring and reboot links.</key>
+		<string>طلب رابط من Cyanide إعادة تشغيل الواجهة أو الجهاز. هذه الروابط مغلقة فلم يحدث شيء. استخدم أزرار مركز التحكم أو أوامر الاختصارات بدلاً منها، أو فعّل الإعدادات ← خيارات التشغيل ← روابط إعادة التشغيل والجهاز.</string>
 		<key>A minimal tweak</key>
 		<string>تعديل بسيط</string>
 		<key>A newer Location Services request replaced this one.</key>
@@ -117,6 +191,8 @@
 		<string>تحديث أحدث لهذا المصدر حلّ محلّ هذا.</string>
 		<key>A page of the font couldn't be mapped writable.</key>
 		<string>تعذّر جعل صفحة من الخط قابلة للكتابة.</string>
+		<key>A12/A13 can reach a full jailbreak with Momentarius; A14+ is limited to user-space injection.</key>
+		<string>أجهزة A12/A13 تصل إلى جيلبريك كامل مع Momentarius؛ أما A14+ فمحدودة بحقن في مساحة المستخدم.</string>
 		<key>A18 bounded search</key>
 		<string>بحث محدود A18</string>
 		<key>A18 exploit path</key>
@@ -125,6 +201,8 @@
 		<string>بحث متشابك A18</string>
 		<key>A18 memory shaping</key>
 		<string>تشكيل الذاكرة A18</string>
+		<key>A18/M4 only. Pins physical memory so the page after each search mapping is more often ours and valid, lowering the aperture-panic rate. Off uses standard geometry (no pin). Dynamic sizes the pin to live jetsam headroom (75%), adapting per device to avoid the jetsam kill a fixed size can cause. 3 GB is the fixed 1.5.5 size. Effective on the next fresh chain run.</key>
+		<string>لأجهزة A18/M4 فقط. يثبّت ذاكرة فعلية حتى تصبح الصفحة بعد كل تعيين بحث أكثر غالباً لنا وصالحة، فيقل معدّل انهيار aperture. إيقافه يستخدم الهندسة القياسية (بلا تثبيت). الوضع الديناميكي يضبط التثبيت على هامش jetsam الحيّ (75%)، ويتكيّف لكل جهاز لتجنّب قتل jetsam الذي قد يسبّبه حجم ثابت. 3 GB هو حجم 1.5.5 الثابت. يسري في تشغيل السلسلة الجديد التالي.</string>
 		<key>ANE load admission found %lu failed unloads%@%@</key>
 		<string>فحص تحميل ANE وجد %lu عمليات إلغاء تحميل فاشلة%@%@</string>
 		<key>ANE load admission is unavailable</key>
@@ -149,6 +227,8 @@
 		<string>الوصول</string>
 		<key>Accuracy</key>
 		<string>الدقة</string>
+		<key>Action</key>
+		<string>إجراء</string>
 		<key>Activate</key>
 		<string>تفعيل</string>
 		<key>Activate Anyway</key>
@@ -161,6 +241,8 @@
 		<string>التفعيل معلّق</string>
 		<key>Activation pending</key>
 		<string>التفعيل معلّق</string>
+		<key>Active · kernel R/W available · gone after reboot</key>
+		<string>مفعّل · قراءة/كتابة الكيرنل متاحة · تنتهي بعد إعادة التشغيل</string>
 		<key>Activity</key>
 		<string>النشاط</string>
 		<key>Add</key>
@@ -183,8 +265,22 @@
 		<string>مضاف بواسطة Cyanide</string>
 		<key>Added by You (%lu)</key>
 		<string>مضاف بواسطتك (%lu)</string>
+		<key>Adds configurable text labels around the status bar. Slots can show custom text, date/time formats, and system values such as battery, memory, network speed, uptime, IP address, disk space, thermal state, and traffic counters.
+
+Ported from d1y/cyanide-ios.</key>
+		<string>يضيف نصوصاً قابلة للتخصيص حول شريط الحالة: نص مخصص وتواريخ وأوقات وقيم نظام مثل البطارية والذاكرة وسرعة الشبكة ومدة التشغيل وعنوان IP ومساحة القرص والحالة الحرارية وعدّادات البيانات. منقول من d1y/cyanide-ios.</string>
+		<key>Adds configurable text labels around the status bar. Slots can show custom text, date/time formats, and system values such as battery, memory, network speed, uptime, IP address, disk space, thermal state, and traffic counters. Ported from d1y/cyanide-ios.</key>
+		<string>يضيف نصوصاً قابلة للضبط حول شريط الحالة. الخانات تعرض نصاً مخصصاً وتواريخ وأوقات وقيم نظام مثل البطارية والذاكرة وسرعة الشبكة ومدة التشغيل وعنوان IP ومساحة القرص والحالة الحرارية وعدّادات البيانات. منقول من d1y/cyanide-ios.</string>
+		<key>Adds extra padding around the home grid and the dock, and scales icons up or down. Stacks on top of SBCustomizer. Dial in left/right/top/bottom padding for the home screen, horizontal padding for the dock, and home/dock icon scale in the Settings tab. Defaults match stock (zero padding, 100% scale). Applied at Run; not persisted across respring. iOS 18: mutates the SBIconController layout configuration directly (upstream kolbicz path). iOS 26: walks the live SBIconListView/SBIconView hierarchy and adjusts frames + iconImageInfo per icon (the iOS 26 layout class is read-only). One-shot at Run on iOS 26 — rotation/page swipe may force iOS 26's auto-layout to re-fit, so re-Run if that happens.</key>
+		<string>يضيف حشوة إضافية حول شبكة الشاشة الرئيسية والدوك، ويكبّر الأيقونات أو يصغّرها. يُضاف فوق SBCustomizer. اضبط الحشوة يميناً/يساراً/أعلى/أسفل للشاشة الرئيسية، والحشوة الأفقية للدوك، وتحجيم أيقونات الشاشة والدوك من تبويب الإعدادات. القيم الافتراضية كما هي الأصل (بلا حشوة و100%). يُطبَّق عند التشغيل ولا يبقى بعد إعادة تشغيل الواجهة. على iOS 18: يعدّل إعداد تخطيط SBIconController مباشرة (مسار kolbicz الأصلي). على iOS 26: يمشي على تسلسل SBIconListView/SBIconView الحيّ ويضبط الأطر وiconImageInfo لكل أيقونة (فئة التخطيط في iOS 26 للقراءة فقط). مرة واحدة عند التشغيل على iOS 26 — الدوران أو تقليب الصفحة قد يجبر التخطيط التلقائي على إعادة الضبط، فأعد التشغيل إن حدث ذلك.</string>
+		<key>Adds gentle floating animations to home-screen and dock icons. Configurable movement, rotation, and scale.</key>
+		<string>يضيف حركة عائمة هادئة لأيقونات الشاشة الرئيسية والدوك، مع تحكّم في الحركة والدوران والحجم.</string>
+		<key>Adds this phone's product type to the local NanoRegistry compatibility-index MobileAsset and saves a .cyanide.bak backup beside the original file.</key>
+		<string>يضيف نوع منتج هذا الهاتف إلى MobileAsset المحلي لفهرس توافق NanoRegistry ويحفظ نسخة .cyanide.bak بجانب الملف الأصلي.</string>
 		<key>Adjust options in the Settings tab</key>
 		<string>اضبط الخيارات من تبويب الإعدادات</string>
+		<key>Advanced (compatibility)</key>
+		<string>متقدم (توافق)</string>
 		<key>All Keys</key>
 		<string>كل المفاتيح</string>
 		<key>All Packages</key>
@@ -237,6 +333,16 @@
 		<string>شبكة مبدّل التطبيقات</string>
 		<key>Apple Watch faces no longer sync from this iPhone.</key>
 		<string>أوجه Apple Watch لم تعد تتزامن من هذا الآيفون.</string>
+		<key>Applies a runtime SpringBoard method patch that makes the app switcher use grid/deck style.
+
+This does not write system files. A respring restores the stock app switcher. If you respring after Hide Home Bar, run App Switcher Grid again because respring resets this live SpringBoard patch.
+
+Ported from d1y/cyanide-ios.</key>
+		<string>يطبّق تعديلاً وقت التشغيل على دالة في SpringBoard فيصير مبدّل التطبيقات شبكياً/بطاقات. ما يكتب ملفات نظام؛ وrespring يرجّع الأصلي. لو عملت respring بعد إخفاء شريط الهوم، شغّله مرة ثانية. منقول من d1y/cyanide-ios.</string>
+		<key>Applies a runtime SpringBoard method patch that makes the app switcher use grid/deck style. This does not write system files. A respring restores the stock app switcher. If you respring after Hide Home Bar, run App Switcher Grid again because respring resets this live SpringBoard patch. Ported from d1y/cyanide-ios.</key>
+		<string>يطبّق تعديلاً حياً على دوال SpringBoard ليجعل مبدّل التطبيقات بنمط الشبكة أو الأكوام. لا يكتب ملفات نظام. إعادة تشغيل الواجهة ترجع المبدّل الأصلي. إذا أعدت تشغيل الواجهة بعد «إخفاء شريط الصفحة الرئيسية» فأعد تشغيل App Switcher Grid لأن إعادة التشغيل تُصفّر هذا التعديل الحيّ. منقول من d1y/cyanide-ios.</string>
+		<key>Applies the look set in Settings → Lara → SpringBoard Tools (dock, folders, Control Center, notifications, app switcher) together with the other tweaks, so it comes back with Apply Tweaks after a respring.</key>
+		<string>يطبّق الشكل المحدد في الإعدادات ← Lara ← أدوات SpringBoard (الدوك والمجلدات ومركز التحكم والإشعارات ومبدّل التطبيقات) مع بقية التعديلات، فيرجع مع «تطبيق التعديلات» بعد respring.</string>
 		<key>Apply</key>
 		<string>تطبيق</string>
 		<key>Apply Changes</key>
@@ -259,10 +365,18 @@
 		<string>التطبيق معلّق</string>
 		<key>Apply Style Now</key>
 		<string>تطبيق النمط الآن</string>
+		<key>Apply the style to write it over the keypad art.</key>
+		<string>طبّق النمط ليكتبه فوق رسم لوحة الأرقام.</string>
 		<key>Apply with Tweaks</key>
 		<string>تطبيق مع التعديلات</string>
 		<key>Apps in use are left alone.</key>
 		<string>التطبيقات المستخدمة حاليًا تُترك كما هي.</string>
+		<key>Apps locked with "Require Face ID" (iOS 18) show their notifications without content, whatever the preview setting says. This lets the normal preview setting apply to them again: Always, When Unlocked or Never, per app or globally. Opening a locked app still asks for Face ID.
+
+The restored setting is saved by iOS and stays after a respring. Turning this off hides the previews of locked apps again. iOS 18 and later.</key>
+		<string>التطبيقات المقفلة بـ«طلب Face ID» (iOS 18) تعرض إشعاراتها بدون محتوى مهما كان إعداد المعاينة. هذا يخلّي المعاينة العادية ترجع تشتغل عليها: دائماً، عند الفتح، أو أبداً، لكل تطبيق أو للكل. فتح التطبيق المقفل يظل يطلب Face ID. الإعداد تحفظه iOS ويبقى بعد respring. iOS 18 وما بعده.</string>
+		<key>Apps locked with "Require Face ID" (iOS 18) show their notifications without content, whatever the preview setting says. This lets the normal preview setting apply to them again: Always, When Unlocked or Never, per app or globally. Opening a locked app still asks for Face ID. The restored setting is saved by iOS and stays after a respring. Turning this off hides the previews of locked apps again. iOS 18 and later.</key>
+		<string>التطبيقات المقفلة بـ«طلب Face ID» (iOS 18) تظهر إشعاراتها بلا محتوى، مهما كان إعداد المعاينة. هذا يعيد إعداد المعاينة العادي لها: دائماً، أو عند فتح القفل، أو أبداً، لكل تطبيق أو للجميع. فتح تطبيق مقفل ما زال يطلب Face ID. الإعداد المُستعاد تحفظه iOS ويبقى بعد إعادة تشغيل الواجهة. إيقاف هذا يخفي معاينات التطبيقات المقفلة مرة أخرى. iOS 18 وما بعده.</string>
 		<key>Apps refill their caches as you use them.</key>
 		<string>التطبيقات تعيد ملء الكاش مع الاستخدام.</string>
 		<key>Archive entries resolve to duplicate output paths.</key>
@@ -271,8 +385,12 @@
 		<string>فشل استخراج الأرشيف.</string>
 		<key>Archive extraction was cancelled.</key>
 		<string>أُلغي استخراج الأرشيف.</string>
+		<key>Are you sure you want to respring? SpringBoard will restart.</key>
+		<string>متأكد إنك تبي تعمل respring؟ SpringBoard بيعيد التشغيل.</string>
 		<key>Arm Kernel Access</key>
 		<string>تسليح وصول الكيرنل</string>
+		<key>Arming kernel access…</key>
+		<string>جارٍ تجهيز وصول الكيرنل…</string>
 		<key>Arrange icons by page</key>
 		<string>ترتيب الأيقونات حسب الصفحة</string>
 		<key>Arrange pages</key>
@@ -287,6 +405,8 @@
 		<string>إغلاق التطبيقات تلقائيًا</string>
 		<key>Auto-Close Switcher Cards</key>
 		<string>إغلاق بطاقات المبدّل تلقائيًا</string>
+		<key>Auto-activate on launch</key>
+		<string>التفعيل التلقائي عند التشغيل</string>
 		<key>Auto-add Dock app</key>
 		<string>إضافة تطبيق الدوك تلقائيًا</string>
 		<key>Auto-add selected app to Dock</key>
@@ -325,6 +445,18 @@
 		<string>البطارية، مدة التشغيل، وصول الكيرنل، التخزين</string>
 		<key>Before You Clean</key>
 		<string>قبل التنظيف</string>
+		<key>Beta / unstable: First Run takes 1-2 minutes because the picker enumerates every installed app and builds a tile per app. Re-Runs are fast. Touch routing into hosted windows isn't wired yet, so scrolling/typing inside a floating window may not work.</key>
+		<string>بيتا / غير مستقر: أول تشغيل يستغرق دقيقة إلى دقيقتين لأن المنتقي يعدّد كل تطبيق مثبّت ويبني بلاطة لكل تطبيق. التشغيلات التالية سريعة. توجيه اللمس إلى النوافذ المستضافة غير موصول بعد، فقد لا يعمل التمرير أو الكتابة داخل النافذة العائمة.</string>
+		<key>Beta / unstable: sends private SpringBoard lock-screen and biometric-resource messages. Always On runs SpringBoard timers while the device is locked, so disable it or respring if Face ID feels noisy or unstable.</key>
+		<string>بيتا / غير مستقر: يرسل رسائل خاصة بشاشة القفل وموارد البصمة في SpringBoard. خيار «Always On» يشغّل مؤقتات SpringBoard والجهاز مقفل، فأوقفه أو أعد تشغيل الواجهة إذا صار Face ID مزعجاً أو غير مستقر.</string>
+		<key>Beta: patches SpringBoard runtime methods in memory. Respring restores stock, but unsupported builds may glitch the app switcher or crash SpringBoard. Re-run after any respring.</key>
+		<string>بيتا: يعدّل دوال SpringBoard في الذاكرة. إعادة تشغيل الواجهة ترجع الأصل، لكن الأبنية غير المدعومة قد تُخلّ بمبدّل التطبيقات أو تُنهي SpringBoard. أعد التشغيل بعد كل إعادة تشغيل للواجهة.</string>
+		<key>Beta: persistent CallServices system-file replacement. Disclosure sounds may be legally required where you live; you are responsible for your use and apply this at your own risk. Use Restore Original Sounds before removing Cyanide if you want Cyanide's backups written back.</key>
+		<string>بيتا: استبدال دائم لملفات نظام CallServices. أصوات الإفصاح قد تكون مطلوبة قانوناً في مكانك؛ أنت مسؤول عن استخدامك وتطبّقه على مسؤوليتك. استخدم «استعادة الأصوات الأصلية» قبل إزالة Cyanide إن أردت إعادة كتابة نسخه الاحتياطية.</string>
+		<key>Beta: requires Apple Maps installed and set up. Changes CoreLocation's active simulation state — may affect time zone, date/time, and other location-tied behavior. Some apps and services prohibit or detect simulated locations. Only use this if you know what you're doing.</key>
+		<string>بيتا: يتطلب تثبيت Apple Maps وإعدادها. يغيّر حالة المحاكاة النشطة في CoreLocation — قد يؤثر في المنطقة الزمنية والتاريخ والوقت وغيرها من السلوك المرتبط بالموقع. بعض التطبيقات والخدمات تمنع المواقع المحاكاة أو تكشفها. استخدمه فقط إن كنت تعرف ما تفعل.</string>
+		<key>Beta: system asset page zeroing. Run by itself, then respring after hiding. To restore the home indicator, choose Restore Home Bar and respring.</key>
+		<string>بيتا: تصفير صفحة أصول النظام. شغّله لوحده ثم أعد تشغيل الواجهة بعد الإخفاء. لإرجاع مؤشر الصفحة اختر «استعادة شريط الصفحة الرئيسية» وأعد تشغيل الواجهة.</string>
 		<key>Block if flashlight is on — In progress</key>
 		<string>منع إذا كان الفلاش شغالًا — قيد التنفيذ</string>
 		<key>Block if media is active — In progress</key>
@@ -333,6 +465,8 @@
 		<string>منع في وضع الطاقة المنخفضة — قيد التنفيذ</string>
 		<key>Blockers</key>
 		<string>الموانع</string>
+		<key>Bluetooth, Wi-Fi, Location, Email and Message automations always show a "Running your automation" banner, and iOS doesn't list Shortcuts in Settings › Notifications, so it can't be turned off there. This turns Shortcuts' notifications off, as that switch would. The automations still run. This is a manual tool, not a queued package. Open Controls, then tap Hide Automation Banners; the change is made immediately, with no Run or Apply step. iOS saves it like any notification setting, so it stays after a respring and a reboot. Show Automation Banners turns the notifications back on, and Read Current Status reports which is set. It also hides Shortcuts' other notifications ("Notify When Run", errors). Run the chain at least once first so kernel access is active.</key>
+		<string>أتمتات البلوتوث والواي فاي والموقع والبريد والرسائل تعرض دائماً شريط «Running your automation»، وiOS لا تُدرج الاختصارات في الإعدادات › الإشعارات فلا يمكن إيقافه من هناك. هذا يغلق إشعارات الاختصارات كما يفعل ذلك المفتاح. الأتمتات تبقى تعمل. هذه أداة يدوية وليست حزمة في الطابور. افتح أدوات التحكم ثم اضغط «إخفاء شرائط الأتمتة»؛ يتم التغيير فوراً بلا خطوة تشغيل أو تطبيق. تحفظه iOS كأي إعداد إشعارات، فيبقى بعد إعادة تشغيل الواجهة والجهاز. و«إظهار شرائط الأتمتة» يعيد الإشعارات، و«قراءة الحالة الحالية» يخبرك بالمضبوط. يخفي أيضاً إشعارات الاختصارات الأخرى («إشعار عند التشغيل» والأخطاء). شغّل السلسلة مرة على الأقل أولاً حتى يكون وصول الكيرنل فعّالاً.</string>
 		<key>BootKC kread proof failed: %@</key>
 		<string>فشل إثبات قراءة BootKC: %@</string>
 		<key>BootKC proof address overflow</key>
@@ -355,6 +489,8 @@
 		<string>تصفّح وثبّت تعديلات JS من المصادر</string>
 		<key>Browse files and edit plists</key>
 		<string>تصفّح الملفات وحرّر ملفات plist</string>
+		<key>Browse the device filesystem</key>
+		<string>تصفّح نظام ملفات الجهاز</string>
 		<key>Build JavaScript Tweaks</key>
 		<string>بناء تعديلات JavaScript</string>
 		<key>Build Your Own JS Tweak</key>
@@ -373,6 +509,12 @@
 		<string>C Y A N I D E</string>
 		<key>Cache Cleaner</key>
 		<string>منظّف الكاش</string>
+		<key>Cache Cleaner cannot tell which apps are active without kernel access. Run the chain once, then try again.</key>
+		<string>منظّف الكاش ما يقدر يعرف التطبيقات النشطة بدون وصول للكيرنل. شغّل السلسلة مرة، بعدها جرّب من جديد.</string>
+		<key>Cache Cleaner removes the contents of each app's Library/Caches and tmp folders, plus optional CrashReporter logs. </key>
+		<string>منظّف الكاش يفرّغ محتويات Library/Caches وtmp لكل تطبيق، مع سجلات CrashReporter الاختيارية. </string>
+		<key>Cache Cleaner removes the contents of each app's Library/Caches and tmp folders, plus optional CrashReporter logs. Documents, settings, logins and other app data are not touched. Active apps are checked again before each folder. Detection is best-effort; close apps before cleaning. What can happen: • Apps load slower at first and use data to rebuild their caches. • Some apps keep offline content (music, podcasts, maps, game data) in their cache. It has to be downloaded again — check large caches before cleaning. • Rarely, an app asks you to sign in again or loses an unsent draft. • An app waiting in the background may crash once when you return to it. Reported sizes are logical file sizes; actual recovered storage can differ. Apps refill their caches as you use them.</key>
+		<string>منظّف الكاش يحذف محتويات مجلدَي Library/Caches وtmp داخل كل تطبيق، مع سجلات CrashReporter الاختيارية. لا يُلمس مجلد Documents ولا الإعدادات ولا تسجيلات الدخول ولا أي بيانات أخرى للتطبيق. تُفحص التطبيقات العاملة مرة أخرى قبل كل مجلد. الكشف تقديري؛ أغلق التطبيقات قبل التنظيف. ما قد يحدث: • التطبيقات تُحمّل أبطأ في البداية وتستهلك بيانات لإعادة بناء الكاش. • بعض التطبيقات تحفظ محتوى بلا إنترنت (موسيقى، بودكاست، خرائط، بيانات ألعاب) داخل الكاش، ويجب تنزيله مرة أخرى — راجع الكاشات الكبيرة قبل التنظيف. • نادراً يطلب منك تطبيق تسجيل الدخول من جديد أو يفقد مسودة لم تُرسل. • تطبيق ينتظر في الخلفية قد ينهار مرة واحدة عند رجوعك إليه. الأحجام المعروضة أحجام منطقية للملفات؛ المساحة المستعادة فعلياً قد تختلف. التطبيقات تعيد ملء كاشها مع الاستخدام.</string>
 		<key>Calculating… this can take a moment</key>
 		<string>جارٍ الحساب… قد يستغرق لحظات</string>
 		<key>Call Recording Disclosure</key>
@@ -431,6 +573,8 @@
 		<string>التغييرات مقفلة. افتح القفل من متصفح الملفات أولًا.</string>
 		<key>Changes are not saved yet. Tap Apply Changes.</key>
 		<string>التغييرات لم تُحفظ بعد. اضغط «تطبيق التغييرات».</string>
+		<key>Changes the watchOS pairing range saved on this iPhone. Most people should use watchOS Range 99/23/10/6 in Settings, then apply the override. These are pairing protocol generations, not Apple Watch model numbers. 99 raises the watchOS pairing ceiling. 23 keeps the generation-23 setup protocol accepted. 10 and 6 leave the legacy chip and multi-watch floors at their normal values. Apple Watch Ultra 3 cannot pair on iOS versions below 26 at this time. System-file warning: this modifies the local NanoRegistry compatibility-index MobileAsset and saves a .cyanide.bak backup beside the original file. Pairing-asset edits can fail, partially apply, require a respring or reboot to settle, or leave pairing state inconsistent. You apply or remove this override at your own risk. Respring or reboot after installing or removing the override before trying to pair.</key>
+		<string>يغيّر نطاق اقتران watchOS المحفوظ على هذا الآيفون. الأغلبية تكفيها القيمة watchOS Range 99/23/10/6 في الإعدادات ثم تطبيق التجاوز. هذه أجيال بروتوكول اقتران وليست أرقام موديلات Apple Watch. القيمة 99 ترفع سقف اقتران watchOS. و23 تبقي بروتوكول الإعداد للجيل 23 مقبولاً. و10 و6 تتركان حدود الشريحة القديمة والأجهزة المتعددة على قيمها الطبيعية. Apple Watch Ultra 3 لا يمكن اقترانه على إصدارات iOS أقل من 26 حالياً. تحذير ملفات النظام: هذا يعدّل أصل NanoRegistry المحلي من نوع MobileAsset ويحفظ نسخة .cyanide.bak بجانب الملف الأصلي. تعديلات أصول الاقتران قد تفشل أو تُطبَّق جزئياً أو تحتاج إعادة تشغيل واجهة أو جهاز لتستقر أو تترك حالة الاقتران غير متسقة. تطبّق هذا التجاوز أو تزيله على مسؤوليتك. أعد تشغيل الواجهة أو الجهاز بعد تثبيت التجاوز أو إزالته قبل محاولة الاقتران.</string>
 		<key>Changes were locked before this could run.</key>
 		<string>كانت التغييرات مقفلة قبل أن يبدأ هذا.</string>
 		<key>Changes were locked while the import was running.</key>
@@ -449,6 +593,8 @@
 		<string>جارٍ التحقق من التحديثات…</string>
 		<key>Chinese lunar date.</key>
 		<string>التاريخ القمري الصيني.</string>
+		<key>Choose Image…</key>
+		<string>اختر صورة…</string>
 		<key>Choose Position…</key>
 		<string>اختر الموضع…</string>
 		<key>Choose Video</key>
@@ -493,14 +639,20 @@
 		<string>مسح الثيم المحدد</string>
 		<key>Clear Selected Video</key>
 		<string>مسح الفيديو المحدد</string>
+		<key>Clear app caches and leftovers</key>
+		<string>امسح كاشات التطبيقات والمخلفات</string>
 		<key>Close</key>
 		<string>إغلاق</string>
 		<key>Close toolbox</key>
 		<string>إغلاق صندوق الأدوات</string>
+		<key>Closing the semi-jailbreak session…</key>
+		<string>جارٍ إغلاق جلسة نصف الجيلبريك…</string>
 		<key>Coefficient</key>
 		<string>المعامل</string>
 		<key>Color Allocation Example</key>
 		<string>مثال توزيع الألوان</string>
+		<key>Colors the dock background with a custom color. Works on iOS 26 and earlier.</key>
+		<string>يلوّن خلفية الدوك بلون مخصص. يعمل على iOS 26 وما قبله.</string>
 		<key>Community</key>
 		<string>المجتمع</string>
 		<key>Compressed archive data could not be inflated.</key>
@@ -575,6 +727,8 @@
 		<string>تعذّرت كتابة ملف أرشيف مستخرج.</string>
 		<key>Could not write the plist.</key>
 		<string>تعذّرت كتابة ملف plist.</string>
+		<key>Could not write the setting. Run the chain first, then try again.</key>
+		<string>ما قدرنا نكتب الإعداد. شغّل السلسلة أولاً، بعدها جرّب من جديد.</string>
 		<key>Couldn't Change Permissions</key>
 		<string>تعذّر تغيير الصلاحيات</string>
 		<key>Couldn't Create File</key>
@@ -655,18 +809,38 @@
 		<string>تخصيص %@</string>
 		<key>Customize Before Activating?</key>
 		<string>أتُخصّص قبل التفعيل؟</string>
+		<key>Customizes the dock icon count and the home screen icon grid (columns and rows). It can move a selected app into a newly available Dock slot, optionally hide icon labels, and apply separate icon capacities to the first and remaining Home Screen pages.
+
+The Watusi WhatsApp duplicate is selected by default for the optional Dock move; enter another app's bundle identifier in Settings to change it.</key>
+		<string>يخصّص عدد أيقونات الدوك وشبكة أيقونات الشاشة الرئيسية (أعمدة وصفوف)، وينقل تطبيقاً لخانة دوك جديدة، ويخفي التسميات اختيارياً، ويطبّق سعات مختلفة للصفحة الأولى وبقية الصفحات. نسخة واتساب Watusi محددة افتراضياً لنقل الدوك؛ اكتب معرّف حزمة ثاني في الإعدادات لتغييره.</string>
+		<key>Customizes the dock icon count and the home screen icon grid (columns and rows). It can move a selected app into a newly available Dock slot, optionally hide icon labels, and apply separate icon capacities to the first and remaining Home Screen pages. The Watusi WhatsApp duplicate is selected by default for the optional Dock move; enter another app's bundle identifier in Settings to change it.</key>
+		<string>يتحكم في عدد أيقونات الدوك وفي شبكة أيقونات الشاشة الرئيسية (الأعمدة والصفوف). يمكنه نقل تطبيق تختاره إلى خانة فراغ في الدوك، وإخفاء تسميات الأيقونات اختيارياً، وتطبيق سعة أيقونات مختلفة للصفحة الأولى وبقية الصفحات. نسخة Watusi من واتساب محددة افتراضياً للنقل الاختياري إلى الدوك؛ أدخل معرّف حزمة تطبيق آخر في الإعدادات لتغييرها.</string>
 		<key>Cut</key>
 		<string>قص</string>
+		<key>Cuts the backlight fade duration to zero so the display switches on or off instantly on lock and unlock.</key>
+		<string>يقلّص مدة تلاشي الإضاءة الخلفية إلى صفر، فتنطفئ الشاشة وتشتغل فوراً عند القفل والفتح.</string>
+		<key>Cyanide couldn't ask the system to reboot. It needs kernel access from an earlier Run; run Cyanide, then try again, or restart the device yourself. Details are in the log.</key>
+		<string>Cyanide ما قدر يطلب من النظام إعادة التشغيل. يحتاج وصول كيرنل من تشغيل سابق؛ شغّل Cyanide وبعدها جرّب، أو أعد تشغيل الجهاز بنفسك. التفاصيل في السجل.</string>
 		<key>Cyanide has no saved kernel access (for example after a restart). Open Cyanide and run it once, then try again.</key>
 		<string>لا يوجد وصول محفوظ إلى الكيرنل (مثلاً بعد إعادة التشغيل). افتح Cyanide وشغّله مرة واحدة ثم أعد المحاولة.</string>
+		<key>Cyanide is a limited tweak environment. Session tweaks reset on reboot, while a few packages intentionally modify local system files and may persist until restored. Backups are best-effort only. Use these tools only where you have permission, understand the legal and service-rule impact, and accept the risk. Live tweaks like StatBar and Axon Lite stop if you force-quit Cyanide. A progress log opens while changes apply; tap Hide to dismiss.</key>
+		<string>Cyanide بيئة تعديلات محدودة. تعديلات الجلسة تُصفَّر عند إعادة التشغيل، وبعض الحزم تعدّل ملفات النظام محلياً بقصد وقد تبقى حتى استعادتها. النسخ الاحتياطي بذل جهد لا ضمان. استخدم هذه الأدوات فقط حيث تملك الإذن، ومع فهم أثرها القانوني وأثرها على شروط الخدمة، ومع قبول المخاطرة. التعديلات الحيّة مثل StatBar وAxon Lite تتوقف إذا أغلقت Cyanide بالقوة. يُفتح سجل تقدّم أثناء تطبيق التغييرات؛ اضغط إخفاء لإغلاقه.</string>
 		<key>Cyanide is going to the background.</key>
 		<string>Cyanide ينتقل إلى الخلفية.</string>
 		<key>Cyanide is not in the foreground.</key>
 		<string>Cyanide ليس في الواجهة.</string>
 		<key>Cyanide left the foreground.</key>
 		<string>Cyanide غادر الواجهة.</string>
+		<key>Cyanide now defaults to the Fastest apply speed, which cuts the wait between remote calls. Switch to Fastest? You can change this any time in Settings → Launch Options.</key>
+		<string>Cyanide صار افتراضياً على أسرع سرعة تطبيق، وهذا يقلّل الانتظار بين نداءات الريموت. تنتقل للأسرع؟ تقدر تغيّره أي وقت في الإعدادات ← خيارات التشغيل.</string>
+		<key>Cyanide opens SpringBoard to reach other apps' folders. This takes a few seconds the first time after Cyanide starts.</key>
+		<string>يفتح Cyanide تطبيق SpringBoard للوصول إلى مجلدات التطبيقات الأخرى. يستغرق ذلك ثوانٍ قليلة في أول مرة بعد تشغيل Cyanide.</string>
+		<key>Cyanide saves a keypad original the first time a style writes over it. Nothing has been saved yet — apply a style first, then export before reinstalling Cyanide.</key>
+		<string>Cyanide يحفظ نسخة أصلية من لوحة الأرقام أول مرة يكتب فوقها نمط. ما انحفظ شي بعد — طبّق نمطاً أولاً، وبعدها صدّر قبل إعادة تثبيت Cyanide.</string>
 		<key>Cyanide tweaks are app-side drivers. No SpringBoard dylibs, no </key>
 		<string>تعديلات Cyanide تعمل من جهة التطبيق. بدون مكتبات SpringBoard، بدون </string>
+		<key>Cyanide waits after each remote call so SpringBoard can settle. Compatible waits 50 ms, Fast 5 ms, Fastest only after calls that leave work running. Most of a tweak's apply time is this wait — Double Tap to Lock spends about 13 waits per Home Screen page. Drop to Fast first; if tweaks still apply correctly, try Fastest. Go back to Compatible if anything misbehaves.</key>
+		<string>ينتظر Cyanide بعد كل نداء بعيد حتى يستقر SpringBoard. المتوافق ينتظر 50 مللي ثانية، السريع 5 مللي، الأسرع فقط بعد النداءات التي تترك عملاً جارياً. معظم زمن تطبيق التعديل هو هذا الانتظار — Double Tap to Lock يستهلك نحو 13 انتظاراً لكل صفحة شاشة رئيسية. انزل إلى السريع أولاً؛ وإن ظلّت التعديلات تُطبَّق صح فجرّب الأسرع. وارجع إلى المتوافق عند أي خلل.</string>
 		<key>Cyanide was busy — try again in a moment.</key>
 		<string>كان Cyanide مشغولًا — أعد المحاولة بعد لحظات.</string>
 		<key>Cyanide was just activated. Try again in a moment.</key>
@@ -697,12 +871,16 @@
 		<string>التاريخ</string>
 		<key>Date + weekday</key>
 		<string>التاريخ + اليوم</string>
+		<key>Date / Time</key>
+		<string>التاريخ / الوقت</string>
 		<key>Date Modified</key>
 		<string>تاريخ التعديل</string>
 		<key>Deactivate</key>
 		<string>إلغاء التفعيل</string>
 		<key>Deactivate Supervision</key>
 		<string>إلغاء الإشراف</string>
+		<key>Deactivates every package and clears pending changes. Already-applied patches stay until respring or reboot. Per-tweak settings are not affected.</key>
+		<string>يعطّل كل الحزم ويمسح التغييرات المعلّقة. التعديلات المطبّقة تبقى لين respring أو إعادة تشغيل. إعدادات كل تعديل ما تتأثر.</string>
 		<key>Deactivation Pending</key>
 		<string>إلغاء التفعيل معلّق</string>
 		<key>Deactivation pending</key>
@@ -721,6 +899,8 @@
 		<string>فشل فك التشفير. راجع السجل.</string>
 		<key>Default Configuration</key>
 		<string>الإعداد الافتراضي</string>
+		<key>Default — refreshed v2 mark.</key>
+		<string>الافتراضي — علامة v2 المحدّثة.</string>
 		<key>Defaults to the Watusi WhatsApp duplicate.</key>
 		<string>يفترض نسخة WhatsApp المكرّرة Watusi.</string>
 		<key>Delete</key>
@@ -731,6 +911,10 @@
 		<string>حذف كل الملفات الأصلية؟</string>
 		<key>Delete Backups</key>
 		<string>حذف النسخ الاحتياطية</string>
+		<key>Delete, rename, create, import and edit will write directly to the file system as user mobile. </key>
+		<string>الحذف وإعادة التسمية والإنشاء والاستيراد والتعديل كلها تكتب مباشرة في نظام الملفات بمستخدم mobile. </string>
+		<key>Delete, rename, create, import and edit will write directly to the file system as user mobile. Removing or editing the wrong file can break apps or settings, or leave the device unable to start up (stuck on the Apple logo, needing a full restore with the newest iOS). There is no undo. Stays on until you lock it again or Cyanide restarts.</key>
+		<string>الحذف وإعادة التسمية والإنشاء والاستيراد والتحرير تكتب مباشرة على نظام الملفات بمستخدم mobile. حذف ملف خاطئ أو تحريره قد يعطّل تطبيقات أو إعدادات، أو يمنع الجهاز من الإقلاع (يتوقف على شعار آبل ويحتاج استعادة كاملة بأحدث iOS). لا تراجع عن ذلك. يبقى الوضع فعّالاً حتى تقفله مرة أخرى أو يُعاد تشغيل Cyanide.</string>
 		<key>Delete?</key>
 		<string>حذف؟</string>
 		<key>Deselect All</key>
@@ -739,6 +923,8 @@
 		<string>رسوم الجهاز</string>
 		<key>Device heat level.</key>
 		<string>مستوى حرارة الجهاز.</string>
+		<key>Diagnostic tool that dumps visible SpringBoard view trees to /tmp.</key>
+		<string>أداة تشخيص تفرّغ شجرة واجهات SpringBoard الظاهرة إلى /tmp.</string>
 		<key>Didn't terminate</key>
 		<string>لم يُنهَ</string>
 		<key>Digit %@ Saved</key>
@@ -761,6 +947,8 @@
 		<string>تعطيل التغييرات</string>
 		<key>Disabled</key>
 		<string>معطّل</string>
+		<key>Disables or enables the launchd jobs responsible for over-the-air system updates by editing disabled.plist. State persists across reboots. System-file warning: this edits /private/var/db/com.apple.xpc.launchd/disabled.plist. Incorrect or partial writes can affect launchd job state across boot. You disable or re-enable OTA updates at your own risk. This is a manual tool, not a queued package. Open Controls, then tap Disable OTA Updates to block them or Enable OTA Updates to restore them; the change is written immediately, with no Run or Apply step. Read Current Status reports whether the update daemons are currently blocked. Run the chain at least once first so kernel access is active — Read Current Status will not start it on its own. Version 1.2 moves the controls into Settings; 1.1 added Read Current Status.</key>
+		<string>يعطّل أو يفعّل وظائف launchd المسؤولة عن تحديثات النظام عبر الهواء بتحرير disabled.plist. تبقى الحالة بعد إعادة التشغيل. تحذير ملفات النظام: هذا يعدّل /private/var/db/com.apple.xpc.launchd/disabled.plist. الكتابات الخاطئة أو الجزئية قد تؤثر في حالة وظائف launchd عبر الإقلاع. تعطّل تحديثات OTA أو تعيد تفعيلها على مسؤوليتك. هذه أداة يدوية وليست حزمة في الطابور. افتح أدوات التحكم ثم اضغط «تعطيل تحديثات OTA» لحجبها أو «تفعيل تحديثات OTA» لإرجاعها؛ تُكتب التغييرات فوراً بلا خطوة تشغيل أو تطبيق. و«قراءة الحالة الحالية» يخبرك هل وظائف التحديث محجوبة الآن. شغّل السلسلة مرة على الأقل أولاً حتى يكون وصول الكيرنل فعّالاً — «قراءة الحالة الحالية» لن تشغّلها بنفسها. الإصدار 1.2 ينقل الضوابط إلى الإعدادات؛ و1.1 أضاف «قراءة الحالة الحالية».</string>
 		<key>Disabling Daemons Can Brick Your Device</key>
 		<string>تعطيل الخدمات قد يُعطّل جهازك بالكامل</string>
 		<key>Discard</key>
@@ -775,10 +963,18 @@
 		<string>القرص %@</string>
 		<key>Disk number start: %u</key>
 		<string>بداية رقم القرص: %u</string>
+		<key>Displays real-time download and upload speed in a compact SpringBoard status-bar overlay. Pick its corner or center position in Settings.
+
+Ported from d1y/cyanide-ios.</key>
+		<string>يعرض سرعة التنزيل والرفع لحظياً في طبقة صغيرة فوق شريط حالة SpringBoard. اختر موقعها من الإعدادات. منقول من d1y/cyanide-ios.</string>
+		<key>Displays real-time download and upload speed in a compact SpringBoard status-bar overlay. Pick its corner or center position in Settings. Ported from d1y/cyanide-ios.</key>
+		<string>يعرض سرعة التنزيل والرفع في الوقت الحقيقي داخل طبقة صغيرة على شريط حالة SpringBoard. اختر موضعها (زاوية أو وسط) من الإعدادات. منقول من d1y/cyanide-ios.</string>
 		<key>Dock</key>
 		<string>الدوك</string>
 		<key>Dock App</key>
 		<string>تطبيق الدوك</string>
+		<key>Dock Color</key>
+		<string>لون الدوك</string>
 		<key>Dock app bundle ID</key>
 		<string>معرّف حزمة تطبيق الدوك</string>
 		<key>Dock extra L/R</key>
@@ -811,10 +1007,22 @@
 		<string>نقرتان للقفل</string>
 		<key>Double-Tap to Lock</key>
 		<string>نقرتان للقفل</string>
+		<key>Double-tap an empty area of the Home Screen or Lock Screen background to lock the device. Version 1.1 excludes icons and the passcode screen, fixing accidental locks while opening apps or entering a passcode.</key>
+		<string>اضغط مرتين على منطقة فاضية من الشاشة الرئيسية أو شاشة القفل لقفل الجهاز. النسخة 1.1 تستثني الأيقونات وشاشة الرمز، فما يصير قفل بالغلط.</string>
 		<key>Download failed.</key>
 		<string>فشل التنزيل.</string>
 		<key>Drag Coefficient</key>
 		<string>معامل السحب</string>
+		<key>Drives thermalmonitord with synthetic thermal pressure to underclock the CPU and GPU. Useful for cooling-sensitive workloads or extending runtime under load. Effects persist until reboot.
+
+Nominal is the daily-use default. Light, Moderate, and Heavy intentionally underclock the CPU more, so lag and slower app launches mean it is working as intended. Those levels can be too slow for comfortable day-to-day use, especially on older devices.
+
+Pick a level in the Settings tab.</key>
+		<string>يشغّل thermalmonitord بضغط حراري صناعي لتخفيض تردد المعالج والـGPU، مفيد للأعمال الحساسة للحرارة أو لتمديد مدة التشغيل تحت الحمل. التأثير يبقى لين إعادة التشغيل. «عادي» هو الافتراضي اليومي؛ والخفيف والمتوسط والثقيل يخفّضون التردد أكثر بقصد. اختر المستوى من تاب الإعدادات.</string>
+		<key>Drives thermalmonitord with synthetic thermal pressure to underclock the CPU and GPU. Useful for cooling-sensitive workloads or extending runtime under load. Effects persist until reboot. Nominal is the daily-use default. Light, Moderate, and Heavy intentionally underclock the CPU more, so lag and slower app launches mean it is working as intended. Those levels can be too slow for comfortable day-to-day use, especially on older devices. Pick a level in the Settings tab.</key>
+		<string>يدفع thermalmonitord بضغط حراري مصطنع لتخفيض تردد المعالج وكرت الرسوم. مفيد للأعمال الحساسة للحرارة أو لإطالة زمن التشغيل تحت الحمل. تبقى الآثار حتى إعادة التشغيل. المستوى «Nominal» هو الافتراضي للاستخدام اليومي. أما Light وModerate وHeavy فتخفّض التردد أكثر بقصد، لذا البطء وتأخر فتح التطبيقات يعني أنه يعمل كما يجب. هذه المستويات قد تكون بطيئة أكثر من اللازم للاستخدام اليومي المريح، خاصة على الأجهزة الأقدم. اختر المستوى من تبويب الإعدادات.</string>
+		<key>Dump Views</key>
+		<string>تفريغ شجرة الواجهات</string>
 		<key>Duplicate</key>
 		<string>تكرار</string>
 		<key>Duration</key>
@@ -845,6 +1053,8 @@
 		<string>تفعيل الوضع المقلوب</string>
 		<key>Enable changes</key>
 		<string>تفعيل التغييرات</string>
+		<key>Enable or disable launchd services</key>
+		<string>فعّل أو أوقف خدمات launchd</string>
 		<key>Enable or disable over-the-air system updates</key>
 		<string>تفعيل أو تعطيل تحديثات النظام عن بُعد</string>
 		<key>Enabled</key>
@@ -863,6 +1073,8 @@
 		<string>أدخل رقمًا عاديًا ثم أعد المحاولة.</string>
 		<key>Enter a whole number.</key>
 		<string>أدخل عددًا صحيحًا.</string>
+		<key>Enter decimal degrees, or paste a pair like 40.7128, -74.0060 or 北纬39.9042，东经116.4074.</key>
+		<string>أدخل درجات عشرية، أو الصق زوجاً مثل 40.7128, -74.0060 أو 北纬39.9042，东经116.4074.</string>
 		<key>Error %d (the process may have already exited).</key>
 		<string>خطأ %d (قد تكون العملية انتهت بالفعل).</string>
 		<key>Error: %@</key>
@@ -889,10 +1101,18 @@
 		<string>تصدير الأصلية…</string>
 		<key>Exports Cyanide's bundled Info.plist for reference.</key>
 		<string>يصدّر Info.plist المضمّن في Cyanide للمراجعة.</string>
+		<key>Exports a small binary plist template with example bundle IDs.</key>
+		<string>يصدّر قالب plist ثنائي صغير بمعرّفات حزم تجريبية.</string>
+		<key>Exports the iOS 6 Theme plist. Icons by zagnut531/iOS-6-Icons.</key>
+		<string>يصدّر ملف ثيم iOS 6. الأيقونات من zagnut531/iOS-6-Icons.</string>
+		<key>Extends the lock screen's own dim-then-sleep timer — the short countdown that turns the screen off while you read notifications, separate from Settings &gt; Auto-Lock. This is a manual tool, not a queued package. Open Controls, set the number of seconds, then tap Apply Lock Screen Duration. It writes the SpringBoard preference SBMinimumLockscreenIdleTime (a global floor applied to every lock-screen idle state, including after Face ID) and offers a respring to apply it. The value persists across respring and reboot. Use Remove to restore stock timing, or Read Current Value to see what is configured. Mechanism: -[SBIdleTimerDescriptorFactory sanitizeDescriptorForLockscreenDefaults:] floors every lock-screen interval with max(interval, minimumLockscreenIdleTime). Face ID gaze (Attention Aware) can keep the screen on even longer. Run the chain at least once first so kernel access is active. Takes effect on the next respring.</key>
+		<string>يمدّد مؤقّت التعتيم ثم النوم الخاص بشاشة القفل — العدّاد القصير الذي يطفئ الشاشة وأنت تقرأ الإشعارات، وهو منفصل عن الإعدادات &gt; القفل التلقائي. هذه أداة يدوية وليست حزمة في الطابور. افتح أدوات التحكم، اضبط عدد الثواني، ثم اضغط «تطبيق مدة شاشة القفل». يكتب تفضيل SpringBoard المسمّى SBMinimumLockscreenIdleTime (حد أدنى عام يُطبَّق على كل حالات خمول شاشة القفل، بما فيها بعد Face ID) ويعرض إعادة تشغيل الواجهة لتطبيقه. تبقى القيمة بعد إعادة تشغيل الواجهة والجهاز. استخدم «إزالة» لاستعادة التوقيت الأصلي، أو «قراءة القيمة الحالية» لمعرفة المضبوط. الآلية: -[SBIdleTimerDescriptorFactory sanitizeDescriptorForLockscreenDefaults:] يضع حداً أدنى لكل فترة في شاشة القفل عبر max(interval, minimumLockscreenIdleTime). ونظر Face ID (الانتباه الواعي) قد يُبقي الشاشة أطول. شغّل السلسلة مرة واحدة على الأقل أولاً حتى يكون وصول الكيرنل فعّالاً. يسري مع إعادة التشغيل التالية للواجهة.</string>
 		<key>Extra field size is too large!</key>
 		<string>حجم الحقل الإضافي كبير جدًا!</string>
 		<key>Extra field size is too small! (%u)</key>
 		<string>حجم الحقل الإضافي صغير جدًا! (%u)</string>
+		<key>Extra home/dock padding and per-icon scaling</key>
+		<string>حشوة إضافية للشاشة والدوك وتحجيم لكل أيقونة</string>
 		<key>Face ID retry + unlock controls</key>
 		<string>إعادة محاولة Face ID وأدوات الفتح</string>
 		<key>Failed to decompress data!</key>
@@ -965,6 +1185,8 @@
 		<string>جارٍ إتمام الإنهاء — أبقِ Cyanide مفتوحًا لثانية.</string>
 		<key>First page icons</key>
 		<string>أيقونات الصفحة الأولى</string>
+		<key>Floating Icons</key>
+		<string>أيقونات عائمة</string>
 		<key>Folder Size</key>
 		<string>حجم المجلد</string>
 		<key>Folder Theme</key>
@@ -1047,6 +1269,12 @@
 		<string>مبدّل تطبيقات بنمط الشبكة</string>
 		<key>Group Notification Center requests by app</key>
 		<string>تجميع طلبات مركز الإشعارات حسب التطبيق</string>
+		<key>Groups visible Notification Center requests by app in a SpringBoard overlay and filters duplicates while Cyanide keeps the RemoteCall session alive.
+
+No extra configuration.</key>
+		<string>يجمع طلبات مركز الإشعارات الظاهرة حسب التطبيق في طبقة فوق SpringBoard ويشيل المكرر ما دامت جلسة RemoteCall شغّالة. ما يحتاج إعداد إضافي.</string>
+		<key>Groups visible Notification Center requests by app in a SpringBoard overlay and filters duplicates while Cyanide keeps the RemoteCall session alive. No extra configuration.</key>
+		<string>يجمع طلبات مركز الإشعارات الظاهرة حسب التطبيق داخل طبقة SpringBoard ويُسقط المكرر منها ما دام Cyanide يبقي جلسة RemoteCall حيّة. بلا إعدادات إضافية.</string>
 		<key>H12 compiler service did not return a clone path</key>
 		<string>خدمة مترجم H12 لم تُرجع مسار نسخ</string>
 		<key>H12 compiler-clone transport unavailable</key>
@@ -1083,20 +1311,34 @@
 		<string>إعدادات مخفية</string>
 		<key>Hide</key>
 		<string>إخفاء</string>
+		<key>Hide "Running your automation"</key>
+		<string>إخفاء «جارٍ تشغيل الأتمتة»</string>
 		<key>Hide Automation Banners</key>
 		<string>إخفاء لافتات الأتمتة</string>
+		<key>Hide Dock</key>
+		<string>إخفاء الدوك</string>
 		<key>Hide Home Bar</key>
 		<string>إخفاء شريط الشاشة الرئيسية</string>
+		<key>Hide Home Bar edits the system home-indicator asset and needs a respring after it applies. Remove the other pending changes, run Hide Home Bar by itself, then apply other tweaks after the respring.</key>
+		<string>إخفاء شريط الهوم يعدّل أصل مؤشر الهوم ويحتاج respring. شِل بقية التغييرات المعلّقة، شغّله لحاله، وبعدها طبّق الباقي بعد respring.</string>
 		<key>Hide Home Bar must run alone</key>
 		<string>إخفاء شريط الشاشة الرئيسية يجب أن يعمل وحده</string>
 		<key>Hide New App Dots</key>
 		<string>إخفاء نقاط التطبيقات الجديدة</string>
 		<key>Hide Pending</key>
 		<string>الإخفاء معلّق</string>
+		<key>Hide Search Pill</key>
+		<string>إخفاء زر البحث</string>
 		<key>Hide icon labels</key>
 		<string>إخفاء أسماء الأيقونات</string>
 		<key>Hide the bottom home indicator</key>
 		<string>إخفاء مؤشر الشاشة الرئيسية السفلي</string>
+		<key>Hides the bottom home indicator. Respring after applying so SpringBoard refreshes the asset cache.</key>
+		<string>يخفي مؤشر الصفحة السفلي. أعد تشغيل الواجهة بعد التطبيق حتى يحدّث SpringBoard كاش الأصول.</string>
+		<key>Hides the dock background on the home screen. Also hides app icons in the dock — move them to the home screen grid before applying. Respring to restore.</key>
+		<string>يخفي خلفية الدوك في الشاشة الرئيسية، ويخفي أيقونات التطبيقات داخل الدوك أيضاً — انقلها إلى شبكة الشاشة الرئيسية قبل التطبيق. أعد تشغيل الواجهة للاستعادة.</string>
+		<key>Hides the search pill on the home screen. Only tested on iOS 18 and below.</key>
+		<string>يخفي زر البحث في الشاشة الرئيسية. مُختبَر على iOS 18 وما قبله فقط.</string>
 		<key>Home</key>
 		<string>الشاشة الرئيسية</string>
 		<key>Home Bar</key>
@@ -1161,10 +1403,14 @@
 		<string>محرّك ثيمات الأيقونات</string>
 		<key>Idempotent on reapply, undoes itself on stop, drops cached </key>
 		<string>متكرّر الأثر عند إعادة التطبيق، يتراجع عند الإيقاف، ويُسقط ال</string>
+		<key>Idle · tap Activate to start</key>
+		<string>خامل · اضغط تفعيل للبدء</string>
 		<key>Import Custom Theme…</key>
 		<string>استيراد ثيم مخصص…</string>
 		<key>Import Failed</key>
 		<string>فشل الاستيراد</string>
+		<key>Import Font…</key>
+		<string>استيراد خط…</string>
 		<key>Import Incomplete</key>
 		<string>الاستيراد غير مكتمل</string>
 		<key>Import Originals</key>
@@ -1183,6 +1429,8 @@
 		<string>استيراد مجلد ثيم</string>
 		<key>Import Theme Folder…</key>
 		<string>استيراد مجلد ثيم…</string>
+		<key>Import a .passthm / ZIP style below, or tap a key in the preview to pick that digit's photo, then apply again.</key>
+		<string>استورد نمط .passthm أو ZIP تحت، أو اضغط مفتاحاً في المعاينة تختار منه صورة الرقم، وبعدها طبّق.</string>
 		<key>Import cancelled. Nothing was imported.</key>
 		<string>أُلغي الاستيراد. لم يُستورد شيء.</string>
 		<key>Import exceeds the %lu-item limit.</key>
@@ -1199,6 +1447,14 @@
 		<string>الثيم المستورد</string>
 		<key>Importing Originals</key>
 		<string>جارٍ استيراد الملفات الأصلية</string>
+		<key>Imports SnowBoard/IconBundles themes into a local library and applies the selected theme through Cyanide's icon replacement pipeline. Supports the bundled iOS 6 theme and local folder imports.
+
+SnowBoard Lite is the main icon-theme entry point in Cyanide.
+
+Ported from d1y/cyanide-ios.</key>
+		<string>يستورد ثيمات SnowBoard/IconBundles إلى مكتبة محلية ويطبّق الثيم المحدد عبر مسار استبدال الأيقونات. يدعم ثيم iOS 6 المدمج واستيراد المجلدات. SnowBoard Lite هو المدخل الأساسي لثيمات الأيقونات. منقول من d1y/cyanide-ios.</string>
+		<key>Imports SnowBoard/IconBundles themes into a local library and applies the selected theme through Cyanide's icon replacement pipeline. Supports the bundled iOS 6 theme and local folder imports. SnowBoard Lite is the main icon-theme entry point in Cyanide. Ported from d1y/cyanide-ios.</key>
+		<string>يستورد ثيمات SnowBoard/IconBundles إلى مكتبة محلية ويطبّق الثيم المختار عبر مسار استبدال الأيقونات في Cyanide. يدعم ثيم iOS 6 المرفق والاستيراد من مجلدات محلية. SnowBoard Lite هو المدخل الأساسي لأيقونات الثيمات في Cyanide. منقول من d1y/cyanide-ios.</string>
 		<key>In Development</key>
 		<string>قيد التطوير</string>
 		<key>In progress</key>
@@ -1207,8 +1463,12 @@
 		<string>عناصر غير قابلة للوصول</string>
 		<key>Include Dock</key>
 		<string>تضمين الدوك</string>
+		<key>Initialising the ANE kernel primitive…</key>
+		<string>جارٍ تهيئة أساس ANE في الكيرنل…</string>
 		<key>Injection wedged — restart the iPhone soon</key>
 		<string>الحقن معلّق — أعد تشغيل الآيفون قريبًا</string>
+		<key>Inspect running processes</key>
+		<string>اعرض العمليات العاملة</string>
 		<key>Install</key>
 		<string>تثبيت</string>
 		<key>Install Pending</key>
@@ -1221,6 +1481,16 @@
 		<string>مثبَّت</string>
 		<key>Installed, unsupported here · %@</key>
 		<string>مثبَّت، غير مدعوم هنا · %@</string>
+		<key>Installer, packages, sources, settings, log</key>
+		<string>المثبّت، الحزم، المصادر، الإعدادات، السجل</string>
+		<key>Installs an overlay window in SpringBoard that shows live battery temperature and free RAM next to the system status bar. Refresh timing is adjustable so you can trade live updates for battery life.
+
+Configure units, visible metrics, and refresh speed in the Settings tab.</key>
+		<string>يثبّت نافذة فوقية في SpringBoard تعرض حرارة البطارية والذاكرة الحرة بجانب شريط الحالة. توقيت التحديث قابل للضبط. اضبط الوحدات والقيم الظاهرة والسرعة من تاب الإعدادات.</string>
+		<key>Installs an overlay window in SpringBoard that shows live battery temperature and free RAM next to the system status bar. Refresh timing is adjustable so you can trade live updates for battery life. Configure units, visible metrics, and refresh speed in the Settings tab.</key>
+		<string>يثبّت نافذة فوقية داخل SpringBoard تعرض حرارة البطارية والذاكرة الحرة مباشرة بجانب شريط الحالة. توقيت التحديث قابل للضبط حتى توازن بين الحيّة وعمر البطارية. اضبط الوحدات والقيم الظاهرة وسرعة التحديث من تبويب الإعدادات.</string>
+		<key>Instant lock/unlock backlight</key>
+		<string>إضاءة فورية للقفل/الفتح</string>
 		<key>Invalid Bundle ID</key>
 		<string>معرّف حزمة غير صالح</string>
 		<key>Invalid Coordinates</key>
@@ -1245,6 +1515,8 @@
 		<string>لم يعمل على هذا الجهاز. راجع السجل.</string>
 		<key>It didn't work. Check the log.</key>
 		<string>لم يعمل. راجع السجل.</string>
+		<key>It edits the system home-indicator asset and then needs a respring. Confirm only Hide Home Bar, respring, then queue your other tweaks.</key>
+		<string>يعدّل ملف مؤشر الصفحة الرئيسية في النظام ثم يحتاج إعادة تشغيل الواجهة. أكّد «إخفاء شريط الصفحة الرئيسية» فقط، ثم أعد تشغيل الواجهة، ثم أضف باقي التعديلات.</string>
 		<key>It's the original already.</key>
 		<string>إنه الأصل بالفعل.</string>
 		<key>Item %@</key>
@@ -1305,6 +1577,8 @@
 		<string>تعذّر الحصول على وصول للكيرنل. شغّل السلسلة ثم أعد المحاولة.</string>
 		<key>Kernel access for the tools</key>
 		<string>وصول الكيرنل الخاص بالأدوات</string>
+		<key>Kernel access is already being armed. Please wait.</key>
+		<string>وصول الكيرنل قيد التجهيز بالفعل. انتظر قليلاً.</string>
 		<key>Kernel access is live in Cyanide.</key>
 		<string>وصول الكيرنل نشط في Cyanide.</string>
 		<key>Kernel access is not active. Run the chain first.</key>
@@ -1315,8 +1589,14 @@
 		<string>وصول الكيرنل غير نشط. شغّل السلسلة أولًا ثم أعد المحاولة.</string>
 		<key>Kernel access needed</key>
 		<string>يلزم وصول للكيرنل</string>
+		<key>Kernel access ready.</key>
+		<string>وصول الكيرنل جاهز.</string>
 		<key>Kernel primitives are not active.</key>
 		<string>أساسيات الكيرنل غير نشطة.</string>
+		<key>Kernel tools · activate first</key>
+		<string>أدوات الكيرنل · فعّل أولاً</string>
+		<key>Kernel, battery and device details</key>
+		<string>تفاصيل الكيرنل والبطارية والجهاز</string>
 		<key>Key</key>
 		<string>مفتاح</string>
 		<key>Key Exists</key>
@@ -1427,6 +1707,8 @@
 		<string>السجل</string>
 		<key>Logical file sizes, not guaranteed recovered storage.</key>
 		<string>أحجام منطقية للملفات، ولا يُضمن استعادة المساحة.</string>
+		<key>Longitude</key>
+		<string>خط الطول</string>
 		<key>Los Angeles</key>
 		<string>لوس أنجلوس</string>
 		<key>Lunar Date</key>
@@ -1445,6 +1727,16 @@
 		<string>مدن رئيسية</string>
 		<key>Major Cities…</key>
 		<string>مدن رئيسية…</string>
+		<key>Make a dictionary plist. Each key is a bundle ID. Each value is raw PNG data. Cyanide imports the plist and copies it into Documents/Themes.</key>
+		<string>أنشئ plist من نوع قاموس: كل مفتاح معرّف حزمة، وكل قيمة بيانات PNG خام. يستورد Cyanide الملف وينسخه إلى Documents/Themes.</string>
+		<key>Make a folder containing PNG files named by app bundle ID: com.apple.mobilesafari.png com.apple.MobileSMS.png com.apple.mobiletimer.png</key>
+		<string>أنشئ مجلداً يحتوي ملفات PNG بأسماء معرّفات حزم التطبيقات: com.apple.mobilesafari.png com.apple.MobileSMS.png com.apple.mobiletimer.png</string>
+		<key>Makes a decrypted IPA of this app for your own use (e.g. tweak injection and sideloading). It can take a while for large apps; keep Cyanide open.
+
+Optional: set a custom bundle ID to install it alongside the original. You must re-sign the IPA for that ID.</key>
+		<string>يعمل نسخة IPA مفكوكة من هذا التطبيق لاستخدامك الخاص (مثل حقن تعديل وتثبيت جانبي). قد ياخذ وقت في التطبيقات الكبيرة؛ خلّ Cyanide مفتوح. اختياري: حدّد معرّف حزمة مخصص لتثبيته جانب الأصلي (لازم تعيد التوقيع بهذا المعرّف).</string>
+		<key>Makes a decrypted IPA of this app for your own use (e.g. tweak injection and sideloading). It can take a while for large apps; keep Cyanide open. Optional: set a custom bundle ID to install it alongside the original. You must re-sign the IPA for that ID.</key>
+		<string>ينتج ملف IPA مفكوك التشفير لهذا التطبيق لاستخدامك الشخصي (مثل حقن التعديلات والتثبيت الجانبي). قد يستغرق وقتاً في التطبيقات الكبيرة؛ أبقِ Cyanide مفتوحاً. اختياري: ضع معرّف حزمة مخصصاً لتثبيته بجانب الأصلي. يجب إعادة توقيع الـIPA لذلك المعرّف.</string>
 		<key>Manual Control</key>
 		<string>تحكّم يدوي</string>
 		<key>Maximum capacity</key>
@@ -1453,8 +1745,12 @@
 		<string>السعة المقيسة</string>
 		<key>Measuring Caches</key>
 		<string>قياس الكاش</string>
+		<key>Memory: —</key>
+		<string>الذاكرة: —</string>
 		<key>Mirror an existing kSettings…Enabled path — search </key>
 		<string>انسخ مسار kSettings…Enabled الموجود — ابحث </string>
+		<key>Missing the Terminus profile for %@ / %@. Add the matching kernelcache adaptation first.</key>
+		<string>بروفايل Terminus ناقص لـ %@ / %@. أضف تكييف kernelcache المطابق أولاً.</string>
 		<key>MobileGestalt</key>
 		<string>MobileGestalt</string>
 		<key>MobileGestalt Saved</key>
@@ -1489,6 +1785,14 @@
 		<string>موضع NSBar</string>
 		<key>Name</key>
 		<string>الاسم</string>
+		<key>Navigate into your theme folder so you can see IconBundles inside, then tap Open.
+
+If tapping Open does nothing, your signing tool may need "Match provisioning identifier" enabled, or you can use Import Theme Archive instead.</key>
+		<string>ادخل داخل مجلد الثيم لين تشوف IconBundles جوّاه، وبعدها اضغط Open. لو ما سوّى شي، أداة التوقيع قد تحتاج تفعيل «Match provisioning identifier»، أو استخدم «استيراد أرشيف الثيم».</string>
+		<key>Navigate into your theme folder so you can see IconBundles inside, then tap Open. If tapping Open does nothing, your signing tool may need "Match provisioning identifier" enabled, or you can use Import Theme Archive instead.</key>
+		<string>ادخل إلى مجلد الثيم حتى ترى IconBundles في الداخل، ثم اضغط فتح. إذا لم يعمل زر فتح، فقد تحتاج أداة التوقيع عندك إلى تفعيل «مطابقة معرّف التزويد»، أو استخدم استيراد أرشيف الثيم بدلاً منه.</string>
+		<key>Navigate into your theme folder so you can see the PNG files inside, then tap Open in the top-right corner to import the folder.</key>
+		<string>ادخل داخل مجلد الثيم لين تشوف ملفات PNG جوّاه، وبعدها اضغط Open في الزاوية اليمنى فوق لاستيراد المجلد.</string>
 		<key>Needs iOS %g or later.</key>
 		<string>يتطلّب iOS %g أو أحدث.</string>
 		<key>Needs kernel access — run the chain first.</key>
@@ -1557,6 +1861,8 @@
 		<string>لا حاجة لتغيير</string>
 		<key>No digits to apply.</key>
 		<string>لا أرقام لتطبيقها.</string>
+		<key>No exact profile for this device / build</key>
+		<string>لا يوجد بروفايل مطابق لهذا الجهاز / البناء</string>
 		<key>No extraction destination was given.</key>
 		<string>لم يُحدَّد وجهة استخراج.</string>
 		<key>No jailbreak required · v%@</key>
@@ -1579,6 +1885,12 @@
 		<string>لم تُعثر على نسخ احتياطية أصلية للأرقام لاستعادتها.</string>
 		<key>No original files were found to delete.</key>
 		<string>لم تُعثر على ملفات أصلية لحذفها.</string>
+		<key>No originals are saved on this device. Styles applied by another app are not covered by Cyanide's originals.</key>
+		<string>ما فيه نسخ أصلية محفوظة على هذا الجهاز. الأنماط اللي طبّقها تطبيق ثاني ما يغطيها حفظ Cyanide.</string>
+		<key>No output yet.</key>
+		<string>لا مخرجات بعد.</string>
+		<key>No pending changes Queue packages from the Packages tab</key>
+		<string>لا توجد تغييرات معلّقة أضِف الحزم من تبويب الحزم</string>
 		<key>No repository sources are configured.</key>
 		<string>لا مصادر مستودعات مهيّأة.</string>
 		<key>No saved originals are on this device.</key>
@@ -1637,6 +1949,8 @@
 		<string>غير مقيَّد على هذا الجهاز.</string>
 		<key>Not supported on this device: Memory Integrity Enforcement </key>
 		<string>غير مدعوم على هذا الجهاز: فرض سلامة الذاكرة </string>
+		<key>Note: the semi-jailbreak does not bypass SPTM. It ends on reboot and must be re-armed.</key>
+		<string>ملاحظة: نصف الجيلبريك لا يتجاوز SPTM، وينتهي بعد إعادة التشغيل ويجب تفعيله من جديد.</string>
 		<key>Nothing Deleted</key>
 		<string>لم يُحذف شيء</string>
 		<key>Nothing To Restore</key>
@@ -1667,6 +1981,8 @@
 		<string>على القرص</string>
 		<key>On battery</key>
 		<string>على البطارية</string>
+		<key>Only for downloading Apple Intelligence models. It can break Face ID. If you switch back and want to keep Apple Intelligence, don't open Apple Intelligence &amp; Siri in Settings again.</key>
+		<string>فقط لتنزيل نماذج Apple Intelligence. قد يعطّل Face ID. لو رجعت تبي Apple Intelligence، لا تفتح «Apple Intelligence وSiri» في الإعدادات مرة ثانية.</string>
 		<key>Only install scripts from sources you trust.</key>
 		<string>ثبّت فقط سكربتات من مصادر تثق بها.</string>
 		<key>Only local archive files can be imported.</key>
@@ -1683,6 +1999,8 @@
 		<string>يمكن مشاركة الملفات العادية فقط.</string>
 		<key>Only tested on iOS %@ and below.</key>
 		<string>مُجرَّب على iOS %@ وأقدم فقط.</string>
+		<key>Only tested on iOS 18 and below.</key>
+		<string>مُختبَر على iOS 18 وما قبله فقط.</string>
 		<key>Open %@</key>
 		<string>فتح %@</string>
 		<key>Open App Bundle</key>
@@ -1699,6 +2017,8 @@
 		<string>فتح إعدادات الثيم</string>
 		<key>Open as Text / Hex / Info</key>
 		<string>فتح كنص / Hex / معلومات</string>
+		<key>Open toolbox</key>
+		<string>افتح صندوق الأدوات</string>
 		<key>Opening %@ with JIT</key>
 		<string>جارٍ فتح %@ مع JIT</string>
 		<key>Optional Fields</key>
@@ -1725,6 +2045,14 @@
 		<string>لم تُستعد الملفات الأصلية بشكل سليم. %@</string>
 		<key>Other page icons</key>
 		<string>أيقونات الصفحات الأخرى</string>
+		<key>Overrides _UIAnimationDragCoefficient in SpringBoard to make all UIKit spring animations faster or slower.
+
+Set the coefficient in the Drag Coefficient settings panel. 50% = 0.50× (2× faster), 25% = 0.25× (4× faster), 100% = stock.
+
+Imported from kolbicz/DarkSword-Tweaks.</key>
+		<string>يتجاوز _UIAnimationDragCoefficient في SpringBoard فتسرع أو تبطئ حركات UIKit النابضة. 50% = أسرع مرتين، 25% = أسرع 4 مرات، 100% = الأصلي. منقول من kolbicz/DarkSword-Tweaks.</string>
+		<key>Overrides _UIAnimationDragCoefficient in SpringBoard to make all UIKit spring animations faster or slower. Set the coefficient in the Drag Coefficient settings panel. 50% = 0.50× (2× faster), 25% = 0.25× (4× faster), 100% = stock. Imported from kolbicz/DarkSword-Tweaks.</key>
+		<string>يتجاوز _UIAnimationDragCoefficient في SpringBoard ليجعل كل حركات UIKit النابضة أسرع أو أبطأ. اضبط المعامل في لوحة إعدادات Drag Coefficient. 50% = 0.50× (أسرع مرتين)، 25% = 0.25× (أسرع أربع مرات)، 100% = الأصل. مستورد من kolbicz/DarkSword-Tweaks.</string>
 		<key>Overwrite</key>
 		<string>استبدال</string>
 		<key>PBXFileSystemSynchronizedRootGroup, so new files are picked up </key>
@@ -1791,6 +2119,8 @@
 		<string>استعادة الصوت معلّقة</string>
 		<key>Pending sound silence</key>
 		<string>إسكات الصوت معلّق</string>
+		<key>Penumbra is pinned at version 0.0.1. Upstream Cyanide updates are synced by the project, so there is nothing to check here.</key>
+		<string>Penumbra مثبّت على الإصدار 0.0.1. تحديثات Cyanide من المصدر تُزامَن مع المشروع، فلا شيء يُفحص هنا.</string>
 		<key>Performance HUD</key>
 		<string>عدّاد الأداء</string>
 		<key>Permissions</key>
@@ -1799,6 +2129,16 @@
 		<string>الصلاحيات…</string>
 		<key>Personal Hotspot</key>
 		<string>نقطة اتصال شخصية</string>
+		<key>Pick a .passthm style or a ZIP of keypad digit art — a .passthm is the same archive under another extension. An export of the saved originals works too. The art is copied into Cyanide's library; the file you pick stays untouched.</key>
+		<string>اختر نمط .passthm أو ZIP فيه رسومات أرقام لوحة المفاتيح — .passthm هو نفس الأرشيف بامتداد ثاني. تصدير النسخ الأصلية المحفوظة يشتغل بعد. الرسومات تُنسخ لمكتبة Cyanide؛ والملف اللي تختاره ما ينلمس.</string>
+		<key>Pick a ZIP or DEB file that contains an IconBundles directory. Cyanide extracts and imports a local copy.</key>
+		<string>اختر ملف ZIP أو DEB فيه مجلد IconBundles. Cyanide يفكّه ويستورد نسخة محلية.</string>
+		<key>Plays a selected MP4/MOV/M4V video behind SpringBoard's home and lock screen windows while Cyanide keeps the RemoteCall session alive.
+
+Ported from d1y/cyanide-ios.</key>
+		<string>يشغّل فيديو MP4/MOV/M4V محدد خلف نوافذ الشاشة الرئيسية وشاشة القفل ما دامت جلسة RemoteCall شغّالة. منقول من d1y/cyanide-ios.</string>
+		<key>Plays a selected MP4/MOV/M4V video behind SpringBoard's home and lock screen windows while Cyanide keeps the RemoteCall session alive. Ported from d1y/cyanide-ios.</key>
+		<string>يشغّل فيديو MP4/MOV/M4V مختاراً خلف نوافذ الشاشة الرئيسية وقفل الشاشة في SpringBoard ما دام Cyanide يبقي جلسة RemoteCall حيّة. منقول من d1y/cyanide-ios.</string>
 		<key>Plist Theme</key>
 		<string>ثيم plist</string>
 		<key>Ported from lara by rooootdev.</key>
@@ -1815,12 +2155,18 @@
 		<string>جارٍ تحضير إعادة تشغيل الواجهة…</string>
 		<key>Preparing…</key>
 		<string>جارٍ التحضير…</string>
+		<key>Preview: import or select a SnowBoard Lite theme before applying.</key>
+		<string>معاينة: استورد أو اختر ثيم SnowBoard Lite قبل التطبيق.</string>
 		<key>Process Viewer</key>
 		<string>عارض العمليات</string>
+		<key>Process Viewer, File Browser, Daemon Manager, Cache Cleaner and System Info can use it now.</key>
+		<string>عارض العمليات ومتصفح الملفات ومدير الخدمات ومنظّف الكاش ومعلومات النظام يقدرون يستخدمونه الآن.</string>
 		<key>Pull down on the list to refresh.</key>
 		<string>اسحب القائمة للأسفل للتحديث.</string>
 		<key>Pull down to recalculate.</key>
 		<string>اسحب للأسفل لإعادة الحساب.</string>
+		<key>Puts back the MobileGestalt cache as it was before Cyanide first changed it. Every tweak on this page is undone.</key>
+		<string>يرجّع كاش MobileGestalt مثل ما كان قبل أول تغيير من Cyanide. كل تعديل في هذه الصفحة يُلغى.</string>
 		<key>Queue</key>
 		<string>قائمة الانتظار</string>
 		<key>Queued — Run Apply Tweaks</key>
@@ -1885,6 +2231,8 @@
 		<string>ذكّرني لاحقًا</string>
 		<key>RemoteCall API</key>
 		<string>واجهة RemoteCall</string>
+		<key>RemoteCall-only port of the usable FastLockX primitives recovered from the iOS 15 tweak by Artem Kasper. Credits: original FastLockX by Artem Kasper; Cyanide FastLockX Lite port by zeroxjf. It can pulse SpringBoard's biometric retry path, ask the iOS 26 biometric coordinator to start a Mesa/Face ID unlock, and send the original Lock Screen unlock request as a fallback. Installing it through Apply Tweaks keeps those retry/unlock requests armed with SpringBoard timers so pickup-to-unlock can work after Cyanide closes. The pulse loop pauses again after unlock. Use Disable, Clean Up, or a respring to stop the timers.</key>
+		<string>نسخة RemoteCall فقط من أوليات FastLockX القابلة للاستخدام والمستخرجة من تعديل iOS 15 لـ Artem Kasper. الشكر: FastLockX الأصلي لـ Artem Kasper؛ ونسخة Cyanide FastLockX Lite من zeroxjf. يمكنها تنشيط مسار إعادة المحاولة البصري في SpringBoard، وطلب فتح Mesa/Face ID من منسّق بصمات iOS 26، وإرسال طلب فتح شاشة القفل الأصلي كبديل احتياطي. تثبيتها عبر «تطبيق التعديلات» يبقي طلبات المحاولة والفتح مسلّحة بمؤقتات SpringBoard ليعمل الفتح بمجرد الرفع بعد إغلاق Cyanide. تتوقف حلقة النبض مرة أخرى بعد الفتح. استخدم «تعطيل» أو «تنظيف» أو إعادة تشغيل الواجهة لإيقاف المؤقتات.</string>
 		<key>Removal Pending</key>
 		<string>الإزالة معلّقة</string>
 		<key>Removal pending</key>
@@ -1921,14 +2269,34 @@
 		<string>أُزيل من منظّف الكاش</string>
 		<key>Removed the mark from %lu app%@.</key>
 		<string>أُزيلت العلامة من %lu تطبيق%@.</string>
+		<key>Removes the App Library page that sits past your last home-screen page. Swiping past the last page becomes a no-op.
+
+Works on iOS 17 and later.</key>
+		<string>يشيل صفحة مكتبة التطبيقات اللي بعد آخر صفحة في الشاشة الرئيسية، فالسحب بعد آخر صفحة يصير بلا تأثير. يشتغل على iOS 17 وما بعده.</string>
+		<key>Removes the App Library page that sits past your last home-screen page. Swiping past the last page becomes a no-op. Works on iOS 17 and later.</key>
+		<string>يحذف صفحة مكتبة التطبيقات التي تأتي بعد آخر صفحة في الشاشة الرئيسية. السحب بعد آخر صفحة يصبح بلا مفعول. يعمل على iOS 17 وما بعده.</string>
+		<key>Removes the blue dot iOS shows next to the names of newly installed and recently updated apps, and keeps new ones from appearing until the next respring.</key>
+		<string>يشيل النقطة الزرقاء بجانب أسماء التطبيقات المثبتة حديثاً والمحدّثة، ويمنع ظهورها للتطبيقات الجديدة لين respring التالي.</string>
+		<key>Removes the fade-in animation when waking the display. The screen pops on at full brightness immediately.</key>
+		<string>يشيل حركة الظهور التدريجي عند تشغيل الشاشة. الشاشة تشتغل فوراً بإضاءة كاملة.</string>
+		<key>Removes the saved Watch Pairing Override without touching the rest of your watch data. Respring or reboot afterwards.</key>
+		<string>يشيل تجاوز اقتران الساعة المحفوظ بدون لمس بقية بيانات ساعتك. اعمل respring أو أعد التشغيل بعدها.</string>
+		<key>Removes the wallpaper from the gallery and restarts PosterBoard. If it is your current Lock Screen, choose another one first. Apple's wallpapers aren't touched.</key>
+		<string>يشيل الخلفية من المعرض ويعيد تشغيل PosterBoard. لو هي خلفية شاشة القفل الحالية، اختر غيرها أولاً. خلفيات آبل ما تنلمس.</string>
 		<key>Rename</key>
 		<string>إعادة تسمية</string>
 		<key>Rename Key</key>
 		<string>إعادة تسمية المفتاح</string>
 		<key>Reorder Items</key>
 		<string>إعادة ترتيب العناصر</string>
+		<key>Repair, repack, profiles, packages, backups</key>
+		<string>إصلاح، إعادة تحزيم، بروفايلات، حزم، نسخ احتياطية</string>
 		<key>Replaced — tap to restore the original</key>
 		<string>مستبدل — اضغط لاستعادة الأصل</string>
+		<key>Replaces the CallServices StartDisclosureWithTone and StopDisclosure audio files with Cyanide's bundled silent payloads. Credits: YangJiiii (@duongduong0908) for the EnsWilde and Disable Call Recording BookRestore reference tools. @Little_34306 is credited by the original projects for the Disable Call Recording concept. Cyanide port, KRW-backed implementation, and generated replacement silent audio assets by zeroxjf. System-file warning: this modifies files under /var/mobile/Library/CallServices/Greetings/default. Cyanide backs up the first originals into its app container, but system file replacement can fail, partially apply, or require a respring/reboot to settle. Legal note: call-recording disclosure sounds may exist to satisfy consent, notification, or privacy-law requirements in some places. You are responsible for understanding and following the laws that apply to you. This port does not use the old Books/BookRestore/sparserestore path. Cyanide runs KRW, unlocks local /private/var write access, then writes directly to the CallServices files. Use Restore Original Sounds to write Cyanide's backups back when present. You apply or restore this tweak at your own risk.</key>
+		<string>يستبدل ملفي الصوت StartDisclosureWithTone وStopDisclosure في CallServices بملفات صامتة مرفقة في Cyanide. الشكر: YangJiiii (@duongduong0908) على أداتَي EnsWilde وDisable Call Recording BookRestore المرجعيتين. و@Little_34306 مذكور في المشاريع الأصلية لفكرة تعطيل تسجيل المكالمات. نسخة Cyanide وتنفيذها المدعوم بـKRW وملفات الصوت الصامتة المولّدة من zeroxjf. تحذير ملفات النظام: هذا يعدّل ملفات تحت /var/mobile/Library/CallServices/Greetings/default. يحفظ Cyanide النسخ الأصلية الأولى داخل حاوية تطبيقه، لكن استبدال ملفات النظام قد يفشل أو يُطبَّق جزئياً أو يحتاج إعادة تشغيل واجهة أو جهاز ليستقر. ملاحظة قانونية: أصوات الإفصاح في تسجيل المكالمات قد تكون موجودة لتلبية متطلبات الرضا أو الإشعار أو قوانين الخصوصية في بعض الأماكن. أنت مسؤول عن فهم القوانين التي تنطبق عليك والالتزام بها. هذه النسخة لا تستخدم مسار Books/BookRestore/sparserestore القديم. يشغّل Cyanide قراءة/كتابة الكيرنل، ويفتح الكتابة المحلية على /private/var، ثم يكتب مباشرة في ملفات CallServices. استخدم «استعادة الأصوات الأصلية» لإعادة كتابة نسخ Cyanide الاحتياطية عند وجودها. تطبّق هذا التعديل أو تستعيده على مسؤوليتك.</string>
+		<key>Replaces the Lock Screen keypad artwork under /var/mobile/Library/Caches/TelephonyUI-* with a style you import or build in the Passcode Style panel. A style may cover only some digits; the rest stay stock. Open Controls to apply it or restore the saved originals. Lock and unlock (or respring) to see the change. System-file warning: the originals Cyanide saves live in Cyanide's own app container, so reinstalling Cyanide deletes them — export them from the Passcode Style panel first if you plan to reinstall. Credits: ported from the Passcode implementation created for Lara by ruter and neonmodder123, inherited and extended by leonardob8777-bit in Eagle (https://github.com/leonardob8777-bit/Eagle, AGPL-3.0). Cyanide port by FleetingDreamso.</key>
+		<string>يستبدل رسم لوحة الأرقام في شاشة القفل تحت /var/mobile/Library/Caches/TelephonyUI-* بنمط تستورده أو تبنيه في لوحة نمط رمز القفل. قد يغطي النمط بعض الأرقام فقط، والباقي يبقى أصلياً. افتح أدوات التحكم لتطبيقه أو لاستعادة النسخ الأصلية المحفوظة. اقفل الشاشة وافتحها (أو أعد تشغيل الواجهة) لترى التغيير. تحذير ملفات النظام: النسخ الأصلية التي يحفظها Cyanide تعيش داخل حاوية تطبيقه، فإعادة تثبيت Cyanide تحذفها — صدّرها من لوحة نمط رمز القفل أولاً إن كنت تنوي إعادة التثبيت. الشكر: منقول من تنفيذ Passcode الذي أُنشئ لـLara بواسطة ruter وneonmodder123، ثم ورثه ووسّعه leonardob8777-bit في Eagle (https://github.com/leonardob8777-bit/Eagle، AGPL-3.0). نسخة Cyanide من FleetingDreamso.</string>
 		<key>Replacing the font</key>
 		<string>جارٍ استبدال الخط</string>
 		<key>Repo Source</key>
@@ -1965,6 +2333,8 @@
 		<string>المستودع لا يحتوي تعديلات صالحة عبر HTTPS.</string>
 		<key>Repository returned HTTP %ld.</key>
 		<string>المستودع أرجع HTTP %ld.</string>
+		<key>Requesting kernel access…</key>
+		<string>جارٍ طلب وصول الكيرنل…</string>
 		<key>Required Fields</key>
 		<string>حقول مطلوبة</string>
 		<key>Requires iOS %@ or newer</key>
@@ -2059,14 +2429,28 @@
 		<string>تشغيل «إخفاء شريط الشاشة الرئيسية» وحده</string>
 		<key>Run Tweak</key>
 		<string>تشغيل التعديل</string>
+		<key>Run a chain once, then come back to share the latest diagnostic log.</key>
+		<string>شغّل السلسلة مرة، وبعدها ارجع شارك أحدث سجل تشخيصي.</string>
 		<key>Run a local .js tweak file</key>
 		<string>تشغيل ملف تعديل .js محلي</string>
 		<key>Run failed. Check the log for details.</key>
 		<string>فشل التشغيل. راجع السجل للتفاصيل.</string>
+		<key>Run two apps as floating, resizable windows on top of SpringBoard.
+
+</key>
+		<string>شغّل تطبيقين كنوافذ عائمة قابلة للتحجيم فوق SpringBoard.
+
+</string>
+		<key>Run two apps as floating, resizable windows on top of SpringBoard. Based on Dynamic Stage by tomt000 — the original Stage Manager-for-iPhone tweak. Dynamic Stage Lite is an independent, RemoteCall-only re-implementation of the split-view + scene-hosting design; no original tweak code or assets are reused. Go check out tomt000's full version on Havoc. How to use: • Tap the dot in the bottom-right corner of the screen to open the picker. • Tap two apps to launch them side-by-side. • Drag the top bar to move; drag any corner to resize. • X in the top-left of a window closes it. • Gear in the picker tray jumps back to Cyanide settings. First Run is slow. The picker has to enumerate every installed app over RemoteCall and build a tile per app — expect 1-2 minutes on a fresh install. Re-Runs reuse the cache and are fast. Rough edges: • Touch routing into hosted apps isn't wired — windows are for viewing/switching, not scrolling or typing. • Auto-close on full-screen launch is not yet hooked up; close manually with the X. • Gestures may stutter while the App Library is still filling in.</key>
+		<string>شغّل تطبيقين كنوافذ عائمة قابلة لتغيير الحجم فوق SpringBoard. مبني على Dynamic Stage من tomt000 — تعديل Stage Manager الأصلي للآيفون. Dynamic Stage Lite إعادة تنفيذ مستقلة عبر RemoteCall فقط لتصميم العرض المقسوم واستضافة المشاهد؛ لا يُعاد استخدام أي كود أو أصول من التعديل الأصلي. جرّب النسخة الكاملة من tomt000 على Havoc. طريقة الاستخدام: • اضغط النقطة في الزاوية اليمنى السفلى لفتح المنتقي. • اضغط تطبيقين لفتحهما جنباً إلى جنب. • اسحب الشريط الأعلى للتحريك، واسحب أي زاوية لتغيير الحجم. • زر X أعلى اليسار يغلق النافذة. • زر الترس في درج المنتقي يعيدك إلى إعدادات Cyanide. أول تشغيل بطيء: على المنتقي تعداد كل تطبيق مثبّت عبر RemoteCall وبناء بلاطة لكل تطبيق — توقّع دقيقة إلى دقيقتين عند تثبيت جديد. التشغيلات التالية تعيد استخدام الكاش وتكون سريعة. حدود حالية: • توجيه اللمس إلى التطبيقات المستضافة غير موصول — النوافذ للمشاهدة والتبديل لا للتمرير أو الكتابة. • الإغلاق التلقائي عند فتح تطبيق بملء الشاشة غير موصول بعد؛ أغلق يدوياً بزر X. • قد تتلعثم الإيماءات بينما مكتبة التطبيقات ما زالت تمتلئ.</string>
 		<key>Running the full exploit</key>
 		<string>جارٍ تشغيل الاستغلال الكامل</string>
 		<key>Running — stay here until complete.</key>
 		<string>جارٍ التشغيل — ابقَ هنا حتى يكتمل.</string>
+		<key>Runs alone; respring required</key>
+		<string>يعمل لوحده؛ يحتاج إعادة تشغيل الواجهة</string>
+		<key>Runs user-selected JavaScript with access to Cyanide's RemoteCall helpers. Only use scripts you trust; bad scripts can crash SpringBoard.</key>
+		<string>يشغّل JavaScript تختارها مع وصول إلى مساعدات RemoteCall في Cyanide. استخدم فقط سكربتات تثق بها؛ السكربتات السيئة قد تُنهي SpringBoard.</string>
 		<key>SBCustomizer</key>
 		<string>SBCustomizer</string>
 		<key>San Francisco</key>
@@ -2085,6 +2469,8 @@
 		<string>حُفظ. أعد تشغيل الواجهة للتطبيق.</string>
 		<key>Saved. Restart the device to apply.</key>
 		<string>حُفظ. أعد تشغيل الجهاز للتطبيق.</string>
+		<key>Saves these watchOS pairing settings on this iPhone. Respring or reboot afterwards before trying to pair.</key>
+		<string>يحفظ إعدادات اقتران watchOS هذه على هذا الآيفون. اعمل respring أو أعد التشغيل قبل محاولة الاقتران.</string>
 		<key>Scanning processes…</key>
 		<string>جارٍ فحص العمليات…</string>
 		<key>Screen Shape</key>
@@ -2127,6 +2513,12 @@
 		<string>اختر ملف .js لتشغيله</string>
 		<key>Select a Theme</key>
 		<string>اختر ثيمًا</string>
+		<key>Select a local JavaScript file from Files, configure any declared parameters, and run it through Cyanide's SpringBoard RemoteCall bridge.
+
+Only run scripts you trust. JavaScript tweaks can send private SpringBoard messages and destabilize the device if the script is buggy.</key>
+		<string>اختر ملف JavaScript محلياً من الملفات، اضبط أي باراميترات معلنة، وشغّله عبر جسر RemoteCall في SpringBoard. شغّل بس السكربتات اللي تثق فيها: تعديلات JavaScript تقدر ترسل رسائل SpringBoard خاصة وتزعزع استقرار الجهاز لو فيه خلل.</string>
+		<key>Select a local JavaScript file from Files, configure any declared parameters, and run it through Cyanide's SpringBoard RemoteCall bridge. Only run scripts you trust. JavaScript tweaks can send private SpringBoard messages and destabilize the device if the script is buggy.</key>
+		<string>اختر ملف JavaScript محلياً من ملفات، واضبط ما يعلنه من معاملات، وشغّله عبر جسر RemoteCall في SpringBoard. شغّل فقط سكربتات تثق بها: تعديلات JavaScript قد ترسل رسائل SpringBoard الخاصة وتزعزع استقرار الجهاز إن كان السكربت معطوباً.</string>
 		<key>Select by Hand</key>
 		<string>تحديد يدوي</string>
 		<key>Selected Dock app</key>
@@ -2141,16 +2533,22 @@
 		<string>محدَّد، غير مثبَّت</string>
 		<key>Selected: %@</key>
 		<string>المحدد: %@</string>
+		<key>Semi-jailbreak · iOS 27.0 – 27.2.1</key>
+		<string>نصف جيلبريك · iOS 27.0 – 27.2.1</string>
 		<key>Server did not return a 200 status code!</key>
 		<string>الخادم لم يُرجع رمز الحالة 200!</string>
 		<key>Server did not return a 206 status code!</key>
 		<string>الخادم لم يُرجع رمز الحالة 206!</string>
 		<key>Server does not support range requests!</key>
 		<string>الخادم لا يدعم طلبات النطاقات!</string>
+		<key>Session closed. Reboot to fully restore.</key>
+		<string>أُغلقت الجلسة. أعد التشغيل للاستعادة الكاملة.</string>
 		<key>Session note</key>
 		<string>ملاحظة الجلسة</string>
 		<key>Set</key>
 		<string>تعيين</string>
+		<key>Set &amp; Simulate</key>
+		<string>ضبط ومحاكاة</string>
 		<key>Set Exact Coordinates…</key>
 		<string>تعيين إحداثيات دقيقة…</string>
 		<key>Set Target</key>
@@ -2159,6 +2557,8 @@
 		<string>إعداد مستودع</string>
 		<key>Set Up a Tweak Repository</key>
 		<string>إعداد مستودع تعديلات</string>
+		<key>Set up Mail in iOS Settings to send feedback, or DM @_kolbicz on Twitter. View Log in Settings to copy the latest diagnostic log.</key>
+		<string>اضبط البريد في إعدادات iOS لإرسال الملاحظات، أو راسل @_kolbicz على Twitter. «عرض السجل» في الإعدادات ينسخ أحدث سجل تشخيصي.</string>
 		<key>Setting the HUD</key>
 		<string>إعداد العدّاد</string>
 		<key>Settings</key>
@@ -2249,10 +2649,20 @@
 		<string>إسكات أصوات الإفصاح</string>
 		<key>Silence Pending</key>
 		<string>الإسكات معلّق</string>
+		<key>Silence disclosure start/stop sounds</key>
+		<string>كتم أصوات بدء/إيقاف الإفصاح</string>
+		<key>Silencing call-recording disclosure sounds may violate consent, notice, or privacy laws where you live or where the call participants are located. Only use this where you have permission and understand the rules that apply to you.
+
+Cyanide modifies CallServices system files and keeps a backup when possible. You can restore the original sounds from this package.</key>
+		<string>إسكات أصوات تنبيه تسجيل المكالمات قد يخالف قوانين الموافقة أو الإشعار أو الخصوصية في بلدك أو بلد المشاركين. استخدمه بس إذا عندك إذن وفاهم الأنظمة اللي تنطبق عليك. Cyanide يعدّل ملفات CallServices ويحفظ نسخة احتياطية وقت الإمكان، وتقدر ترجّع الأصوات الأصلية من الحزمة.</string>
+		<key>Silencing call-recording disclosure sounds may violate consent, notice, or privacy laws where you live or where the call participants are located. Only use this where you have permission and understand the rules that apply to you. Cyanide modifies CallServices system files and keeps a backup when possible. You can restore the original sounds from this package.</key>
+		<string>كتم أصوات تنبيه تسجيل المكالمات قد يخالف قوانين الرضا والإشعار والخصوصية في مكانك أو مكان المشاركين في المكالمة. استخدمه فقط حيث تملك الإذن وتفهم القواعد التي تنطبق عليك. Cyanide يعدّل ملفات نظام CallServices ويحفظ نسخة احتياطية عند الإمكان، ويمكنك استعادة الأصوات الأصلية من هذه الحزمة.</string>
 		<key>Simulate Current Target</key>
 		<string>محاكاة الهدف الحالي</string>
 		<key>Simulate Rockaway Test Point</key>
 		<string>محاكاة نقطة اختبار Rockaway</string>
+		<key>Since iOS 18, CarPlay shows "CarPlay Not Available — To use CarPlay, enable Siri" while Siri is off. That screen is drawn by the iPhone itself; this lifts it, and Siri stays off. This is a manual tool, not a queued package. CarPlay restarts with every connection, so the lift is done once per connection, while the car is connected: tap Lift CarPlay Lock-out under Open Controls, use the "CarPlay" Control Center button, the "CarPlay without Siri" Shortcuts action (e.g. in a "When CarPlay connects" automation, set to run immediately), or a cyanide://carplay link. It needs kernel access from an earlier Run; without a car connected it does nothing. The car's voice button does nothing while Siri is off. Not tested in many cars yet: if it doesn't work, send the Log right after applying.</key>
+		<string>منذ iOS 18 يعرض CarPlay رسالة «CarPlay Not Available — To use CarPlay, enable Siri» عندما يكون Siri مغلقاً. تلك الشاشة يرسمها الآيفون نفسه، وهذه الأداة ترفعها ويبقى Siri مغلقاً. هذه أداة يدوية وليست حزمة في الطابور. يعيد CarPlay التشغيل مع كل اتصال، فالرفع يُنفَّذ مرة لكل اتصال وأثناء اتصال السيارة: اضغط «رفع قفل CarPlay» تحت فتح أدوات التحكم، أو استخدم زر «CarPlay» في مركز التحكم، أو أمر الاختصارات «CarPlay بدون Siri» (مثلاً داخل أتمتة «عند اتصال CarPlay» مضبوطة على العمل فوراً)، أو رابط cyanide://carplay. تحتاج وصول كيرنل من تشغيل سابق؛ وبدون سيارة متصلة لا تفعل شيئاً. زر الصوت في السيارة لا يعمل ما دام Siri مغلقاً. لم تُختبر في سيارات كثيرة بعد: إذا لم تعمل، أرسل السجل فوراً بعد التطبيق.</string>
 		<key>Siri, Voice Control and dictation stop working.</key>
 		<string>Siri والتحكم الصوتي والإملاء ستتوقف عن العمل.</string>
 		<key>Size is unknown!</key>
@@ -2267,6 +2677,8 @@
 		<string>تخطّي حركة ارتداد الأيقونة</string>
 		<key>Skipped — In Use</key>
 		<string>تم التخطّي — قيد الاستخدام</string>
+		<key>Skips the spring animation that plays when home screen icons appear after unlock or app switch. Icons just appear in their final position.</key>
+		<string>يتخطى حركة النبض اللي تظهر فيها الأيقونات بعد الفتح أو تبديل التطبيقات. الأيقونات تظهر مباشرة في مكانها النهائي.</string>
 		<key>Snap on instantly when waking</key>
 		<string>الإشعال فورًا عند الاستيقاظ</string>
 		<key>SnowBoard Lite</key>
@@ -2301,6 +2713,8 @@
 		<string>مقاومة الدوران</string>
 		<key>Spoof Device Model</key>
 		<string>تزييف طراز الجهاز</string>
+		<key>Spoofs the device's GPS location via Apple's CLSimulationManager. Requires Apple Maps installed and set up — Maps is the RemoteCall host process that drives the simulation. This is a manual tool, not an installable package. Open Controls, choose a target, then use Simulate Current Target or Restore Real Location. Each run opens the activity log and marks completion when the request returns. Reset may take a few minutes and may require a reboot plus extra wait time. Settings exposes the current target plus altitude and accuracy. v1 is static-point only; route playback and alternate daemon hosts are next. Not all apps respect the simulated location. Apps that use their own location validation or additional signals may ignore it. Credits: kolbicz provided the GPS spoofer RemoteCall/CLSimulationManager prototype this is based on. ezzuldinSt's LSpoof provided the app-side CLLocationManager spoofing, picker, bookmarks, and route-simulation reference. System-behavior warning: simulated locations can affect more than maps. Features tied to location, including time zone, date/time behavior, weather, automation, reminders, and service checks, may behave unexpectedly. Only use this if you know what you're doing. Legal and service-use note: simulated locations may violate app terms, platform rules, game rules, ride-share or delivery policies, or local law depending on how they are used. Use only where you have permission. You are responsible for your use and apply or restore this tweak at your own risk.</key>
+		<string>يزيف موقع GPS للجهاز عبر CLSimulationManager من آبل. يتطلب تثبيت Apple Maps وإعدادها — فبرنامج الخرائط هو عملية RemoteCall المضيفة التي تدير المحاكاة. هذه أداة يدوية وليست حزمة قابلة للتثبيت. افتح أدوات التحكم، اختر هدفاً، ثم استخدم «محاكاة الهدف الحالي» أو «استعادة الموقع الحقيقي». كل تشغيل يفتح سجل النشاط ويعلّم الاكتمال عند رجوع الطلب. قد تستغرق إعادة الضبط دقائق وتحتاج إعادة تشغيل الجهاز مع وقت انتظار إضافي. تعرض الإعدادات الهدف الحالي مع الارتفاع والدقة. الإصدار 1 نقطة ثابتة فقط؛ تشغيل المسارات والمضيفات البديلة هي الخطوة التالية. ليست كل التطبيقات تحترم الموقع المحاكى: التطبيقات التي تستخدم تحققاً خاصاً أو إشارات إضافية قد تتجاهله. الشكر: kolbicz وفّر نموذج GPS spoofer عبر RemoteCall/CLSimulationManager الذي بُني عليه هذا العمل. وLSpoof من ezzuldinSt وفّر تزييف CLLocationManager في التطبيقات والمنتقي والعلامات ومرجع محاكاة المسارات. تحذير سلوك النظام: المواقع المحاكاة قد تؤثر في أكثر من الخرائط. الميزات المرتبطة بالموقع — منها المنطقة الزمنية والتاريخ والوقت والطقس والأتمتة والتذكيرات وفحوص الخدمات — قد تتصرف بشكل غير متوقع. استخدمها فقط إن كنت تعرف ما تفعل. ملاحظة قانونية وشروط استخدام: المواقع المحاكاة قد تخالف شروط التطبيقات أو قواعد المنصات أو أنظمة الألعاب أو سياسات التوصيل أو القوانين المحلية بحسب طريقة الاستخدام. استخدمها فقط حيث تملك الإذن. أنت مسؤول عن استخدامك، وتطبّق التعديل أو تستعيده على مسؤوليتك.</string>
 		<key>Spotlight search, app search and Siri Suggestions stop working.</key>
 		<string>بحث Spotlight وبحث التطبيقات واقتراحات Siri ستتوقف.</string>
 		<key>SpringBoard Tools</key>
@@ -2345,6 +2759,8 @@
 		<string>جارٍ إيقاف التعديلات الحيّة</string>
 		<key>Stops collecting app usage statistics.</key>
 		<string>يوقف جمع إحصاءات استخدام التطبيقات.</string>
+		<key>Stops live SpringBoard sessions and closes local KRW state. The next Run will try recovery first.</key>
+		<string>يوقف جلسات SpringBoard الحيّة ويغلق حالة KRW المحلية. التشغيل الجاي بيجرّب الاستعادة أولاً.</string>
 		<key>Stops the SpringBoard timers.</key>
 		<string>يوقف مؤقتات SpringBoard.</string>
 		<key>Stops the physics and puts the icons back.</key>
@@ -2425,12 +2841,16 @@
 		<string>اضغط للحساب</string>
 		<key>Tap to enter an exact value.</key>
 		<string>اضغط لإدخال قيمة دقيقة.</string>
+		<key>Tap to restore kernel r/w (no tweaks re-applied).</key>
+		<string>اضغط لاستعادة قراءة/كتابة الكيرنل (بدون إعادة تطبيق التعديلات).</string>
 		<key>Target</key>
 		<string>الهدف</string>
 		<key>Targeting another process? Open a separate session with </key>
 		<string>تستهدف عملية أخرى؟ افتح جلسة منفصلة بـ </string>
 		<key>Tendies Wallpapers</key>
 		<string>خلفيات Tendies</string>
+		<key>Terminus failed to initialise. Check the log for the KASLR / ANE stage.</key>
+		<string>فشلت تهيئة Terminus. راجع السجل لمرحلة KASLR / ANE.</string>
 		<key>Terminus: inactive</key>
 		<string>Terminus: غير نشط</string>
 		<key>Tested on iOS %@ and below</key>
@@ -2439,18 +2859,24 @@
 		<string>مُجرَّب على iOS %@–%@</string>
 		<key>That didn't work.</key>
 		<string>لم ينجح ذلك.</string>
+		<key>That item is not a photo. Choose an image for the keypad digit.</key>
+		<string>هذا العنصر مو صورة. اختر صورة لرقم لوحة المفاتيح.</string>
 		<key>The AssistiveTouch button stops working.</key>
 		<string>زر AssistiveTouch سيتوقف عن العمل.</string>
 		<key>The File Browser</key>
 		<string>متصفح الملفات</string>
 		<key>The IPA can't be created.</key>
 		<string>لا يمكن إنشاء ملف IPA.</string>
+		<key>The KRW session did not pass verification.</key>
+		<string>جلسة KRW لم تجتز التحقق.</string>
 		<key>The Location Services request was superseded before it finished.</key>
 		<string>استُبدل طلب خدمات الموقع قبل أن يكتمل.</string>
 		<key>The Location Services retry was superseded before it finished.</key>
 		<string>استُبدلت إعادة محاولة خدمات الموقع قبل أن تكتمل.</string>
 		<key>The MobileGestalt cache could not be read: %@</key>
 		<string>تعذّرت قراءة كاش MobileGestalt: %@</string>
+		<key>The MobileGestalt cache is rewritten. The file as it is now is backed up first, and Restore Original puts the untouched cache back.</key>
+		<string>كاش MobileGestalt يُعاد كتابته. الملف الحالي يُنسخ احتياطياً أولاً، و«استعادة الأصلية» ترجّع الكاش اللي ما انلمس.</string>
 		<key>The MobileGestalt cache isn't in the expected format.</key>
 		<string>كاش MobileGestalt ليس بالصيغة المتوقعة.</string>
 		<key>The Process Viewer</key>
@@ -2485,8 +2911,12 @@
 		<string>تعذّر تحضير النسخة.</string>
 		<key>The copy could not be written.</key>
 		<string>تعذّرت كتابة النسخة.</string>
+		<key>The device artwork iOS uses for the screen corners, the Dynamic Island and gestures. Respring to see it.</key>
+		<string>رسم الجهاز اللي تستخدمه iOS لزوايا الشاشة وDynamic Island والإيماءات. اعمل respring عشان تشوفه.</string>
 		<key>The device restarts in a moment…</key>
 		<string>الجهاز سيُعاد تشغيله بعد لحظات…</string>
+		<key>The device restarts. Live tweaks stop first; Run Cyanide again after the restart.</key>
+		<string>الجهاز يعيد التشغيل. التعديلات الحيّة تتوقف أولاً؛ شغّل Cyanide مرة ثانية بعد التشغيل.</string>
 		<key>The digit image could not be saved.</key>
 		<string>تعذّر حفظ صورة الرقم.</string>
 		<key>The edited cache isn't a valid property list.</key>
@@ -2505,6 +2935,10 @@
 		<string>تعذّر كتابة الملف.</string>
 		<key>The file is reloaded as it is on disk.</key>
 		<string>أُعيد تحميل الملف كما هو على القرص.</string>
+		<key>The file was changed or replaced since you opened it. </key>
+		<string>الملف تغيّر أو استُبدل من وقت ما فتحته. </string>
+		<key>The file was changed or replaced since you opened it. Overwrite it with your version, or Revert to load the current one?</key>
+		<string>تغيّر الملف أو استُبدل بعد فتحه. أتريد الكتابة فوقه بنسختك، أم الرجوع لتحميل النسخة الحالية؟</string>
 		<key>The file was changed or replaced since you opened it. Overwrite it with your version?</key>
 		<string>تغيّر الملف أو استُبدل بعد فتحه. هل تريد استبداله بنسختك؟</string>
 		<key>The finished IPA couldn't be saved.</key>
@@ -2529,8 +2963,12 @@
 		<string>تعذّرت كتابة الصورة.</string>
 		<key>The list of disabled daemons could not be read. Check the log.</key>
 		<string>تعذّر قراءة قائمة الخدمات المعطّلة. راجع السجل.</string>
+		<key>The live log is empty. Use Cyanide once, then come back to share it.</key>
+		<string>السجل الحيّ فاضي. استخدم Cyanide مرة، وبعدها ارجع شاركه.</string>
 		<key>The loaded plist has no shareable snapshot.</key>
 		<string>ملف plist المحمّل لا يحتوي نسخة قابلة للمشاركة.</string>
+		<key>The model name shown in Settings → General → About.</key>
+		<string>اسم الطراز الظاهر في الإعدادات ← عام ← حول.</string>
 		<key>The operation failed.</key>
 		<string>فشلت العملية.</string>
 		<key>The original could not be restored.</key>
@@ -2547,12 +2985,16 @@
 		<string>ملف plist غير صالح: %@</string>
 		<key>The process has already exited.</key>
 		<string>العملية انتهت بالفعل.</string>
+		<key>The process identity couldn't be verified (it may have exited), so nothing was signalled.</key>
+		<string>ما أمكن التحقق من هوية العملية (يمكن خرجت)، فما انأرسلت أي إشارة.</string>
 		<key>The recipes couldn't be written for SpringBoard.</key>
 		<string>تعذّرت كتابة الوصفات لـ SpringBoard.</string>
 		<key>The sandbox could not be lifted. Check the log.</key>
 		<string>تعذّر رفع الساندبوكس. راجع السجل.</string>
 		<key>The selected folder could not be read.</key>
 		<string>تعذّرت قراءة المجلد المحدد.</string>
+		<key>The selected item could not be accessed. Try picking from a different location or file provider.</key>
+		<string>ما أمكن الوصول للعنصر المحدد. جرّب تختار من موقع أو مزوّد ملفات ثاني.</string>
 		<key>The selected item could not be imported.</key>
 		<string>تعذّر استيراد العنصر المحدد.</string>
 		<key>The selected item is not a readable archive file.</key>
@@ -2607,6 +3049,10 @@
 		<string>لغة الحالة الحرارية</string>
 		<key>Thermal state</key>
 		<string>الحالة الحرارية</string>
+		<key>These services are used by other parts of iOS. Disabling them is more likely to break </key>
+		<string>هذي الخدمات تستخدمها أجزاء ثانية من iOS. تعطيلها أرجح إنه يكسر </string>
+		<key>These services are used by other parts of iOS. Disabling them is more likely to break things or, in the worst case, stop the device from starting. A restore would then install the newest iOS, which Cyanide most likely doesn't support.</key>
+		<string>هذه الخدمات تستخدمها أجزاء أخرى من iOS. إيقافها يزيد احتمال تعطّل الأشياء أو — في أسوأ الحالات — منع الجهاز من الإقلاع. وعندها ستثبّت الاستعادة أحدث iOS الذي غالباً لا يدعمه Cyanide.</string>
 		<key>This Folder</key>
 		<string>هذا المجلد</string>
 		<key>This Month</key>
@@ -2635,8 +3081,16 @@
 		<string>هذه الحزمة غير متاحة على إصدار iOS هذا.</string>
 		<key>This queue row was already applied or cleared.</key>
 		<string>هذا السطر في قائمة الانتظار طُبِّق أو أُفرِغ مسبقًا.</string>
+		<key>This repo tweak needs a dedicated Cyanide native backend before it can install.</key>
+		<string>تعديل المصدر هذا يحتاج واجهة Cyanide أصلية مخصصة قبل أن يمكن تثبيته.</string>
 		<key>This theme has too many icons to import.</key>
 		<string>هذا الثيم يحتوي أيقونات أكثر من حد الاستيراد.</string>
+		<key>This version adds pe_v3, a newer exploit method for A18 / M4 devices. It probably causes fewer reboots: it stops early instead of reading memory that is likely to panic the device, and retries cleanly instead.
+
+Switch to pe_v3? You can change this any time in Settings → Launch Options → A18 exploit path.</key>
+		<string>هذي النسخة تضيف pe_v3، طريقة استغلال أحدث لأجهزة A18 / M4، وغالباً تعمل إعادات تشغيل أقل: تتوقف بدري بدل ما تقرأ ذاكرة أرجح إنها تعمل panic، وتعيد المحاولة بشكل نظيف. تنتقل إلى pe_v3؟ تقدر تغيّره من الإعدادات ← خيارات التشغيل ← مسار استغلال A18.</string>
+		<key>This version adds pe_v3, a newer exploit method for A18 / M4 devices. It probably causes fewer reboots: it stops early instead of reading memory that is likely to panic the device, and retries cleanly instead. Switch to pe_v3? You can change this any time in Settings → Launch Options → A18 exploit path.</key>
+		<string>هذا الإصدار يضيف pe_v3، طريقة استغلال أحدث لأجهزة A18 / M4. غالباً تقلّل إعادة التشغيل: تتوقف مبكراً بدل قراءة ذاكرة مرجّح أن تفجّر الجهاز، وتعيد المحاولة بنظافة. أتريد التبديل إلى pe_v3؟ يمكنك تغيير ذلك في أي وقت من الإعدادات ← خيارات التشغيل ← مسار استغلال A18.</string>
 		<key>Time + seconds</key>
 		<string>الوقت + الثواني</string>
 		<key>Time since the device last booted.</key>
@@ -2649,6 +3103,8 @@
 		<string>استهلاك اليوم</string>
 		<key>Tools</key>
 		<string>إزاحة Y العلوية</string>
+		<key>Tools open the existing implementations for now.</key>
+		<string>الأدوات تفتح التطبيقات الموجودة حالياً.</string>
 		<key>Top Left</key>
 		<string>أعلى اليسار</string>
 		<key>Top Right</key>
@@ -2683,8 +3139,20 @@
 		<string>حزمة تطوير التعديلات</string>
 		<key>Turning off</key>
 		<string>جارٍ الإيقاف</string>
+		<key>Turning off system daemons changes how iOS starts, at every boot. The services listed here are </key>
+		<string>إيقاف خدمات النظام يغيّر طريقة إقلاع iOS في كل مرة. الخدمات المذكورة هنا </string>
+		<key>Turning off system daemons changes how iOS starts, at every boot. The services listed here are widely disabled without problems, but that isn't guaranteed for every iOS version and device. If iOS can't finish starting, Cyanide can't undo the change. Only a restore fixes it: it erases the device unless you have a backup, and it installs the newest iOS, which Cyanide most likely doesn't support. Back up first, change one thing at a time and restart to check it before the next.</key>
+		<string>إيقاف خدمات النظام يغيّر طريقة إقلاع iOS في كل مرة. الخدمات المذكورة هنا تُوقَف عند كثيرين بلا مشاكل، لكن هذا غير مضمون لكل إصدار ولكل جهاز. إذا لم يكمل iOS الإقلاع فلا يستطيع Cyanide التراجع عن التغيير، والحل الوحيد استعادة كاملة: تمحو الجهاز إن لم يكن عندك نسخة احتياطية، وتثبّت أحدث iOS الذي غالباً لا يدعمه Cyanide. خُذ نسخة احتياطية أولاً، وغيّر شيئاً واحداً في المرة، وأعد التشغيل للتأكد قبل التالي.</string>
 		<key>Turning on</key>
 		<string>جارٍ التشغيل</string>
+		<key>Turns the Dock into SpringBoard's own iPad-style Dock, including the App Library button, for the current SpringBoard session.
+
+Writes no system files. Turning it off brings the stock Dock back; so does a respring. Works together with Disable App Library: the App Library is then only in the Dock.
+
+Ported from hxhlb/cyanide.</key>
+		<string>يحوّل الدوك إلى دوك SpringBoard بنمط iPad نفسه، مع زر مكتبة التطبيقات، للجلسة الحالية. ما يكتب ملفات نظام؛ وإيقافه أو respring يرجّع الأصلي. يشتغل مع تعطيل مكتبة التطبيقات. منقول من hxhlb/cyanide.</string>
+		<key>Turns the Dock into SpringBoard's own iPad-style Dock, including the App Library button, for the current SpringBoard session. Writes no system files. Turning it off brings the stock Dock back; so does a respring. Works together with Disable App Library: the App Library is then only in the Dock. Ported from hxhlb/cyanide.</key>
+		<string>يحوّل الدوك إلى دوك SpringBoard بنمط iPad نفسه، مع زر مكتبة التطبيقات، لجلسة SpringBoard الحالية. لا يكتب ملفات نظام. إيقافه يرجع الدوك الأصلي، وكذلك إعادة تشغيل الواجهة. يعمل مع «تعطيل مكتبة التطبيقات»: تصبح المكتبة داخل الدوك فقط. منقول من hxhlb/cyanide.</string>
 		<key>Tweak SDK</key>
 		<string>سرعة تطبيق التعديلات</string>
 		<key>Tweak apply speed</key>
@@ -2703,6 +3171,8 @@
 		<string>يتوفر تحديث</string>
 		<key>Uncompressed size: %llu</key>
 		<string>الحجم غير المضغوط: %llu</string>
+		<key>Underclock the CPU/GPU thermal pressure</key>
+		<string>تخفيف ضغط الحرارة على المعالج وكرت الرسوم</string>
 		<key>Unfinished Saves</key>
 		<string>مصدر غير معروف</string>
 		<key>Unix socket pair failed: %s</key>
@@ -2719,6 +3189,8 @@
 		<string>طريقة ضغط غير مدعومة! %u</string>
 		<key>Unsupported link.</key>
 		<string>رابط غير مدعوم.</string>
+		<key>Unsupported system (fixed in iOS 27.3+)</key>
+		<string>نظام غير مدعوم (أُصلحت في iOS 27.3+)</string>
 		<key>Up to Date</key>
 		<string>تحديث</string>
 		<key>Update</key>
@@ -2743,10 +3215,14 @@
 		<string>استخدام نطاق watchOS 99/23/10/6</string>
 		<key>Use a reverse-DNS identifier such as com.example.app.</key>
 		<string>استخدم معرّفًا عكسيًا مثل com.example.app.</string>
+		<key>Use decimal degrees. Latitude must be between -90 and 90. Longitude must be between -180 and 180. Chinese labels like 北纬/南纬/东经/西经 and full-width punctuation are supported.</key>
+		<string>استخدم الدرجات العشرية: خط العرض بين -90 و90، وخط الطول بين -180 و180. تسميات شمال/جنوب/شرق/غرب والعلامات بعرض كامل مدعومة.</string>
 		<key>Use iOS 6 Theme</key>
 		<string>استخدام ثيم iOS 6</string>
 		<key>Use watchOS Range 99/23/10/6</key>
 		<string>سجل مفصّل</string>
+		<key>Uses SpringBoard's private Dock controllers in memory. If the Dock looks wrong, turn it off or respring.</key>
+		<string>يستخدم متحكمات الدوك الخاصة في SpringBoard داخل الذاكرة. إذا ظهر الدوك بشكل خاطئ فأوقفه أو أعد تشغيل الواجهة.</string>
 		<key>Verbose logging</key>
 		<string>فيديو</string>
 		<key>Video</key>
@@ -2777,6 +3253,12 @@
 		<string>بطاقات المحفظة وApple Pay ستتوقف عن العمل.</string>
 		<key>Wallpapers Installed</key>
 		<string>تم تثبيت الخلفيات</string>
+		<key>Warning: modifies a local NanoRegistry MobileAsset. Cyanide saves a .cyanide.bak backup beside the original, but system-file edits can fail or require a respring/reboot. Apply or remove this override at your own risk.</key>
+		<string>تحذير: يعدّل أصل NanoRegistry المحلي. يحفظ Cyanide نسخة .cyanide.bak بجانب الأصل، لكن تعديلات ملفات النظام قد تفشل أو تحتاج إعادة تشغيل واجهة أو جهاز. طبّق هذا التجاوز أو أزله على مسؤوليتك.</string>
+		<key>Warning: persistent system-file edit. This package modifies launchd disabled.plist to change OTA job state across reboot. Disable or re-enable OTA updates at your own risk.</key>
+		<string>تحذير: تعديل دائم لملف نظام. هذه الحزمة تعدّل disabled.plist في launchd لتغيير حالة وظائف OTA عبر إعادة التشغيل. عطّل تحديثات OTA أو أعد تفعيلها على مسؤوليتك.</string>
+		<key>Warning: rewrites the system keypad artwork the Lock Screen uses. Cyanide verifies every write, but edits can still fail or partially apply. Restore Original Digits puts the saved originals back.</key>
+		<string>تحذير: يعيد كتابة رسم لوحة الأرقام التي تستخدمها شاشة القفل. يتحقق Cyanide من كل كتابة، لكن التعديلات قد تفشل أو تُطبَّق جزئياً. و«استعادة الأرقام الأصلية» ترجع النسخ المحفوظة.</string>
 		<key>Watch Face Sync</key>
 		<string>تزامن أوجه الساعة</string>
 		<key>Watch Pairing</key>
@@ -2793,6 +3275,14 @@
 		<string>الجديد في %@</string>
 		<key>What's New in v%@</key>
 		<string>الجديد في v%@</string>
+		<key>When one of the apps you choose quits, SpringBoard removes its App Switcher card, as if you had swiped it away. It works for any app: the card goes as soon as the app's process ends, whether it quits on its own, crashes or is closed by iOS. Apps that are only in the background keep their card.
+
+Useful for apps that open another app and quit, for example a push receiver that opens a chat, which otherwise leave an empty card behind after every use.
+
+Choose the apps in the tweak's settings. Applied in memory: a respring undoes it until the next Cyanide run.</key>
+		<string>لما يخرج أحد التطبيقات اللي تختارها، SpringBoard يشيل بطاقته من مبدّل التطبيقات كأنك سحبتها. يشتغل مع أي تطبيق: البطاقة تروح بمجرد ما تنتهي عمليته، سواء خرج لوحده أو انهار أو أغلقته iOS. التطبيقات اللي في الخلفية فقط تبقى بطاقتها. مفيد للتطبيقات اللي تفتح تطبيقاً وتخرج فتترك بطاقة فاضية. يُطبّق في الذاكرة: respring يلغيه لين تشغيل Cyanide التالي.</string>
+		<key>When one of the apps you choose quits, SpringBoard removes its App Switcher card, as if you had swiped it away. It works for any app: the card goes as soon as the app's process ends, whether it quits on its own, crashes or is closed by iOS. Apps that are only in the background keep their card. Useful for apps that open another app and quit, for example a push receiver that opens a chat, which otherwise leave an empty card behind after every use. Choose the apps in the tweak's settings. Applied in memory: a respring undoes it until the next Cyanide run.</key>
+		<string>عندما يُغلق أحد التطبيقات التي تختارها، يحذف SpringBoard بطاقته من مبدّل التطبيقات كأنك سحبتها. يعمل مع أي تطبيق: تُحذف البطاقة بمجرد انتهاء عملية التطبيق، سواء أغلق نفسه أو انهار أو أغلقته iOS. التطبيقات الموجودة في الخلفية فقط تحتفظ ببطاقتها. مفيد للتطبيقات التي تفتح تطبيقاً آخر وتُغلق، مثل مستقبل إشعارات يفتح محادثة ويترك بطاقة فارغة بعد كل استخدام. اختر التطبيقات من إعدادات التعديل. يُطبَّق في الذاكرة: إعادة تشغيل الواجهة تلغيه حتى تشغيل Cyanide التالي.</string>
 		<key>Wiring into Settings</key>
 		<string>الربط داخل الإعدادات</string>
 		<key>Working</key>
@@ -2867,208 +3357,52 @@
 		<string>تلاشي الإضاءة الخلفية صفر</string>
 		<key>Zero Wake Animation</key>
 		<string>حركة إيقاظ صفر</string>
+		<key>Zeros the first page of /System/Library/PrivateFrameworks/MaterialKit.framework/Assets.car using Cyanide's stable file-page zero path, which hides the bottom home indicator after SpringBoard reloads assets. Run Hide Home Bar by itself, then respring so SpringBoard refreshes the asset cache. To bring the home indicator back, choose Restore Home Bar and respring again. Other live SpringBoard tweaks, such as App Switcher Grid, should be applied in a separate run after the respring. Credits: C4ndyF1sh/ZeroCalories for the Home Bar target and jailbreakdotparty/dirtyZero for the original page-zeroing idea. Cyanide port by zeroxjf.</key>
+		<string>يصفّر الصفحة الأولى من /System/Library/PrivateFrameworks/MaterialKit.framework/Assets.car عبر مسار تصفير صفحات الملفات المستقر في Cyanide، فيُخفى مؤشر الصفحة السفلي بعد أن يعيد SpringBoard تحميل الأصول. شغّل «إخفاء شريط الصفحة الرئيسية» لوحده ثم أعد تشغيل الواجهة حتى يحدّث SpringBoard كاش الأصول. لإرجاع المؤشر اختر «استعادة شريط الصفحة الرئيسية» وأعد تشغيل الواجهة مرة أخرى. التعديلات الحيّة الأخرى في SpringBoard، مثل App Switcher Grid، يجب تطبيقها في تشغيل منفصل بعد إعادة التشغيل. الشكر: C4ndyF1sh/ZeroCalories على هدف شريط الصفحة الرئيسية، وjailbreakdotparty/dirtyZero على فكرة تصفير الصفحة الأصلية. نسخة Cyanide من zeroxjf.</string>
+		<key>[*] Initialising the Terminus ANE kernel read/write primitive…</key>
+		<string>[*] تهيئة أساس قراءة/كتابة الكيرنل عبر Terminus ANE…</string>
+		<key>[+] Kernel R/W is already active.</key>
+		<string>[+] قراءة/كتابة الكيرنل مفعّلة بالفعل.</string>
+		<key>[+] Kernel R/W is ready. Semi-jailbreak armed.</key>
+		<string>[+] قراءة/كتابة الكيرنل جاهزة. نصف الجيلبريك مفعّل.</string>
+		<key>[+] Triggered the enabled user-space injection actions.</key>
+		<string>[+] نُفّذت إجراءات الحقن المفعّلة في مساحة المستخدم.</string>
+		<key>[-] Arm kernel R/W before applying injections.</key>
+		<string>[-] فعّل قراءة/كتابة الكيرنل قبل تطبيق الحقن.</string>
+		<key>[-] Kernel R/W verification failed.</key>
+		<string>[-] فشل التحقق من قراءة/كتابة الكيرنل.</string>
+		<key>[-] Kernel chain initialisation failed.</key>
+		<string>[-] فشلت تهيئة سلسلة الكيرنل.</string>
+		<key>[-] No exact profile for this device + build.</key>
+		<string>[-] لا بروفايل مطابق لهذا الجهاز + البناء.</string>
+		<key>[-] System is outside the 27.0–27.2.1 window. Stopping.</key>
+		<string>[-] النظام خارج نافذة 27.0–27.2.1. الإيقاف.</string>
+		<key>active</key>
+		<string>مفعّل</string>
+		<key>iOS 27.3 and later fixed the ANE bug, so the semi-jailbreak cannot be armed.</key>
+		<string>iOS 27.3 وما بعده أصلح ثغرة ANE، فلا يمكن تفعيل نصف الجيلبريك.</string>
 		<key>iPad Dock</key>
 		<string>حد اقتران watchOS</string>
+		<key>iPad-style Dock with App Library</key>
+		<string>دوك بنمط iPad مع مكتبة التطبيقات</string>
+		<key>idle</key>
+		<string>خامل</string>
+		<key>missing (no profile for this device / build)</key>
+		<string>غير موجود (لا بروفايل لهذا الجهاز / البناء)</string>
+		<key>off</key>
+		<string>متوقّف</string>
+		<key>on</key>
+		<string>مفعّل</string>
+		<key>supported (27.0–27.2.1)</key>
+		<string>مدعوم (27.0–27.2.1)</string>
+		<key>unsupported (fixed in 27.3+)</key>
+		<string>غير مدعوم (أُصلح في 27.3+)</string>
 		<key>watchOS Pairing Limit</key>
 		<string>حد watchOS</string>
 		<key>watchOS limit</key>
 		<string>حد watchOS</string>
-		<key>A SpringBoard/launchd injection deadlocked and the init watchdog aborted it cleanly. Cyanide is safe — but the stuck system-process thread cannot be recovered, so the device will very likely reboot on its own within ~2 minutes.
-
-Save anything open and restart the iPhone proactively; a controlled reboot beats the watchdog's. Then relaunch Cyanide (no new injection channels can open in this session).</key>
-		<string>توقف حقن SpringBoard/launchd بجمود (deadlock) وأجهضه حارس الإقلاع بشكل نظيف. Cyanide سليم — لكن الخيط العالق في عملية النظام ما يمكن إنقاذه، فالجهاز غالباً بيعيد التشغيل من نفسه خلال دقيقتين تقريباً. احفظ أي شي مفتوح وأعد تشغيل الآيفون بنفسك؛ إعادة تشغيل تحت سيطرتك أفضل. بعدها شغّل Cyanide من جديد (ما تنفتح قنوات حقن جديدة في هذه الجلسة).</string>
-		<key>A link asked Cyanide to change Location Services. Links are off, so nothing was changed. </key>
-		<string>رابط طلب من Cyanide تغيير خدمات الموقع. الروابط مغلقة، فما تغيّر شي. </string>
-		<key>A link asked Cyanide to respring or reboot. These links are off, so nothing happened. </key>
-		<string>رابط طلب من Cyanide عمل respring أو إعادة تشغيل. الروابط مغلقة، فما صار شي. </string>
-		<key>Action</key>
-		<string>إجراء</string>
-		<key>Adds configurable text labels around the status bar. Slots can show custom text, date/time formats, and system values such as battery, memory, network speed, uptime, IP address, disk space, thermal state, and traffic counters.
-
-Ported from d1y/cyanide-ios.</key>
-		<string>يضيف نصوصاً قابلة للتخصيص حول شريط الحالة: نص مخصص وتواريخ وأوقات وقيم نظام مثل البطارية والذاكرة وسرعة الشبكة ومدة التشغيل وعنوان IP ومساحة القرص والحالة الحرارية وعدّادات البيانات. منقول من d1y/cyanide-ios.</string>
-		<key>Adds this phone's product type to the local NanoRegistry compatibility-index MobileAsset and saves a .cyanide.bak backup beside the original file.</key>
-		<string>يضيف نوع منتج هذا الهاتف إلى MobileAsset المحلي لفهرس توافق NanoRegistry ويحفظ نسخة .cyanide.bak بجانب الملف الأصلي.</string>
-		<key>Applies a runtime SpringBoard method patch that makes the app switcher use grid/deck style.
-
-This does not write system files. A respring restores the stock app switcher. If you respring after Hide Home Bar, run App Switcher Grid again because respring resets this live SpringBoard patch.
-
-Ported from d1y/cyanide-ios.</key>
-		<string>يطبّق تعديلاً وقت التشغيل على دالة في SpringBoard فيصير مبدّل التطبيقات شبكياً/بطاقات. ما يكتب ملفات نظام؛ وrespring يرجّع الأصلي. لو عملت respring بعد إخفاء شريط الهوم، شغّله مرة ثانية. منقول من d1y/cyanide-ios.</string>
-		<key>Applies the look set in Settings → Lara → SpringBoard Tools (dock, folders, Control Center, notifications, app switcher) together with the other tweaks, so it comes back with Apply Tweaks after a respring.</key>
-		<string>يطبّق الشكل المحدد في الإعدادات ← Lara ← أدوات SpringBoard (الدوك والمجلدات ومركز التحكم والإشعارات ومبدّل التطبيقات) مع بقية التعديلات، فيرجع مع «تطبيق التعديلات» بعد respring.</string>
-		<key>Apply the style to write it over the keypad art.</key>
-		<string>طبّق النمط ليكتبه فوق رسم لوحة الأرقام.</string>
-		<key>Apps locked with "Require Face ID" (iOS 18) show their notifications without content, whatever the preview setting says. This lets the normal preview setting apply to them again: Always, When Unlocked or Never, per app or globally. Opening a locked app still asks for Face ID.
-
-The restored setting is saved by iOS and stays after a respring. Turning this off hides the previews of locked apps again. iOS 18 and later.</key>
-		<string>التطبيقات المقفلة بـ«طلب Face ID» (iOS 18) تعرض إشعاراتها بدون محتوى مهما كان إعداد المعاينة. هذا يخلّي المعاينة العادية ترجع تشتغل عليها: دائماً، عند الفتح، أو أبداً، لكل تطبيق أو للكل. فتح التطبيق المقفل يظل يطلب Face ID. الإعداد تحفظه iOS ويبقى بعد respring. iOS 18 وما بعده.</string>
-		<key>Are you sure you want to respring? SpringBoard will restart.</key>
-		<string>متأكد إنك تبي تعمل respring؟ SpringBoard بيعيد التشغيل.</string>
-		<key>Cache Cleaner cannot tell which apps are active without kernel access. Run the chain once, then try again.</key>
-		<string>منظّف الكاش ما يقدر يعرف التطبيقات النشطة بدون وصول للكيرنل. شغّل السلسلة مرة، بعدها جرّب من جديد.</string>
-		<key>Cache Cleaner removes the contents of each app's Library/Caches and tmp folders, plus optional CrashReporter logs. </key>
-		<string>منظّف الكاش يفرّغ محتويات Library/Caches وtmp لكل تطبيق، مع سجلات CrashReporter الاختيارية. </string>
-		<key>Could not write the setting. Run the chain first, then try again.</key>
-		<string>ما قدرنا نكتب الإعداد. شغّل السلسلة أولاً، بعدها جرّب من جديد.</string>
-		<key>Customizes the dock icon count and the home screen icon grid (columns and rows). It can move a selected app into a newly available Dock slot, optionally hide icon labels, and apply separate icon capacities to the first and remaining Home Screen pages.
-
-The Watusi WhatsApp duplicate is selected by default for the optional Dock move; enter another app's bundle identifier in Settings to change it.</key>
-		<string>يخصّص عدد أيقونات الدوك وشبكة أيقونات الشاشة الرئيسية (أعمدة وصفوف)، وينقل تطبيقاً لخانة دوك جديدة، ويخفي التسميات اختيارياً، ويطبّق سعات مختلفة للصفحة الأولى وبقية الصفحات. نسخة واتساب Watusi محددة افتراضياً لنقل الدوك؛ اكتب معرّف حزمة ثاني في الإعدادات لتغييره.</string>
-		<key>Cuts the backlight fade duration to zero so the display switches on or off instantly on lock and unlock.</key>
-		<string>يقلّص مدة تلاشي الإضاءة الخلفية إلى صفر، فتنطفئ الشاشة وتشتغل فوراً عند القفل والفتح.</string>
-		<key>Cyanide couldn't ask the system to reboot. It needs kernel access from an earlier Run; run Cyanide, then try again, or restart the device yourself. Details are in the log.</key>
-		<string>Cyanide ما قدر يطلب من النظام إعادة التشغيل. يحتاج وصول كيرنل من تشغيل سابق؛ شغّل Cyanide وبعدها جرّب، أو أعد تشغيل الجهاز بنفسك. التفاصيل في السجل.</string>
-		<key>Cyanide now defaults to the Fastest apply speed, which cuts the wait between remote calls. Switch to Fastest? You can change this any time in Settings → Launch Options.</key>
-		<string>Cyanide صار افتراضياً على أسرع سرعة تطبيق، وهذا يقلّل الانتظار بين نداءات الريموت. تنتقل للأسرع؟ تقدر تغيّره أي وقت في الإعدادات ← خيارات التشغيل.</string>
-		<key>Cyanide saves a keypad original the first time a style writes over it. Nothing has been saved yet — apply a style first, then export before reinstalling Cyanide.</key>
-		<string>Cyanide يحفظ نسخة أصلية من لوحة الأرقام أول مرة يكتب فوقها نمط. ما انحفظ شي بعد — طبّق نمطاً أولاً، وبعدها صدّر قبل إعادة تثبيت Cyanide.</string>
-		<key>Deactivates every package and clears pending changes. Already-applied patches stay until respring or reboot. Per-tweak settings are not affected.</key>
-		<string>يعطّل كل الحزم ويمسح التغييرات المعلّقة. التعديلات المطبّقة تبقى لين respring أو إعادة تشغيل. إعدادات كل تعديل ما تتأثر.</string>
-		<key>Delete, rename, create, import and edit will write directly to the file system as user mobile. </key>
-		<string>الحذف وإعادة التسمية والإنشاء والاستيراد والتعديل كلها تكتب مباشرة في نظام الملفات بمستخدم mobile. </string>
-		<key>Displays real-time download and upload speed in a compact SpringBoard status-bar overlay. Pick its corner or center position in Settings.
-
-Ported from d1y/cyanide-ios.</key>
-		<string>يعرض سرعة التنزيل والرفع لحظياً في طبقة صغيرة فوق شريط حالة SpringBoard. اختر موقعها من الإعدادات. منقول من d1y/cyanide-ios.</string>
-		<key>Double-tap an empty area of the Home Screen or Lock Screen background to lock the device. Version 1.1 excludes icons and the passcode screen, fixing accidental locks while opening apps or entering a passcode.</key>
-		<string>اضغط مرتين على منطقة فاضية من الشاشة الرئيسية أو شاشة القفل لقفل الجهاز. النسخة 1.1 تستثني الأيقونات وشاشة الرمز، فما يصير قفل بالغلط.</string>
-		<key>Drives thermalmonitord with synthetic thermal pressure to underclock the CPU and GPU. Useful for cooling-sensitive workloads or extending runtime under load. Effects persist until reboot.
-
-Nominal is the daily-use default. Light, Moderate, and Heavy intentionally underclock the CPU more, so lag and slower app launches mean it is working as intended. Those levels can be too slow for comfortable day-to-day use, especially on older devices.
-
-Pick a level in the Settings tab.</key>
-		<string>يشغّل thermalmonitord بضغط حراري صناعي لتخفيض تردد المعالج والـGPU، مفيد للأعمال الحساسة للحرارة أو لتمديد مدة التشغيل تحت الحمل. التأثير يبقى لين إعادة التشغيل. «عادي» هو الافتراضي اليومي؛ والخفيف والمتوسط والثقيل يخفّضون التردد أكثر بقصد. اختر المستوى من تاب الإعدادات.</string>
-		<key>Enter decimal degrees, or paste a pair like 40.7128, -74.0060 or 北纬39.9042，东经116.4074.</key>
-		<string>أدخل درجات عشرية، أو الصق زوجاً مثل 40.7128, -74.0060 أو 北纬39.9042，东经116.4074.</string>
-		<key>Groups visible Notification Center requests by app in a SpringBoard overlay and filters duplicates while Cyanide keeps the RemoteCall session alive.
-
-No extra configuration.</key>
-		<string>يجمع طلبات مركز الإشعارات الظاهرة حسب التطبيق في طبقة فوق SpringBoard ويشيل المكرر ما دامت جلسة RemoteCall شغّالة. ما يحتاج إعداد إضافي.</string>
-		<key>Hide Home Bar edits the system home-indicator asset and needs a respring after it applies. Remove the other pending changes, run Hide Home Bar by itself, then apply other tweaks after the respring.</key>
-		<string>إخفاء شريط الهوم يعدّل أصل مؤشر الهوم ويحتاج respring. شِل بقية التغييرات المعلّقة، شغّله لحاله، وبعدها طبّق الباقي بعد respring.</string>
-		<key>Import a .passthm / ZIP style below, or tap a key in the preview to pick that digit's photo, then apply again.</key>
-		<string>استورد نمط .passthm أو ZIP تحت، أو اضغط مفتاحاً في المعاينة تختار منه صورة الرقم، وبعدها طبّق.</string>
-		<key>Imports SnowBoard/IconBundles themes into a local library and applies the selected theme through Cyanide's icon replacement pipeline. Supports the bundled iOS 6 theme and local folder imports.
-
-SnowBoard Lite is the main icon-theme entry point in Cyanide.
-
-Ported from d1y/cyanide-ios.</key>
-		<string>يستورد ثيمات SnowBoard/IconBundles إلى مكتبة محلية ويطبّق الثيم المحدد عبر مسار استبدال الأيقونات. يدعم ثيم iOS 6 المدمج واستيراد المجلدات. SnowBoard Lite هو المدخل الأساسي لثيمات الأيقونات. منقول من d1y/cyanide-ios.</string>
-		<key>Installs an overlay window in SpringBoard that shows live battery temperature and free RAM next to the system status bar. Refresh timing is adjustable so you can trade live updates for battery life.
-
-Configure units, visible metrics, and refresh speed in the Settings tab.</key>
-		<string>يثبّت نافذة فوقية في SpringBoard تعرض حرارة البطارية والذاكرة الحرة بجانب شريط الحالة. توقيت التحديث قابل للضبط. اضبط الوحدات والقيم الظاهرة والسرعة من تاب الإعدادات.</string>
-		<key>Longitude</key>
-		<string>خط الطول</string>
-		<key>Makes a decrypted IPA of this app for your own use (e.g. tweak injection and sideloading). It can take a while for large apps; keep Cyanide open.
-
-Optional: set a custom bundle ID to install it alongside the original. You must re-sign the IPA for that ID.</key>
-		<string>يعمل نسخة IPA مفكوكة من هذا التطبيق لاستخدامك الخاص (مثل حقن تعديل وتثبيت جانبي). قد ياخذ وقت في التطبيقات الكبيرة؛ خلّ Cyanide مفتوح. اختياري: حدّد معرّف حزمة مخصص لتثبيته جانب الأصلي (لازم تعيد التوقيع بهذا المعرّف).</string>
-		<key>Navigate into your theme folder so you can see IconBundles inside, then tap Open.
-
-If tapping Open does nothing, your signing tool may need "Match provisioning identifier" enabled, or you can use Import Theme Archive instead.</key>
-		<string>ادخل داخل مجلد الثيم لين تشوف IconBundles جوّاه، وبعدها اضغط Open. لو ما سوّى شي، أداة التوقيع قد تحتاج تفعيل «Match provisioning identifier»، أو استخدم «استيراد أرشيف الثيم».</string>
-		<key>Navigate into your theme folder so you can see the PNG files inside, then tap Open in the top-right corner to import the folder.</key>
-		<string>ادخل داخل مجلد الثيم لين تشوف ملفات PNG جوّاه، وبعدها اضغط Open في الزاوية اليمنى فوق لاستيراد المجلد.</string>
-		<key>No originals are saved on this device. Styles applied by another app are not covered by Cyanide's originals.</key>
-		<string>ما فيه نسخ أصلية محفوظة على هذا الجهاز. الأنماط اللي طبّقها تطبيق ثاني ما يغطيها حفظ Cyanide.</string>
-		<key>Only for downloading Apple Intelligence models. It can break Face ID. If you switch back and want to keep Apple Intelligence, don't open Apple Intelligence &amp; Siri in Settings again.</key>
-		<string>فقط لتنزيل نماذج Apple Intelligence. قد يعطّل Face ID. لو رجعت تبي Apple Intelligence، لا تفتح «Apple Intelligence وSiri» في الإعدادات مرة ثانية.</string>
-		<key>Overrides _UIAnimationDragCoefficient in SpringBoard to make all UIKit spring animations faster or slower.
-
-Set the coefficient in the Drag Coefficient settings panel. 50% = 0.50× (2× faster), 25% = 0.25× (4× faster), 100% = stock.
-
-Imported from kolbicz/DarkSword-Tweaks.</key>
-		<string>يتجاوز _UIAnimationDragCoefficient في SpringBoard فتسرع أو تبطئ حركات UIKit النابضة. 50% = أسرع مرتين، 25% = أسرع 4 مرات، 100% = الأصلي. منقول من kolbicz/DarkSword-Tweaks.</string>
-		<key>Pick a .passthm style or a ZIP of keypad digit art — a .passthm is the same archive under another extension. An export of the saved originals works too. The art is copied into Cyanide's library; the file you pick stays untouched.</key>
-		<string>اختر نمط .passthm أو ZIP فيه رسومات أرقام لوحة المفاتيح — .passthm هو نفس الأرشيف بامتداد ثاني. تصدير النسخ الأصلية المحفوظة يشتغل بعد. الرسومات تُنسخ لمكتبة Cyanide؛ والملف اللي تختاره ما ينلمس.</string>
-		<key>Pick a ZIP or DEB file that contains an IconBundles directory. Cyanide extracts and imports a local copy.</key>
-		<string>اختر ملف ZIP أو DEB فيه مجلد IconBundles. Cyanide يفكّه ويستورد نسخة محلية.</string>
-		<key>Plays a selected MP4/MOV/M4V video behind SpringBoard's home and lock screen windows while Cyanide keeps the RemoteCall session alive.
-
-Ported from d1y/cyanide-ios.</key>
-		<string>يشغّل فيديو MP4/MOV/M4V محدد خلف نوافذ الشاشة الرئيسية وشاشة القفل ما دامت جلسة RemoteCall شغّالة. منقول من d1y/cyanide-ios.</string>
-		<key>Process Viewer, File Browser, Daemon Manager, Cache Cleaner and System Info can use it now.</key>
-		<string>عارض العمليات ومتصفح الملفات ومدير الخدمات ومنظّف الكاش ومعلومات النظام يقدرون يستخدمونه الآن.</string>
-		<key>Puts back the MobileGestalt cache as it was before Cyanide first changed it. Every tweak on this page is undone.</key>
-		<string>يرجّع كاش MobileGestalt مثل ما كان قبل أول تغيير من Cyanide. كل تعديل في هذه الصفحة يُلغى.</string>
-		<key>Removes the App Library page that sits past your last home-screen page. Swiping past the last page becomes a no-op.
-
-Works on iOS 17 and later.</key>
-		<string>يشيل صفحة مكتبة التطبيقات اللي بعد آخر صفحة في الشاشة الرئيسية، فالسحب بعد آخر صفحة يصير بلا تأثير. يشتغل على iOS 17 وما بعده.</string>
-		<key>Removes the blue dot iOS shows next to the names of newly installed and recently updated apps, and keeps new ones from appearing until the next respring.</key>
-		<string>يشيل النقطة الزرقاء بجانب أسماء التطبيقات المثبتة حديثاً والمحدّثة، ويمنع ظهورها للتطبيقات الجديدة لين respring التالي.</string>
-		<key>Removes the fade-in animation when waking the display. The screen pops on at full brightness immediately.</key>
-		<string>يشيل حركة الظهور التدريجي عند تشغيل الشاشة. الشاشة تشتغل فوراً بإضاءة كاملة.</string>
-		<key>Removes the saved Watch Pairing Override without touching the rest of your watch data. Respring or reboot afterwards.</key>
-		<string>يشيل تجاوز اقتران الساعة المحفوظ بدون لمس بقية بيانات ساعتك. اعمل respring أو أعد التشغيل بعدها.</string>
-		<key>Removes the wallpaper from the gallery and restarts PosterBoard. If it is your current Lock Screen, choose another one first. Apple's wallpapers aren't touched.</key>
-		<string>يشيل الخلفية من المعرض ويعيد تشغيل PosterBoard. لو هي خلفية شاشة القفل الحالية، اختر غيرها أولاً. خلفيات آبل ما تنلمس.</string>
-		<key>Run a chain once, then come back to share the latest diagnostic log.</key>
-		<string>شغّل السلسلة مرة، وبعدها ارجع شارك أحدث سجل تشخيصي.</string>
-		<key>Run two apps as floating, resizable windows on top of SpringBoard.
-
-</key>
-		<string>شغّل تطبيقين كنوافذ عائمة قابلة للتحجيم فوق SpringBoard.
-
-</string>
-		<key>Saves these watchOS pairing settings on this iPhone. Respring or reboot afterwards before trying to pair.</key>
-		<string>يحفظ إعدادات اقتران watchOS هذه على هذا الآيفون. اعمل respring أو أعد التشغيل قبل محاولة الاقتران.</string>
-		<key>Select a local JavaScript file from Files, configure any declared parameters, and run it through Cyanide's SpringBoard RemoteCall bridge.
-
-Only run scripts you trust. JavaScript tweaks can send private SpringBoard messages and destabilize the device if the script is buggy.</key>
-		<string>اختر ملف JavaScript محلياً من الملفات، اضبط أي باراميترات معلنة، وشغّله عبر جسر RemoteCall في SpringBoard. شغّل بس السكربتات اللي تثق فيها: تعديلات JavaScript تقدر ترسل رسائل SpringBoard خاصة وتزعزع استقرار الجهاز لو فيه خلل.</string>
-		<key>Set up Mail in iOS Settings to send feedback, or DM @_kolbicz on Twitter. View Log in Settings to copy the latest diagnostic log.</key>
-		<string>اضبط البريد في إعدادات iOS لإرسال الملاحظات، أو راسل @_kolbicz على Twitter. «عرض السجل» في الإعدادات ينسخ أحدث سجل تشخيصي.</string>
-		<key>Silencing call-recording disclosure sounds may violate consent, notice, or privacy laws where you live or where the call participants are located. Only use this where you have permission and understand the rules that apply to you.
-
-Cyanide modifies CallServices system files and keeps a backup when possible. You can restore the original sounds from this package.</key>
-		<string>إسكات أصوات تنبيه تسجيل المكالمات قد يخالف قوانين الموافقة أو الإشعار أو الخصوصية في بلدك أو بلد المشاركين. استخدمه بس إذا عندك إذن وفاهم الأنظمة اللي تنطبق عليك. Cyanide يعدّل ملفات CallServices ويحفظ نسخة احتياطية وقت الإمكان، وتقدر ترجّع الأصوات الأصلية من الحزمة.</string>
-		<key>Skips the spring animation that plays when home screen icons appear after unlock or app switch. Icons just appear in their final position.</key>
-		<string>يتخطى حركة النبض اللي تظهر فيها الأيقونات بعد الفتح أو تبديل التطبيقات. الأيقونات تظهر مباشرة في مكانها النهائي.</string>
-		<key>Stops live SpringBoard sessions and closes local KRW state. The next Run will try recovery first.</key>
-		<string>يوقف جلسات SpringBoard الحيّة ويغلق حالة KRW المحلية. التشغيل الجاي بيجرّب الاستعادة أولاً.</string>
-		<key>That item is not a photo. Choose an image for the keypad digit.</key>
-		<string>هذا العنصر مو صورة. اختر صورة لرقم لوحة المفاتيح.</string>
-		<key>The MobileGestalt cache is rewritten. The file as it is now is backed up first, and Restore Original puts the untouched cache back.</key>
-		<string>كاش MobileGestalt يُعاد كتابته. الملف الحالي يُنسخ احتياطياً أولاً، و«استعادة الأصلية» ترجّع الكاش اللي ما انلمس.</string>
-		<key>The device artwork iOS uses for the screen corners, the Dynamic Island and gestures. Respring to see it.</key>
-		<string>رسم الجهاز اللي تستخدمه iOS لزوايا الشاشة وDynamic Island والإيماءات. اعمل respring عشان تشوفه.</string>
-		<key>The device restarts. Live tweaks stop first; Run Cyanide again after the restart.</key>
-		<string>الجهاز يعيد التشغيل. التعديلات الحيّة تتوقف أولاً؛ شغّل Cyanide مرة ثانية بعد التشغيل.</string>
-		<key>The file was changed or replaced since you opened it. </key>
-		<string>الملف تغيّر أو استُبدل من وقت ما فتحته. </string>
-		<key>The live log is empty. Use Cyanide once, then come back to share it.</key>
-		<string>السجل الحيّ فاضي. استخدم Cyanide مرة، وبعدها ارجع شاركه.</string>
-		<key>The model name shown in Settings → General → About.</key>
-		<string>اسم الطراز الظاهر في الإعدادات ← عام ← حول.</string>
-		<key>The process identity couldn't be verified (it may have exited), so nothing was signalled.</key>
-		<string>ما أمكن التحقق من هوية العملية (يمكن خرجت)، فما انأرسلت أي إشارة.</string>
-		<key>The selected item could not be accessed. Try picking from a different location or file provider.</key>
-		<string>ما أمكن الوصول للعنصر المحدد. جرّب تختار من موقع أو مزوّد ملفات ثاني.</string>
-		<key>These services are used by other parts of iOS. Disabling them is more likely to break </key>
-		<string>هذي الخدمات تستخدمها أجزاء ثانية من iOS. تعطيلها أرجح إنه يكسر </string>
-		<key>This version adds pe_v3, a newer exploit method for A18 / M4 devices. It probably causes fewer reboots: it stops early instead of reading memory that is likely to panic the device, and retries cleanly instead.
-
-Switch to pe_v3? You can change this any time in Settings → Launch Options → A18 exploit path.</key>
-		<string>هذي النسخة تضيف pe_v3، طريقة استغلال أحدث لأجهزة A18 / M4، وغالباً تعمل إعادات تشغيل أقل: تتوقف بدري بدل ما تقرأ ذاكرة أرجح إنها تعمل panic، وتعيد المحاولة بشكل نظيف. تنتقل إلى pe_v3؟ تقدر تغيّره من الإعدادات ← خيارات التشغيل ← مسار استغلال A18.</string>
-		<key>Turning off system daemons changes how iOS starts, at every boot. The services listed here are </key>
-		<string>إيقاف خدمات النظام يغيّر طريقة إقلاع iOS في كل مرة. الخدمات المذكورة هنا </string>
-		<key>Turns the Dock into SpringBoard's own iPad-style Dock, including the App Library button, for the current SpringBoard session.
-
-Writes no system files. Turning it off brings the stock Dock back; so does a respring. Works together with Disable App Library: the App Library is then only in the Dock.
-
-Ported from hxhlb/cyanide.</key>
-		<string>يحوّل الدوك إلى دوك SpringBoard بنمط iPad نفسه، مع زر مكتبة التطبيقات، للجلسة الحالية. ما يكتب ملفات نظام؛ وإيقافه أو respring يرجّع الأصلي. يشتغل مع تعطيل مكتبة التطبيقات. منقول من hxhlb/cyanide.</string>
-		<key>Use decimal degrees. Latitude must be between -90 and 90. Longitude must be between -180 and 180. Chinese labels like 北纬/南纬/东经/西经 and full-width punctuation are supported.</key>
-		<string>استخدم الدرجات العشرية: خط العرض بين -90 و90، وخط الطول بين -180 و180. تسميات شمال/جنوب/شرق/غرب والعلامات بعرض كامل مدعومة.</string>
-		<key>When one of the apps you choose quits, SpringBoard removes its App Switcher card, as if you had swiped it away. It works for any app: the card goes as soon as the app's process ends, whether it quits on its own, crashes or is closed by iOS. Apps that are only in the background keep their card.
-
-Useful for apps that open another app and quit, for example a push receiver that opens a chat, which otherwise leave an empty card behind after every use.
-
-Choose the apps in the tweak's settings. Applied in memory: a respring undoes it until the next Cyanide run.</key>
-		<string>لما يخرج أحد التطبيقات اللي تختارها، SpringBoard يشيل بطاقته من مبدّل التطبيقات كأنك سحبتها. يشتغل مع أي تطبيق: البطاقة تروح بمجرد ما تنتهي عمليته، سواء خرج لوحده أو انهار أو أغلقته iOS. التطبيقات اللي في الخلفية فقط تبقى بطاقتها. مفيد للتطبيقات اللي تفتح تطبيقاً وتخرج فتترك بطاقة فاضية. يُطبّق في الذاكرة: respring يلغيه لين تشغيل Cyanide التالي.</string>
+		<key>⚠️ Experimental: work-in-progress. Expect SpringBoard crashes, dropped notifications, layout glitches, and breakage between Cyanide builds. Don't rely on it for anything important.</key>
+		<string>⚠️ تجريبي: عمل قيد التطوير. توقّع انهيارات SpringBoard وسقوط إشعارات ومشاكل تخطيط وتعطلاً بين إصدارات Cyanide. لا تعتمد عليه في شيء مهم.</string>
 	</dict>
 </dict>
 </plist>

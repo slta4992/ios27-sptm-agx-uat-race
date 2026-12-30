@@ -21,15 +21,24 @@ final class PenumbraHomeHost: NSObject {
     }
 }
 
-// MARK: - Copy (English / Simplified Chinese only)
+// MARK: - Copy (English / Arabic / Simplified Chinese)
 
 enum PenumbraL10n {
-    static let isChinese: Bool = {
-        let lang = (Locale.preferredLanguages.first ?? "en").lowercased()
-        return lang.hasPrefix("zh")
-    }()
+    /// Active pack, following Settings → Language the same way the rest of the
+    /// app does (CyanideLanguage owns the preference and the RTL flag).
+    static var code: String { CyanideLanguageCurrentCode() }
+
+    static let isChinese: Bool = { code.hasPrefix("zh") }()
+    static let isArabic: Bool = { code.hasPrefix("ar") }()
+    static let isRTL: Bool = { CyanideLanguageIsRTL() }()
+
+    /// English is the source language. Arabic and Chinese come from the packs,
+    /// so a missing entry is visible here and blocked by the CI localization
+    /// guard before a build can ship.
     static func t(_ en: String, _ zh: String) -> String {
-        isChinese ? zh : en
+        if isChinese { return zh }
+        if isArabic { return CyanideLocalized(en) ?? en }
+        return en
     }
 }
 
@@ -72,7 +81,12 @@ final class PenumbraModel: ObservableObject {
 
     func append(_ text: String) {
         for part in text.split(separator: "\n", omittingEmptySubsequences: false) {
-            let s = String(part)
+            let raw = String(part)
+            guard !raw.isEmpty else { continue }
+            // Console lines come from the panel (already translated), the
+            // manager and the kernel backend (English source). Route every
+            // line through the active pack so the log is never mixed-language.
+            let s = PenumbraL10n.code == "en" ? raw : (CyanideLocalized(raw) ?? raw)
             if !s.isEmpty { lines.append(s) }
         }
         if lines.count > 120 { lines.removeFirst(lines.count - 120) }
@@ -273,6 +287,7 @@ struct PenumbraHomeView: View {
             }
         }
         .preferredColorScheme(.dark)
+        .environment(\.layoutDirection, PenumbraL10n.isRTL ? .rightToLeft : .leftToRight)
         .fullScreenCover(isPresented: $showToolbox) {
             PenumbraToolboxView()
         }

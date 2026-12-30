@@ -29,7 +29,7 @@ enum PenumbraTool: String, CaseIterable, Identifiable {
         case .cleaner:   return PenumbraL10n.t("Cache Cleaner", "缓存清理")
         case .sysinfo:   return PenumbraL10n.t("System Info", "系统信息")
         case .daemons:   return PenumbraL10n.t("Daemons", "守护进程")
-        case .tools:   return "Tools"
+        case .tools:   return PenumbraL10n.t("Tools", "工具")
         }
     }
 
@@ -107,6 +107,7 @@ struct PenumbraToolboxView: View {
             }
         }
         .preferredColorScheme(.dark)
+        .environment(\.layoutDirection, PenumbraL10n.isRTL ? .rightToLeft : .leftToRight)
         .onAppear {
             legacyAvailable = PenumbraToolboxBridge.legacyRootViewController() != nil
         }
@@ -247,6 +248,7 @@ struct PenumbraToolCover: View {
         }
         .background(penumbraCanvas.ignoresSafeArea())
         .preferredColorScheme(.dark)
+        .environment(\.layoutDirection, PenumbraL10n.isRTL ? .rightToLeft : .leftToRight)
     }
 
     private var closeBar: some View {

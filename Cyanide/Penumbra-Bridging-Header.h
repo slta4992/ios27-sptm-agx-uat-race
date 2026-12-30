@@ -5,3 +5,4 @@
 
 #import "Penumbra/PenumbraManager.h"
 #import "Penumbra/PenumbraToolboxBridge.h"
+#import "Localization/CyanideLanguage.h"

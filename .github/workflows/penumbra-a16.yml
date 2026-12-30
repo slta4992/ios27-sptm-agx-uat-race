@@ -8,8 +8,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: penumbra-a16
+      - name: Arabic localization guard
+        run: python3 ci/localization_guard.py
       - name: Toolchain
         run: |
           xcodebuild -version || true
@@ -20,6 +20,8 @@ jobs:
           SDK: iphoneos
           ARCHS: arm64e
           IPHONEOS_DEPLOYMENT_TARGET: '16.0'
+      - name: Verify shipped Arabic pack
+        run: python3 ci/verify_ipa.py
       - uses: actions/upload-artifact@v4
         with:
           name: Penumbra-IPA
